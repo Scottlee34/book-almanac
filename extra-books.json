@@ -15075,6 +15075,12 @@
         "source": "Analysis",
         "year": 2024,
         "url": "https://doi.org/10.1093/analys/anae084"
+      },
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725819"
       }
     ]
   },
@@ -18461,6 +18467,12 @@
         "source": "Teaching Philosophy",
         "year": 2024,
         "url": "https://www.pdcnet.org/teachphil/content/teachphil_2024_0047_0001_0112_0116"
+      },
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724531"
       }
     ]
   },
@@ -18641,6 +18653,12 @@
         "source": "Journal of Moral Philosophy",
         "year": 2024,
         "url": "https://doi.org/10.1163/17455243-21050007"
+      },
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723251"
       }
     ]
   },
@@ -22465,5 +22483,1349 @@
         "url": "https://doi.org/10.1093/mind/fzab057"
       }
     ]
+  },
+  {
+    "topic": "哲学 · 哲学史",
+    "zh": "合法性的长弧",
+    "title": "The Long Arc of Legality: Hobbes, Kelsen, Hart",
+    "author": "David Dyzenhaus",
+    "pub_year": 2022,
+    "summary": "把霍布斯、凯尔森和哈特置于同一论争中，讨论法律秩序如何要求服从以及合法性怎样约束权力。",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/722121"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "透过幽暗的玻璃窥探",
+    "title": "Spying through a Glass Darkly: The Ethics of Espionage and Counter-intelligence",
+    "author": "Cécile Fabre",
+    "pub_year": 2022,
+    "summary": "追问间谍活动和反情报活动在什么条件下可获正当辩护，并考察欺骗、泄密和政治责任。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/722130"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/38884"
+  },
+  {
+    "topic": "哲学",
+    "zh": "接受高等教育的权利",
+    "title": "The Right to Higher Education: A Political Theory",
+    "author": "Christopher Martin",
+    "pub_year": 2022,
+    "summary": "从平等和个人自主性出发，分析公民凭什么要求获得高等教育，以及公共制度应如何落实这一要求。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/722129"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/38978"
+  },
+  {
+    "topic": "哲学",
+    "zh": "做错事的权利",
+    "title": "The Right to Do Wrong: Morality and the Limits of Law",
+    "author": "Mark Osiel",
+    "pub_year": 2019,
+    "summary": "用法律与社会规范的分工解释为何某些道德上的错事仍应在法律上受到保护。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/722122"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "健康饮食政策与政治哲学",
+    "title": "Healthy Eating Policy and Political Philosophy: A Public Reason Approach",
+    "author": "Anne Barnhill、Matteo Bonotti",
+    "pub_year": 2021,
+    "summary": "把公共理性用于饮食政策，比较政府以健康为由干预选择时可以向意见不一的公民提出哪些理由。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723249"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史 · 哲学",
+    "zh": "康德伦理学、尊严与完善",
+    "title": "Kantian Ethics, Dignity and Perfection",
+    "author": "Paul Formosa",
+    "pub_year": 2017,
+    "summary": "把尊严和可完善性结合起来，讨论康德伦理学如何同时说明对人的尊重与道德能力的发展。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723247"
+      }
+    ],
+    "book_url": "https://www.cambridge.org/core/books/kantian-ethics-dignity-and-perfection/EC0D197403A643694C0586D1775EB619"
+  },
+  {
+    "topic": "哲学",
+    "zh": "自由主义与分配正义",
+    "title": "Liberalism and Distributive Justice",
+    "author": "Samuel Freeman",
+    "pub_year": 2018,
+    "summary": "讨论基本自由、经济制度和分配原则之间的关系，比较罗尔斯式自由主义与其他自由主义方案。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723258"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "运气的作用",
+    "title": "Strokes of Luck: A Study in Moral and Political Philosophy",
+    "author": "Gerald Lang",
+    "pub_year": 2021,
+    "summary": "考察运气如何影响道德责任、生活结果和资源分配，讨论由他人或环境决定的差异何时应被纠正。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723262"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 心灵哲学",
+    "zh": "理性的规则",
+    "title": "Rational Rules: Towards a Theory of Moral Learning",
+    "author": "Shaun Nichols",
+    "pub_year": 2021,
+    "summary": "用关于学习和心理发展的研究解释人如何习得道德规则，又如何根据规则推断陌生情境中的要求。",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723253"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "负责任的公民与不负责任的国家",
+    "title": "Responsible Citizens, Irresponsible States: Should Citizens Pay for Their States’ Wrongdoings?",
+    "author": "Avia Pasternak",
+    "pub_year": 2021,
+    "summary": "区分公民的参与、受益和反对，讨论由谁承担国家行为造成的补偿成本。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723259"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "正义与平等关系",
+    "title": "Justice and Egalitarian Relations",
+    "author": "Christian Schemmel",
+    "pub_year": 2021,
+    "summary": "以如何作为平等者共同生活为起点，说明权力和地位关系怎样影响对分配正义的判断。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723255"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "对自己的义务",
+    "title": "Duty to Self: Moral, Political, and Legal Self-Relation",
+    "author": "Paul Schofield",
+    "pub_year": 2021,
+    "summary": "考察人能否亏欠自己，并将道德上的自我关系与政治社会及法律义务联系起来。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723261"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "民主的法律",
+    "title": "Democratic Law",
+    "author": "Seana Valentine Shiffrin 著，Hannah Ginsborg 编",
+    "pub_year": 2021,
+    "summary": "从公民间的交流解释民主法律的作用，讨论成文法如何表达集体承诺以及公民如何对它负责。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723260"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39160"
+  },
+  {
+    "topic": "科学哲学 · 哲学",
+    "zh": "公共卫生与公共政策的哲学",
+    "title": "Philosophy for Public Health and Public Policy: Beyond the Neglectful State",
+    "author": "James Wilson",
+    "pub_year": 2021,
+    "summary": "以公共卫生政策为例，分析哪些健康风险适合由集体处理，以及国家干预如何获得正当依据。",
+    "fields": [
+      "科学哲学",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723254"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 心灵哲学",
+    "zh": "悲伤：一份哲学指南",
+    "title": "Grief: A Philosophical Guide",
+    "author": "Michael Cholbi",
+    "pub_year": 2022,
+    "summary": "考察丧亲悲伤怎样反映关系在自我理解中的位置，并讨论哀悼在什么意义上能帮助人认识自身。",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724542"
+      }
+    ],
+    "book_url": "https://press.princeton.edu/books/paperback/9780691232737/grief"
+  },
+  {
+    "topic": "哲学 · 人类学",
+    "zh": "贫困、团结与穷人领导的社会运动",
+    "title": "Poverty, Solidarity, and Poor-Led Social Movements",
+    "author": "Monique Deveaux",
+    "pub_year": 2021,
+    "summary": "从贫困群体组织的实践出发，说明反贫困倡议如何受集体行动和政治发言权影响。",
+    "fields": [
+      "哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724532"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39150"
+  },
+  {
+    "topic": "哲学史 · 哲学",
+    "zh": "论负罪",
+    "title": "Being Guilty: Freedom, Responsibility, and Conscience in German Philosophy from Kant to Heidegger",
+    "author": "Guy Elgat",
+    "pub_year": 2021,
+    "summary": "从康德到海德格尔追踪德国哲学对负罪感的理解，比较自由、责任和良知如何关联。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724540"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/38982"
+  },
+  {
+    "topic": "哲学",
+    "zh": "警察的身份危机",
+    "title": "The Police Identity Crisis: Hero, Warrior, Guardian, Algorithm",
+    "author": "Luke William Hunt",
+    "pub_year": 2021,
+    "summary": "借英雄、战士、守护者和算法等角色，讨论警察职责的变化以及不同角色对公共权力的影响。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724541"
+      }
+    ],
+    "book_url": "https://www.routledge.com/The-Police-Identity-Crisis-Hero-Warrior-Guardian-Algorithm/Hunt/p/book/9781003145455"
+  },
+  {
+    "topic": "哲学 · 心灵哲学",
+    "zh": "心灵的荒野西部",
+    "title": "A Wild West of the Mind",
+    "author": "George Sher",
+    "pub_year": 2021,
+    "summary": "考察人在多大程度上能够控制自己的信念与愿望，以此追问对精神活动进行责备的条件。",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724530"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39349"
+  },
+  {
+    "topic": "哲学 · 性别研究",
+    "zh": "不顺从的女性",
+    "title": "Unruly Women: Race, Neocolonialism, and the Hijab",
+    "author": "Falguni A. Sheth",
+    "pub_year": 2022,
+    "summary": "从穆斯林女性与头巾争论入手，分析种族化和新殖民主义如何影响自由主义社会对合宜行为的判断。",
+    "fields": [
+      "哲学",
+      "性别研究"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724524"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/43172"
+  },
+  {
+    "topic": "哲学",
+    "zh": "刑法基础",
+    "title": "Fundamentals of Criminal Law: Responsibility, Culpability, and Wrongdoing",
+    "author": "A. P. Simester",
+    "pub_year": 2021,
+    "summary": "把责任、归责与不法区分开来，讨论这些概念如何解释犯罪构成和国家处罚的正当性。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724534"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39630"
+  },
+  {
+    "topic": "哲学",
+    "zh": "维系民主",
+    "title": "Sustaining Democracy: What We Owe to the Other Side",
+    "author": "Robert B. Talisse",
+    "pub_year": 2021,
+    "summary": "分析极化如何削弱民主所需的公民互动，追问人们对政治对手承担怎样的责任。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724528"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39777"
+  },
+  {
+    "topic": "哲学 · 性别研究",
+    "zh": "色情出版物与法律争议",
+    "title": "Pornography: The Politics of Legal Challenges",
+    "author": "Max Waltman",
+    "pub_year": 2021,
+    "summary": "以不同司法环境中的诉讼和立法为材料，考察对色情出版物的挑战何以受到平等权与言论自由争论的影响。",
+    "fields": [
+      "哲学",
+      "性别研究"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724539"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39804"
+  },
+  {
+    "topic": "哲学 · 哲学史",
+    "zh": "费希特的道德哲学",
+    "title": "Fichte’s Moral Philosophy",
+    "author": "Owen Ware",
+    "pub_year": 2020,
+    "summary": "重建费希特有关自由和义务的论证，并说明早期费希特的道德理论如何继承与发展康德的实践哲学。",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724527"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/32016"
+  },
+  {
+    "topic": "哲学",
+    "zh": "反对死刑",
+    "title": "Against Capital Punishment",
+    "author": "Benjamin S. Yost",
+    "pub_year": 2019,
+    "summary": "从刑事司法的错误与处罚的不可逆性出发，论证死刑制度为何面临特殊的正当性难题。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724535"
+      }
+    ]
+  },
+  {
+    "topic": "分析哲学",
+    "zh": "偏见：非理想认识论研究",
+    "title": "Prejudice: A Study in Non-ideal Epistemology",
+    "author": "Endre Begby",
+    "pub_year": 2021,
+    "summary": "从带有结构偏差的信息环境出发，分析偏见如何形成，并重新评估认识者对自身偏见的责任。",
+    "fields": [
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725820"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "阐明法律",
+    "title": "Elucidating Law",
+    "author": "Julie Dickson",
+    "pub_year": 2022,
+    "summary": "讨论法哲学应该如何揭示法律概念及其实践，考察法律理论需要对其研究对象作出何种评价。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725817"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "开放社会及其复杂性",
+    "title": "The Open Society and Its Complexities",
+    "author": "Gerald Gaus",
+    "pub_year": 2021,
+    "summary": "把复杂系统的观点带入政治哲学，讨论多元社会如何借制度、规则与不同生活实践维持合作。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725807"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39045"
+  },
+  {
+    "topic": "心灵哲学 · 分析哲学",
+    "zh": "欲望即信念",
+    "title": "Desire as Belief: A Study of Desire, Motivation, and Rationality",
+    "author": "Alex Gregory",
+    "pub_year": 2021,
+    "summary": "为把欲望理解为一种规范信念的理论辩护，解释欲望如何推动行动及其如何接受理性评价。",
+    "fields": [
+      "心灵哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725818"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "变革的行动者",
+    "title": "Agents of Change: Political Philosophy in Practice",
+    "author": "Ben Laurence",
+    "pub_year": 2021,
+    "summary": "把政治哲学的关注点扩展至有能力改变不正义制度的行动者，分析实践判断如何依赖可用的策略和力量。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725821"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 性别研究",
+    "zh": "性别批判女性主义",
+    "title": "Gender-Critical Feminism",
+    "author": "Holly Lawford-Smith",
+    "pub_year": 2022,
+    "summary": "陈述作者关于性别阶序、女性主义政治联盟和女性受压迫条件的立场，讨论相关政治概念的边界。",
+    "fields": [
+      "哲学",
+      "性别研究"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725814"
+      }
+    ]
+  },
+  {
+    "topic": "哲学",
+    "zh": "自由主义的自由",
+    "title": "Liberal Freedom: Pluralism, Polarization, and Politics",
+    "author": "Eric MacGilvray",
+    "pub_year": 2022,
+    "summary": "用多元主义与政治极化的背景解释自由主义自由，考察不同观点的公民如何在共享制度中维持自由。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725813"
+      }
+    ]
+  },
+  {
+    "topic": "心灵哲学",
+    "zh": "情绪是感受价值",
+    "title": "Emotion as Feeling towards Value: A Theory of Emotional Experience",
+    "author": "Jonathan Mitchell",
+    "pub_year": 2021,
+    "summary": "提出以感受价值解释情绪经验的理论，并比较它与把情绪理解为判断、知觉或单纯感觉的观点。",
+    "fields": [
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725822"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/39153"
+  },
+  {
+    "topic": "哲学",
+    "zh": "剥削、伦理与法律",
+    "title": "Exploitation, Ethics and Law: Violating the Ethos of the Doctor-Patient Relationship",
+    "author": "Suzanne Ost、Hazel Biggs",
+    "pub_year": 2021,
+    "summary": "从医患关系中的权力和依赖出发，分析剥削如何发生，以及专业伦理与法律分别能提供哪些约束。",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725810"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学",
+    "zh": "规范性的根源",
+    "title": "The Roots of Normativity",
+    "author": "Joseph Raz 著，Ulrike Heuer 编",
+    "pub_year": 2022,
+    "summary": "汇集关于理由、自治、价值和规范性的研究，探讨行动理由及其对人的约束如何成立。",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Ethics",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725812"
+      }
+    ],
+    "book_url": "https://academic.oup.com/book/38775"
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "剑桥古希腊罗马科学指南",
+    "title": "The Cambridge Companion to Ancient Greek and Roman Science",
+    "author": "Liba Taub 编",
+    "pub_year": 2020,
+    "summary": "按学科与实践介绍希腊罗马世界的数学、天文、医学与自然研究，并把文本放回古代知识生活中解读。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723687"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "身体作为灵魂的镜子",
+    "title": "The Body as a Mirror of the Soul: Physiognomy from Antiquity to the Renaissance",
+    "author": "Lisa Devriese 编",
+    "pub_year": 2021,
+    "summary": "追踪从古代到文艺复兴的相术传统，考察人们如何从身体外形推断性格以及此类推断怎样进入医学和文化。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723688"
+      }
+    ],
+    "book_url": "https://lup.be/book/the-body-as-a-mirror-of-the-soul/"
+  },
+  {
+    "topic": "科学哲学 · 媒介学",
+    "zh": "近代早期草药书与图书贸易",
+    "title": "Early Modern Herbals and the Book Trade: English Stationers and the Commodification of Botany",
+    "author": "Sarah Neville",
+    "pub_year": 2022,
+    "summary": "以英格兰草药书为例，分析书商、出版和印刷成本怎样影响植物知识的编排与流通。",
+    "fields": [
+      "科学哲学",
+      "媒介学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723693"
+      }
+    ],
+    "book_url": "https://www.cambridge.org/core/books/early-modern-herbals-and-the-book-trade/F965A0A1C46EF975CE21A09A0A57EE63"
+  },
+  {
+    "topic": "文学与诗学 · 批评与文化理论",
+    "zh": "没有人类的虚构",
+    "title": "Fiction without Humanity: Person, Animal, Thing in Early Enlightenment Literature and Culture",
+    "author": "Lynn Festa",
+    "pub_year": 2019,
+    "summary": "借启蒙时期的物叙事和动物叙事，考察人格、主体与人类边界如何被文学形式重新塑造。",
+    "fields": [
+      "文学与诗学",
+      "批评与文化理论"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723689"
+      }
+    ],
+    "book_url": "https://www.pennpress.org/9780812251319/fiction-without-humanity/"
+  },
+  {
+    "topic": "人类学 · 残障研究",
+    "zh": "近代早期日本的盲人",
+    "title": "Blind in Early Modern Japan: Disability, Medicine, and Identity",
+    "author": "Wei Yu Wayne Tan",
+    "pub_year": 2022,
+    "summary": "从医学记录和社会制度出发，讨论盲人怎样形成身份、建立职业网络，并参与近代早期日本社会。",
+    "fields": [
+      "人类学",
+      "残障研究"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723692"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 生态人文",
+    "zh": "伊拉斯谟·达尔文的花园",
+    "title": "Erasmus Darwin’s Gardens: Medicine, Agriculture and the Enlightenment Sciences",
+    "author": "Paul A. Elliott",
+    "pub_year": 2021,
+    "summary": "以花园与植物实践为线索，把伊拉斯谟·达尔文的医学、农业和自然研究放回英国启蒙时代。",
+    "fields": [
+      "科学哲学",
+      "生态人文"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723691"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 人类学",
+    "zh": "世界屋脊上的科学",
+    "title": "Science on the Roof of the World: Empire and the Remaking of the Himalaya",
+    "author": "Lachlan Fleetwood",
+    "pub_year": 2022,
+    "summary": "追踪喜马拉雅的测绘、旅行和高海拔观察，解释帝国网络如何把当地经验转化为科学资料。",
+    "fields": [
+      "科学哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/723683"
+      }
+    ],
+    "book_url": "https://www.cambridge.org/core/books/science-on-the-roof-of-the-world/5E7BA0430A766D7008017E1E4F1231DE"
+  },
+  {
+    "topic": "科学哲学",
+    "zh": "生物学史",
+    "title": "A History of Biology",
+    "author": "Michel Morange 著，Teresa Lavender Fagan、Joseph Muise 译",
+    "pub_year": 2021,
+    "summary": "梳理关于生命的研究如何发展为不同的实验学科，并讨论进化论、遗传学和分子生物学的关系。",
+    "fields": [
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724767"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 人类学",
+    "zh": "复方药物",
+    "title": "Compound Remedies: Galenic Pharmacy from the Ancient Mediterranean to New Spain",
+    "author": "Paula S. De Vos",
+    "pub_year": 2020,
+    "summary": "循着药方、药材与制作技术的传播，追踪盖伦药学如何从地中海世界转入新西班牙。",
+    "fields": [
+      "科学哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724763"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 物理",
+    "zh": "科学中的恶魔",
+    "title": "Bedeviled: A Shadow History of Demons in Science",
+    "author": "Jimena Canales",
+    "pub_year": 2020,
+    "summary": "追踪科学思想实验中的假想恶魔，从麦克斯韦到现代物理，考察这类虚构角色怎样标出理论的边界。",
+    "fields": [
+      "科学哲学",
+      "物理"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724764"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 人类学",
+    "zh": "自然的完美",
+    "title": "The Perfection of Nature: Animals, Breeding, and Race in the Renaissance",
+    "author": "Mackenzie Cooley",
+    "pub_year": 2022,
+    "summary": "把文艺复兴时期的动物繁殖、育种和谱系知识联系起来，分析它们如何参与早期种族分类的形成。",
+    "fields": [
+      "科学哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724926"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 美学",
+    "zh": "审美科学",
+    "title": "Aesthetic Science: Representing Nature in the Royal Society of London, 1650–1720",
+    "author": "Alexander Wragge-Morley",
+    "pub_year": 2020,
+    "summary": "研究伦敦皇家学会成员怎样借图像、文字与标本组织感官经验，并将其转化为可交流的自然知识。",
+    "fields": [
+      "科学哲学",
+      "美学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/724955"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "模式的世界",
+    "title": "World of Patterns: A Global History of Knowledge",
+    "author": "Rens Bod 著，Leston Buell 译",
+    "pub_year": 2022,
+    "summary": "从不同地区的人文与自然研究出发，追踪识别模式和推导原则的活动如何跨越学科发展。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/725930"
+      }
+    ],
+    "book_url": "https://www.press.jhu.edu/books/title/12442/world-patterns"
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "界定自然的边界",
+    "title": "Defining Nature’s Limits: The Roman Inquisition and the Boundaries of Science",
+    "author": "Neil Tarrant",
+    "pub_year": 2022,
+    "summary": "借罗马宗教裁判所的档案研究禁书、异端与自然哲学的分界，讨论宗教审查如何改变科学活动的条件。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/726109"
+      }
+    ]
+  },
+  {
+    "topic": "艺术史 · 科学哲学",
+    "zh": "诸天的不协和",
+    "title": "Disharmony of the Spheres: The Europe of Holbein’s \"Ambassadors.\"",
+    "author": "Jennifer Nelson",
+    "pub_year": 2019,
+    "summary": "围绕霍尔拜因《两位大使》的图像、仪器和透视，分析画中不同的知识传统与欧洲政治语境。",
+    "fields": [
+      "艺术史",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/726115"
+      }
+    ],
+    "book_url": "https://www.psupress.org/books/titles/978-0-271-08340-7.html"
+  },
+  {
+    "topic": "艺术史 · 科学哲学",
+    "zh": "爱贝之学",
+    "title": "Conchophilia: Shells, Art, and Curiosity in Early Modern Europe",
+    "author": "Marisa Anne Bass、Anne Goldgar、Hanneke Grootenboer、Claudia Swan 编",
+    "pub_year": 2021,
+    "summary": "把贝壳放进收藏、贸易、图像和自然研究中考察，说明对材料的好奇如何联系艺术与知识。",
+    "fields": [
+      "艺术史",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/726110"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "启示下的科学",
+    "title": "Revealed Sciences: The Natural Sciences in Islam in Seventeenth-Century Morocco",
+    "author": "Justin K. Stearns",
+    "pub_year": 2021,
+    "summary": "通过十七世纪摩洛哥的手稿和学者网络，考察伊斯兰知识传统如何容纳并发展自然科学。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/726116"
+      }
+    ]
+  },
+  {
+    "topic": "艺术史 · 科学哲学",
+    "zh": "用火作画",
+    "title": "Painting with Fire: Sir Joshua Reynolds, Photography, and the Temporally Evolving Chemical Object",
+    "author": "Matthew C. Hunter",
+    "pub_year": 2019,
+    "summary": "从雷诺兹的材料实验出发，将绘画与早期摄影并置，分析化学变化如何成为图像制作和保存的一部分。",
+    "fields": [
+      "艺术史",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/726129"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 人类学",
+    "zh": "牛津全球药物史手册",
+    "title": "The Oxford Handbook of Global Drug History",
+    "author": "Paul Gootenberg 编",
+    "pub_year": 2022,
+    "summary": "以多地区和多时期的案例探讨精神活性物质的生产、流通与监管，比较医疗、贸易和政治分类。",
+    "fields": [
+      "科学哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727193"
+      }
+    ]
+  },
+  {
+    "topic": "生态人文 · 哲学史",
+    "zh": "明日的自然",
+    "title": "The Nature of Tomorrow: A History of the Environmental Future",
+    "author": "Michael Rawson",
+    "pub_year": 2021,
+    "summary": "考察近代以来人们怎样想象未来的环境与资源，以及增长观念怎样影响这些预期。",
+    "fields": [
+      "生态人文",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727197"
+      }
+    ]
+  },
+  {
+    "topic": "艺术史 · 科学哲学",
+    "zh": "模型实践",
+    "title": "Modelwork: The Material Culture of Making and Knowing",
+    "author": "Martin Brückner、Sandy Isenstadt、Sarah Wasserman 编",
+    "pub_year": 2021,
+    "summary": "从建筑模型到科学装置，比较模型的制作和使用如何帮助人认识尚未建成或难以直接观察的对象。",
+    "fields": [
+      "艺术史",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727235"
+      }
+    ],
+    "book_url": "https://www.upress.umn.edu/9781517910891/modelwork/"
+  },
+  {
+    "topic": "科学哲学 · 艺术史",
+    "zh": "从亲历经验到文字",
+    "title": "From Lived Experience to the Written Word: Reconstructing Practical Knowledge in the Early Modern World",
+    "author": "Pamela H. Smith",
+    "pub_year": 2022,
+    "summary": "以工艺笔记与历史材料重建早期近代技艺，研究动手经验如何被写下、传递与重新实践。",
+    "fields": [
+      "科学哲学",
+      "艺术史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727486"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 哲学史",
+    "zh": "拉内拉夫人",
+    "title": "Lady Ranelagh: The Incomparable Life of Robert Boyle’s Sister",
+    "author": "Michelle DiMeo",
+    "pub_year": 2021,
+    "summary": "利用通信和手稿重建凯瑟琳·琼斯的知识活动，说明她在医药实践、宗教交流和波义耳研究网络中的作用。",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727569"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 艺术史",
+    "zh": "追寻经度",
+    "title": "Looking for Longitude: A Cultural History",
+    "author": "Katy Barrett",
+    "pub_year": 2022,
+    "summary": "把测定经度放进航海、视觉文化和公众争论，考察精确测量怎样成为十八世纪英国社会关注的问题。",
+    "fields": [
+      "科学哲学",
+      "艺术史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727487"
+      }
+    ],
+    "book_url": "https://www.jstor.org/stable/j.ctv32nxx22"
+  },
+  {
+    "topic": "科学哲学 · 媒介学",
+    "zh": "星辰疆域",
+    "title": "Star Territory: Printing the Universe in Nineteenth-Century America",
+    "author": "Gordon Fraser",
+    "pub_year": 2021,
+    "summary": "研究十九世纪美国报刊怎样传播天文学，并把宇宙想象用于讨论疆域、帝国与政治共同体。",
+    "fields": [
+      "科学哲学",
+      "媒介学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2023,
+        "url": "https://doi.org/10.1086/727571"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史 · 哲学",
+    "zh": "黑格尔论存在",
+    "title": "Hegel on Being",
+    "author": "Stephen Houlgate",
+    "pub_year": 2021,
+    "summary": "以两卷细读黑格尔《逻辑学》的存在论，从质、量和尺度之间的过渡重建其范畴推演。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "研讨会",
+        "source": "Hegel Bulletin",
+        "year": 2023,
+        "url": "https://doi.org/10.1017/hgl.2023.29"
+      },
+      {
+        "kind": "研讨会",
+        "source": "Hegel Bulletin",
+        "year": 2023,
+        "url": "https://doi.org/10.1017/hgl.2023.25"
+      },
+      {
+        "kind": "研讨会",
+        "source": "Hegel Bulletin",
+        "year": 2023,
+        "url": "https://doi.org/10.1017/hgl.2023.26"
+      },
+      {
+        "kind": "研讨会",
+        "source": "Hegel Bulletin",
+        "year": 2023,
+        "url": "https://doi.org/10.1017/hgl.2023.30"
+      }
+    ],
+    "book_url": "https://www.bloomsbury.com/uk/hegel-on-being-9781350458581/"
+  },
+  {
+    "topic": "科学哲学",
+    "zh": "科学如何解释世界",
+    "title": "Understanding How Science Explains the World",
+    "author": "Kevin McCain",
+    "pub_year": 2022,
+    "summary": "用科学史与日常推理的实例说明解释和预测的区别，并比较不同科学解释模型。",
+    "fields": [
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Metascience",
+        "year": 2023,
+        "url": "https://doi.org/10.1007/s11016-022-00832-7"
+      }
+    ],
+    "book_url": "https://www.cambridge.org/core/books/understanding-how-science-explains-the-world/067C2693D855D38A6415A176C533AA8D"
+  },
+  {
+    "topic": "科学哲学",
+    "zh": "科学中的机制：方法还是形而上学？",
+    "title": "Mechanisms in Science: Method or Metaphysics?",
+    "author": "Stavros Ioannidis、Stathis Psillos",
+    "pub_year": 2022,
+    "summary": "区分用机制研究具体因果过程与把机制视为世界的基本结构，追问机制解释需要怎样的形而上学前提。",
+    "fields": [
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Metascience",
+        "year": 2023,
+        "url": "https://doi.org/10.1007/s11016-022-00831-8"
+      }
+    ],
+    "book_url": "https://doi.org/10.1017/9781009019668"
+  },
+  {
+    "topic": "德语 · 科学哲学",
+    "zh": "裂隙与接合",
+    "title": "Spalt und Fuge: Eine Phänomenologie des Experiments",
+    "author": "Hans-Jörg Rheinberger",
+    "pub_year": 2021,
+    "summary": "通过实验中的装置、材料与操作，考察知识对象怎样在反复试验中分化、连接并获得暂时的稳定。",
+    "fields": [
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Metascience",
+        "year": 2023,
+        "url": "https://doi.org/10.1007/s11016-022-00811-y"
+      }
+    ],
+    "book_url": "https://www.suhrkamp.de/rights/book/hans-joerg-rheinberger-split-and-splice-fr-9783518299432"
+  },
+  {
+    "topic": "艺术史 · 艺术",
+    "zh": "双左脚大师",
+    "title": "Master of the Two Left Feet: Morris Hirshfield Rediscovered",
+    "author": "Richard Meyer",
+    "pub_year": 2022,
+    "summary": "以画家莫里斯·赫什菲尔德的创作与展览经历为中心，考察自学艺术如何进入二十世纪博物馆和现代主义叙事。",
+    "fields": [
+      "艺术史",
+      "艺术"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Oxford Art Journal",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/oxartj/kcad004"
+      }
+    ],
+    "book_url": "https://mitpressbookstore.mit.edu/book/9780262047289"
+  },
+  {
+    "topic": "艺术史 · 美学",
+    "zh": "激进的毕加索",
+    "title": "Radical Picasso: The Use Value of Genius",
+    "author": "C. F. B. Miller",
+    "pub_year": 2022,
+    "summary": "重读毕加索的作品与批评史，追问围绕天才的传统想象如何影响观众对作品中形式冲突的理解。",
+    "fields": [
+      "艺术史",
+      "美学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Oxford Art Journal",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/oxartj/kcad035"
+      }
+    ],
+    "book_url": "https://www.ucpress.edu/books/radical-picasso/hardcover"
   }
 ]
