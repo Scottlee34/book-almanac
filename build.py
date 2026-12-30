@@ -74,13 +74,22 @@ def parse_awards_base(path: Path) -> tuple[list, list, dict]:
     )
 
 
+def parse_domains(template: str) -> set[str]:
+    """Read the allowed field names from the page's own filter list."""
+    m = re.search(r"const domains=\[(.*?)\];", template, re.S)
+    names = set(re.findall(r"'([^']+)'", m.group(1))) if m else set()
+    if not names:
+        raise ValueError("Could not parse the domains list from site-template.html")
+    return names
+
+
 def format_source_label(kind: str, source: str) -> str:
     if (source, kind) in SPECIAL_SOURCE_LABELS:
         return SPECIAL_SOURCE_LABELS[(source, kind)]
     return f"{kind}提及 · {source}"
 
 
-def build_extra_rows(extra: list[dict], pub_years: dict) -> tuple[list, dict]:
+def build_extra_rows(extra: list[dict], pub_years: dict, domains: set[str]) -> tuple[list, dict]:
     merged_pub_years = dict(pub_years)
     rows = []
     warnings = []
@@ -89,8 +98,18 @@ def build_extra_rows(extra: list[dict], pub_years: dict) -> tuple[list, dict]:
         for req in ("topic", "zh", "title", "author", "summary", "fields", "sources"):
             if req not in item:
                 raise ValueError(f"extra-books.json[{idx}] missing required field: {req}")
+            value = item[req]
+            if not (value.strip() if isinstance(value, str) else value):
+                raise ValueError(f"extra-books.json[{idx}] ({item.get('title')}) has empty required field: {req}")
         if "pub_year" not in item:
             raise ValueError(f"extra-books.json[{idx}] ({item['title']}) missing pub_year (use null if unknown)")
+        if isinstance(item["pub_year"], str) and not item["pub_year"].strip():
+            raise ValueError(f"extra-books.json[{idx}] ({item['title']}) has empty pub_year (use null if unknown)")
+        if not isinstance(item["fields"], list):
+            raise ValueError(f"extra-books.json[{idx}] ({item['title']}) fields must be a list")
+        unknown = [f for f in item["fields"] if f not in domains]
+        if unknown:
+            raise ValueError(f"extra-books.json[{idx}] ({item['title']}) has unknown fields: {', '.join(map(str, unknown))}")
 
         title = item["title"]
         py = item["pub_year"]
@@ -154,7 +173,7 @@ def main() -> None:
     pub_years = json.loads((ROOT / "pub-years.json").read_text(encoding="utf-8"))
     template = (ROOT / "site-template.html").read_text(encoding="utf-8")
 
-    extra_rows, merged_pub_years = build_extra_rows(extra, pub_years)
+    extra_rows, merged_pub_years = build_extra_rows(extra, pub_years, parse_domains(template))
     pushed_data = oxford["rows"] + extra_rows
 
     def dump(obj) -> str:
