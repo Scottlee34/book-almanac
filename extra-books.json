@@ -931,6 +931,12 @@
         "source": "Analysis",
         "year": 2025,
         "url": "https://doi.org/10.1093/analys/anaf013"
+      },
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzac003"
       }
     ]
   },
@@ -5789,6 +5795,18 @@
         "source": "Mind",
         "year": 2024,
         "url": "https://doi.org/10.1093/mind/fzae032"
+      },
+      {
+        "kind": "研讨会",
+        "source": "Analysis",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/analys/anac057"
+      },
+      {
+        "kind": "书评",
+        "source": "Notre Dame Philosophical Reviews",
+        "year": 2023,
+        "url": "https://ndpr.nd.edu/reviews/the-border-between-seeing-and-thinking/"
       }
     ]
   },
@@ -20841,6 +20859,1610 @@
         "source": "Zeitschrift für philosophische Forschung",
         "year": 2023,
         "url": "https://doi.org/10.3196/004433023838087430"
+      }
+    ]
+  },
+  {
+    "title": "Suppose and Tell: The Semantics and Heuristics of Conditionals",
+    "zh": "假设与告知",
+    "author": "Timothy Williamson",
+    "fields": [
+      "逻辑学",
+      "分析哲学"
+    ],
+    "topic": "逻辑学 · 分析哲学",
+    "pub_year": 2020,
+    "summary": "区分条件句的真值条件与人们判断它们时使用的启发式，解释为什么有些推理直觉会偏离经典语义。",
+    "book_url": "https://academic.oup.com/book/33762",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab049"
+      }
+    ]
+  },
+  {
+    "title": "Ethics Beyond the Limits: New Essays on Bernard Williams’ Ethics and the Limits of Philosophy",
+    "zh": "伦理学的界限之外",
+    "author": "Sophie Grace Chappell、Marcel van Ackeren 编",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2019,
+    "summary": "以伯纳德·威廉斯的《伦理学与哲学的限度》为中心，讨论道德理论、历史解释和伦理反思的关系。",
+    "book_url": "https://www.routledge.com/Ethics-Beyond-the-Limits-New-Essays-on-Bernard-Williams-Ethics-and-the/Chappell-van-Ackeren/p/book/9780367582098",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzaa077"
+      }
+    ]
+  },
+  {
+    "title": "Nietzsche on the Decadence and Flourishing of Culture",
+    "zh": "尼采论文化的衰败与繁荣",
+    "author": "Andrew Huddleston",
+    "fields": [
+      "哲学史",
+      "美学"
+    ],
+    "topic": "哲学史 · 美学",
+    "pub_year": 2019,
+    "summary": "从尼采的艺术、价值和群体生活讨论出发，考察文化如何发展出卓越成果，又在哪些条件下走向衰败。",
+    "book_url": "https://academic.oup.com/book/34891?searchresult=1",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab038"
+      }
+    ]
+  },
+  {
+    "title": "Conscious Experience: A Logical Inquiry",
+    "zh": "有意识的经验",
+    "author": "Anil Gupta",
+    "fields": [
+      "心灵哲学",
+      "逻辑学"
+    ],
+    "topic": "心灵哲学 · 逻辑学",
+    "pub_year": 2019,
+    "summary": "分析感官经验怎样使判断获得理性的根据，并追问这一作用能否由经验本身提供的命题内容来解释。",
+    "book_url": "https://search.worldcat.org/title/1080520703",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab044"
+      }
+    ]
+  },
+  {
+    "title": "Recognition: A Chapter in the History of European Ideas",
+    "zh": "承认：欧洲思想史的一章",
+    "author": "Axel Honneth",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "topic": "哲学史 · 哲学",
+    "pub_year": 2020,
+    "summary": "比较法国、英国和德国思想中的承认观，讨论个人如何借助他人的评价和制度安排形成自主性。",
+    "book_url": "https://www.cambridge.org/core/books/abs/recognition/recognition/B30A972B1A14136927A3ECF2E34BF8C3",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab058"
+      }
+    ]
+  },
+  {
+    "title": "Nietzsche’s Metaphilosophy: The Nature, Method, and Aims of Philosophy",
+    "zh": "尼采的元哲学",
+    "author": "Paul S. Loeb、Matthew Meyer 编",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2019,
+    "summary": "考察尼采对真理、论证、思想实验和哲学写作的理解，追问他如何看待哲学本身的任务。",
+    "book_url": "https://www.cambridge.org/core/books/abs/nietzsches-metaphilosophy/nietzsches-metaphilosophy/4E097CE80470F89C529BB12FDC6E61EC",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab067"
+      }
+    ]
+  },
+  {
+    "title": "Realisms Interlinked: Objects, Subjects, and Other Subjects",
+    "zh": "相互关联的实在论",
+    "author": "Arindam Chakrabarti",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "topic": "哲学 · 心灵哲学",
+    "pub_year": 2019,
+    "summary": "把对象、自我与他人的实在性放在一起讨论，并利用印度哲学和当代形而上学的论证相互检验。",
+    "book_url": "https://www.bloomsbury.com/us/realisms-interlinked-9781350250079/",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab073"
+      }
+    ]
+  },
+  {
+    "title": "Spinoza on Learning to Live Together",
+    "zh": "斯宾诺莎论学习共同生活",
+    "author": "Susan James",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "通过斯宾诺莎对情感、知识和政治的论述，解释人怎样在共同生活中发展更自由的实践。",
+    "book_url": "https://academic.oup.com/book/32026",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab081"
+      }
+    ]
+  },
+  {
+    "title": "Fiction: A Philosophical Analysis",
+    "zh": "虚构：一种哲学分析",
+    "author": "Catharine Abell",
+    "fields": [
+      "美学",
+      "分析哲学"
+    ],
+    "topic": "美学 · 分析哲学",
+    "pub_year": 2020,
+    "summary": "探讨作品如何借社会惯例成为虚构，解释虚构内容及读者对它产生的理解和情感。",
+    "book_url": "https://academic.oup.com/book/36828",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab087"
+      }
+    ]
+  },
+  {
+    "title": "The Undivided Self: Aristotle and the ‘Mind-Body Problem’",
+    "zh": "不可分割的自我",
+    "author": "David Charles",
+    "fields": [
+      "哲学史",
+      "心灵哲学"
+    ],
+    "topic": "哲学史 · 心灵哲学",
+    "pub_year": 2021,
+    "summary": "重读亚里士多德的灵魂论，分析感知、欲望等活动之中形式与物质为何紧密相连。",
+    "book_url": "https://academic.oup.com/book/39488",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab091"
+      }
+    ]
+  },
+  {
+    "title": "The Metaphysics of Representation",
+    "zh": "表征的形而上学",
+    "author": "J. Robert G. Williams",
+    "fields": [
+      "分析哲学",
+      "心灵哲学"
+    ],
+    "topic": "分析哲学 · 心灵哲学",
+    "pub_year": 2020,
+    "summary": "考察思想与语言怎样取得表征内容，并讨论理性解释在确定内容时发挥的作用。",
+    "book_url": "https://academic.oup.com/book/33789",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab015"
+      }
+    ]
+  },
+  {
+    "title": "Aristotle on Shame and Learning to be Good",
+    "zh": "亚里士多德论羞耻与学习为善",
+    "author": "Marta Jimenez",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "从品格养成出发，讨论羞耻如何帮助学习者认识何谓可耻，并逐渐习得行动的理由。",
+    "book_url": "https://academic.oup.com/book/39483",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab072"
+      }
+    ]
+  },
+  {
+    "title": "Constructing Practical Reasons",
+    "zh": "构造实践理由",
+    "author": "Andreas Müller",
+    "fields": [
+      "分析哲学",
+      "哲学"
+    ],
+    "topic": "分析哲学 · 哲学",
+    "pub_year": 2020,
+    "summary": "研究行动何以有理由，考察实践推理和行动立场能否为规范判断提供基础。",
+    "book_url": "https://academic.oup.com/book/33433",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab089"
+      }
+    ]
+  },
+  {
+    "title": "Necessity Lost: Modality and Logic in Early Analytic Philosophy, vol. 1",
+    "zh": "失落的必然性",
+    "author": "Sanford Shieh",
+    "fields": [
+      "哲学史",
+      "分析哲学",
+      "逻辑学"
+    ],
+    "topic": "哲学史 · 分析哲学 · 逻辑学",
+    "pub_year": 2019,
+    "summary": "重建弗雷格、罗素等人处理模态与逻辑的方式，说明关于必然性的选择怎样塑造早期分析哲学。",
+    "book_url": "https://academic.oup.com/book/35312",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab093"
+      }
+    ]
+  },
+  {
+    "title": "The Epistemic Innocence of Irrational Beliefs",
+    "zh": "非理性信念的认识论无辜性",
+    "author": "Lisa Bortolotti",
+    "fields": [
+      "心灵哲学",
+      "分析哲学"
+    ],
+    "topic": "心灵哲学 · 分析哲学",
+    "pub_year": 2020,
+    "summary": "以妄想、记忆错误等为例，讨论有认知缺陷的信念在特定条件下如何保住其他认识利益。",
+    "book_url": "https://academic.oup.com/book/33683",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab037"
+      }
+    ]
+  },
+  {
+    "title": "The Ethical Demand",
+    "zh": "伦理的要求",
+    "author": "K. E. Løgstrup",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2020,
+    "summary": "从日常信任和人际依赖出发，提出我们始终有责任照管他人交到我们手里的那一部分生活。录入该书评所论的新版英译。",
+    "book_url": "https://academic.oup.com/book/40536",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab043"
+      }
+    ]
+  },
+  {
+    "title": "Descartes and the Ontology of Everyday Life",
+    "zh": "笛卡尔与日常生活的本体论",
+    "author": "Deborah J. Brown、Calvin G. Normore",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2019,
+    "summary": "从笛卡尔的物质、个体与组合关系入手，考察日常对象如何在他的形而上学中取得地位。",
+    "book_url": "https://academic.oup.com/book/32221",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab059"
+      }
+    ]
+  },
+  {
+    "title": "Portraits and Philosophy",
+    "zh": "肖像与哲学",
+    "author": "Hans Maes 编",
+    "fields": [
+      "艺术",
+      "美学"
+    ],
+    "topic": "艺术 · 美学",
+    "pub_year": 2020,
+    "summary": "由绘画和摄影中的肖像出发，讨论相似、身份、可辨识性，以及观看者如何理解被描绘的人。",
+    "book_url": "https://www.routledge.com/Portraits-and-Philosophy/Maes/p/book/9780429199370",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab068"
+      }
+    ]
+  },
+  {
+    "title": "The Shape of Agency",
+    "zh": "能动性的形态",
+    "author": "Joshua Shepherd",
+    "fields": [
+      "心灵哲学",
+      "分析哲学"
+    ],
+    "topic": "心灵哲学 · 分析哲学",
+    "pub_year": 2021,
+    "summary": "把行动控制、技能与实践知识纳入同一框架，分析人在什么意义上能够引导自己的行动。",
+    "book_url": "https://academic.oup.com/book/40525",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab090"
+      }
+    ]
+  },
+  {
+    "title": "Immigration and Freedom",
+    "zh": "移民与自由",
+    "author": "Chandran Kukathas",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2021,
+    "summary": "从行政监控和社会参与切入，讨论执行移民管制怎样同时影响迁入者和社会成员的自由。",
+    "book_url": "https://press.princeton.edu/books/hardcover/9780691189680/immigration-and-freedom",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzac005"
+      }
+    ]
+  },
+  {
+    "title": "Listening to Reason in Plato and Aristotle",
+    "zh": "聆听柏拉图与亚里士多德的理性",
+    "author": "Dominic Scott",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "比较两位哲学家对听众、论证和说服的理解，追问理性话语如何改变人的信念与行动。",
+    "book_url": "https://academic.oup.com/book/33447",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab052"
+      }
+    ]
+  },
+  {
+    "title": "Plato and the Mythic Tradition in Political Thought",
+    "zh": "柏拉图与政治思想的神话传统",
+    "author": "Tae-Yeoun Keum",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "以柏拉图的神话叙事为线索，追踪神话作为思考政治秩序的一种方式如何进入后世传统。",
+    "book_url": "https://www.jstor.org/stable/j.ctv18kc13m",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab056"
+      }
+    ]
+  },
+  {
+    "title": "Anton Wilhelm Amo’s Philosophical Dissertations on Mind and Body",
+    "zh": "安东·威廉·阿莫论心灵与身体",
+    "author": "Anton Wilhelm Amo 著，Stephen Menn、Justin E. H. Smith 编译",
+    "fields": [
+      "哲学史",
+      "心灵哲学"
+    ],
+    "topic": "哲学史 · 心灵哲学",
+    "pub_year": 2020,
+    "summary": "编译阿莫关于心身关系与哲学方法的论著，并将他的论证放回十八世纪学术语境。",
+    "book_url": "https://academic.oup.com/book/36618",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab062"
+      }
+    ]
+  },
+  {
+    "title": "Knowing By Perceiving",
+    "zh": "通过感知而认识",
+    "author": "Alan Millar",
+    "fields": [
+      "分析哲学",
+      "心灵哲学"
+    ],
+    "topic": "分析哲学 · 心灵哲学",
+    "pub_year": 2019,
+    "summary": "从知觉识别的实例出发，解释凭所见而知与仅有正确判断之间的差别。",
+    "book_url": "https://academic.oup.com/book/9803",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab065"
+      }
+    ]
+  },
+  {
+    "title": "Pathways to Alternative Epistemologies in Africa",
+    "zh": "通往非洲其他认识论的路径",
+    "author": "Adeshina Afolayan、Olajumoke Yacob-Haliso、Samuel Ojo Oloruntoba 编",
+    "fields": [
+      "哲学",
+      "人类学"
+    ],
+    "topic": "哲学 · 人类学",
+    "pub_year": 2021,
+    "summary": "讨论语言、殖民经历与政治制度怎样影响知识生产，并介绍来自非洲不同思想传统的认识论资源。",
+    "book_url": "https://link.springer.com/book/10.1007/978-3-030-60652-7",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab097"
+      }
+    ]
+  },
+  {
+    "title": "The Rational Mind",
+    "zh": "理性的心灵",
+    "author": "Scott Sturgeon",
+    "fields": [
+      "心灵哲学",
+      "分析哲学"
+    ],
+    "topic": "心灵哲学 · 分析哲学",
+    "pub_year": 2020,
+    "summary": "考察信念、确信程度和理性判断怎样组织在一起，讨论人如何凭证据调整认知态度。",
+    "book_url": "https://academic.oup.com/book/36771",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab014"
+      }
+    ]
+  },
+  {
+    "title": "Shadows of Syntax: Revitalizing Logical and Mathematical Conventionalism",
+    "zh": "句法的影子",
+    "author": "Jared Warren",
+    "fields": [
+      "逻辑学",
+      "数学",
+      "分析哲学"
+    ],
+    "topic": "逻辑学 · 数学 · 分析哲学",
+    "pub_year": 2020,
+    "summary": "重建逻辑与数学的约定论，讨论语言规则如何解释基本推理和抽象知识的地位。",
+    "book_url": "https://academic.oup.com/book/33536",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab054"
+      }
+    ]
+  },
+  {
+    "title": "Sex, Love, and Gender: A Kantian Theory",
+    "zh": "性、爱与性别",
+    "author": "Helga Varden",
+    "fields": [
+      "哲学",
+      "哲学史",
+      "性别研究"
+    ],
+    "topic": "哲学 · 哲学史 · 性别研究",
+    "pub_year": 2020,
+    "summary": "从康德的自由与人格观发展性伦理，处理爱欲、性别身份与不公正的社会条件之间的关系。",
+    "book_url": "https://academic.oup.com/book/36583",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab066"
+      }
+    ]
+  },
+  {
+    "title": "Causation in Psychology",
+    "zh": "心理学中的因果性",
+    "author": "John Campbell",
+    "fields": [
+      "心灵哲学",
+      "科学哲学"
+    ],
+    "topic": "心灵哲学 · 科学哲学",
+    "pub_year": 2020,
+    "summary": "讨论心理解释中什么可以充当原因，并考察从心理变量到具体行动的因果说明有何特点。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab071"
+      }
+    ]
+  },
+  {
+    "title": "The Epistemology of Groups",
+    "zh": "群体认识论",
+    "author": "Jennifer Lackey",
+    "fields": [
+      "分析哲学"
+    ],
+    "topic": "分析哲学",
+    "pub_year": 2021,
+    "summary": "以陪审团等群体为例，讨论群体如何形成信念、持有知识以及承担认识责任。",
+    "book_url": "https://academic.oup.com/book/31841",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab077"
+      }
+    ]
+  },
+  {
+    "title": "Real Likenesses: Representation in Paintings, Photographs, and Novels",
+    "zh": "真实的相似",
+    "author": "Michael Morris",
+    "fields": [
+      "艺术",
+      "美学"
+    ],
+    "topic": "艺术 · 美学",
+    "pub_year": 2020,
+    "summary": "比较绘画、照片和小说的再现方式，解释为什么相似性在再现问题中有作用却不足以单独定案。",
+    "book_url": "https://academic.oup.com/book/33767",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab079"
+      }
+    ]
+  },
+  {
+    "title": "The Scientific Imagination: Philosophical and Psychological Perspectives",
+    "zh": "科学想象力",
+    "author": "Arnon Levy、Peter Godfrey-Smith 编",
+    "fields": [
+      "科学哲学",
+      "心灵哲学"
+    ],
+    "topic": "科学哲学 · 心灵哲学",
+    "pub_year": 2020,
+    "summary": "研究模型、思想实验和虚构情景怎样帮助科学家解释没有直接观察到的事物。",
+    "book_url": "https://cris.huji.ac.il/en/publications/the-scientific-imagination-philosophical-and-psychological-perspe/",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab080"
+      }
+    ]
+  },
+  {
+    "title": "Foundation of the Entire Wissenschaftslehre and Related Writings (1794-95)",
+    "zh": "全部知识学的基础及相关著作",
+    "author": "Johann Gottlieb Fichte 著，Daniel Breazeale 编译",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2021,
+    "summary": "收录《全部知识学的基础》及相关早期文本，呈现费希特怎样从自我的活动推导意识和经验的结构。",
+    "book_url": "https://ge.nii.ac.jp/ncid/BC15548205",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab030"
+      }
+    ]
+  },
+  {
+    "title": "Hegel's Concept of Life: Self-Consciousness, Freedom, Logic",
+    "zh": "黑格尔的生命概念",
+    "author": "Karen Ng",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "追踪生命概念在自我意识、自由和《逻辑学》中的角色，说明黑格尔为何让生命参与解释概念的活动。",
+    "book_url": "https://academic.oup.com/book/37427",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab095"
+      }
+    ]
+  },
+  {
+    "title": "Aristotle’s De motu animalium: Symposium Aristotelicum",
+    "zh": "亚里士多德《论动物运动》研究",
+    "author": "Christof Rapp、Oliver Primavesi 编",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2020,
+    "summary": "围绕《论动物运动》逐段研究，讨论亚里士多德怎样把欲望、感知、身体变化与动物行动联系起来。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab018"
+      }
+    ]
+  },
+  {
+    "title": "Justice for People on the Move",
+    "zh": "流动人口的正义",
+    "author": "Gillian Brock",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2020,
+    "summary": "从迁移与难民保护的实例出发，分析各国、国际制度及原籍社会怎样分担对迁移者的责任。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab045"
+      }
+    ]
+  },
+  {
+    "title": "Causation in Science",
+    "zh": "科学中的因果性",
+    "author": "Yemima Ben-Menahem",
+    "fields": [
+      "科学哲学",
+      "物理"
+    ],
+    "topic": "科学哲学 · 物理",
+    "pub_year": 2018,
+    "summary": "通过物理学中的约束、局域性和对称性研究，讨论因果说明如何依赖理论结构。",
+    "book_url": "https://academic.oup.com/princeton-scholarship-online/book/15570",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab078"
+      }
+    ]
+  },
+  {
+    "title": "The Practical Origins of Ideas",
+    "zh": "观念的实践起源",
+    "author": "Matthieu Queloz",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "topic": "哲学 · 分析哲学",
+    "pub_year": 2021,
+    "summary": "提出用实践需要解释观念起源的方法，并借此重读从休谟与尼采到伯纳德·威廉斯的谱系研究。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzac004"
+      }
+    ]
+  },
+  {
+    "title": "Epistemic Values: Collected Papers in Epistemology",
+    "zh": "认识价值",
+    "author": "Linda Trinkaus Zagzebski",
+    "fields": [
+      "分析哲学"
+    ],
+    "topic": "分析哲学",
+    "pub_year": 2020,
+    "summary": "汇集讨论认识德性、信任、知识和认知权威的论文，考察信念和求知活动何以具有价值。",
+    "book_url": "https://academic.oup.com/book/31894",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzac006"
+      }
+    ]
+  },
+  {
+    "title": "The Dialogical Roots of Deduction: Historical, Cognitive, and Philosophical Perspectives on Reasoning",
+    "zh": "演绎的对话根源",
+    "author": "Catarina Dutilh Novaes",
+    "fields": [
+      "逻辑学",
+      "数学",
+      "分析哲学"
+    ],
+    "topic": "逻辑学 · 数学 · 分析哲学",
+    "pub_year": 2021,
+    "summary": "把演绎与对话中的质疑、辩护联系起来，从历史与认知角度解释证明实践的形成。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab092"
+      }
+    ]
+  },
+  {
+    "title": "Context and Coherence: The Logic and Grammar of Prominence",
+    "zh": "语境与连贯",
+    "author": "Una Stojnić",
+    "fields": [
+      "逻辑学",
+      "分析哲学"
+    ],
+    "topic": "逻辑学 · 分析哲学",
+    "pub_year": 2021,
+    "summary": "用话语结构解释代词、指示词等如何获得解释，研究语法怎样在多个候选对象中决定哪个更突出。",
+    "book_url": "https://academic.oup.com/book/39670",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab098"
+      }
+    ]
+  },
+  {
+    "title": "Galen and the Arabic Reception of Plato’s Timaeus",
+    "zh": "盖伦与《蒂迈欧篇》的阿拉伯语接受",
+    "author": "Aileen R. Das",
+    "fields": [
+      "哲学史",
+      "科学哲学"
+    ],
+    "topic": "哲学史 · 科学哲学",
+    "pub_year": 2020,
+    "summary": "考察盖伦的柏拉图阐释如何经由阿拉伯语医学和哲学传统流传，以及这一路径如何改变了对《蒂迈欧篇》的理解。",
+    "book_url": "https://www.cambridge.org/core/books/galen-and-the-arabic-reception-of-platos-timaeus/F9FA5E2CC724BB686E2A3464786AE332",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab101"
+      }
+    ]
+  },
+  {
+    "title": "On Living with Television",
+    "zh": "与电视共同生活",
+    "author": "Amy Holdsworth",
+    "fields": [
+      "媒介学"
+    ],
+    "topic": "媒介学",
+    "pub_year": 2021,
+    "summary": "以家庭记忆、日常观看和照护经验为线索，讨论电视怎样参与形成亲密关系和生活节奏。",
+    "book_url": "https://www.dukeupress.edu/on-living-with-television",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad008"
+      }
+    ]
+  },
+  {
+    "title": "A Modernist Cinema: Film Art from 1914 to 1941",
+    "zh": "现代主义电影",
+    "author": "Scott W. Klein、Michael Valdez Moses 编",
+    "fields": [
+      "电影学",
+      "艺术史"
+    ],
+    "topic": "电影学 · 艺术史",
+    "pub_year": 2021,
+    "summary": "考察1914至1941年的电影怎样通过表演、剪辑与影像实验参与现代主义文艺的发展。",
+    "book_url": "https://academic.oup.com/book/39251?searchresult=1",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad006"
+      }
+    ]
+  },
+  {
+    "title": "The Stuff of Spectatorship: Material Cultures of Film and Television",
+    "zh": "观影的物质条件",
+    "author": "Caetlin Benson-Allott",
+    "fields": [
+      "电影学",
+      "媒介学"
+    ],
+    "topic": "电影学 · 媒介学",
+    "pub_year": 2021,
+    "summary": "研究屏幕、遥控器、票根与观看场所等物质条件，解释它们怎样塑造电影和电视观众的经验。",
+    "book_url": "https://www.ucpress.edu/book/9780520300415/the-stuff-of-spectatorship",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad007"
+      }
+    ]
+  },
+  {
+    "title": "Columbo: Paying Attention 24/7",
+    "zh": "《神探可伦坡》：始终保持注意",
+    "author": "David Martin-Jones",
+    "fields": [
+      "媒介学",
+      "电影学"
+    ],
+    "topic": "媒介学 · 电影学",
+    "pub_year": 2022,
+    "summary": "从《神探可伦坡》的侦探技巧和剧集结构出发，考察电视叙事如何调度注意力与社会判断。",
+    "book_url": "https://edinburghuniversitypress.com/book-columbo.html",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad009"
+      }
+    ]
+  },
+  {
+    "title": "Tropical Dream Palaces: Cinema in Colonial West Africa",
+    "zh": "热带梦宫",
+    "author": "Odile Goerg 著，Melissa Thackway 译",
+    "fields": [
+      "电影学",
+      "艺术史"
+    ],
+    "topic": "电影学 · 艺术史",
+    "pub_year": 2020,
+    "summary": "追踪影院和电影放映在法属与英属西非的传播，分析殖民制度与当地观众如何共同改变电影的社会作用。",
+    "book_url": "https://academic.oup.com/book/61453",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad022"
+      }
+    ]
+  },
+  {
+    "title": "Reattachment Theory: Queer Cinema of Remarriage",
+    "zh": "重新依恋理论",
+    "author": "Lee Wallace",
+    "fields": [
+      "电影学",
+      "性别研究"
+    ],
+    "topic": "电影学 · 性别研究",
+    "pub_year": 2020,
+    "summary": "继承对再婚喜剧的分析，用酷儿电影重新思考婚姻、亲密关系与叙事中的重新结合。",
+    "book_url": "https://www.dukeupress.edu/reattachment-theory",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad021"
+      }
+    ]
+  },
+  {
+    "title": "Keep ’Em in the East: Kazan, Kubrick, and the Postwar New York Film Renaissance",
+    "zh": "让他们留在东部",
+    "author": "Richard Koszarski",
+    "fields": [
+      "电影学",
+      "艺术史"
+    ],
+    "topic": "电影学 · 艺术史",
+    "pub_year": 2021,
+    "summary": "通过卡赞、库布里克及其同时代电影人的实践，重建战后纽约电影制作的制度、人才与地域网络。",
+    "book_url": "https://cup.columbia.edu/book/keep-em-in-the-east/9780231553872/",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad038"
+      }
+    ]
+  },
+  {
+    "title": "Sine Ni Lav Diaz: A Long Take on the Filipino Auteur",
+    "zh": "拉夫·迪亚兹的电影",
+    "author": "Parichay Patra、Michael Kho Lim 编",
+    "fields": [
+      "电影学"
+    ],
+    "topic": "电影学",
+    "pub_year": 2021,
+    "summary": "围绕菲律宾导演拉夫·迪亚兹的长镜头、巨幅片长与历史题材展开，讨论电影时间如何组织政治和记忆经验。",
+    "book_url": "https://chicagodistributioncenter.com/ucp/books/book/distributed/S/bo123638754.html",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/screen/hjad040"
+      }
+    ]
+  },
+  {
+    "title": "The Quality of Life: Aristotle Revised",
+    "zh": "生活质量：重审亚里士多德",
+    "author": "Richard Kraut",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "topic": "哲学史 · 哲学",
+    "pub_year": 2018,
+    "summary": "从亚里士多德出发比较愉悦、活动和人的能力在美好生活中的角色，反思以体验为中心的福利理论。",
+    "book_url": "https://academic.oup.com/book/27823",
+    "sources": [
+      {
+        "kind": "研讨会",
+        "source": "Analysis",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/analys/anac080"
+      }
+    ]
+  },
+  {
+    "title": "The Ethics of Microaggression",
+    "zh": "微侵犯的伦理学",
+    "author": "Regina Rini",
+    "fields": [
+      "哲学",
+      "性别研究"
+    ],
+    "topic": "哲学 · 性别研究",
+    "pub_year": 2021,
+    "summary": "分析日常互动中的歧义与累积伤害，解释边缘群体为什么常常难以明确指出自己遭遇的冒犯。",
+    "book_url": "https://www.routledge.com/The-Ethics-of-Microaggression/Rini/p/book/9781138713147",
+    "sources": [
+      {
+        "kind": "研讨会",
+        "source": "Analysis",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/analys/anac063"
+      }
+    ]
+  },
+  {
+    "title": "Making Monsters: The Uncanny Power of Dehumanization",
+    "zh": "制造怪物",
+    "author": "David Livingstone Smith",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "topic": "哲学 · 心灵哲学",
+    "pub_year": 2021,
+    "summary": "分析受害群体怎样被同时看作具有人的特征又被排除于道德共同体之外，并讨论这种表象如何促成非人化。",
+    "book_url": "https://www.jstor.org/stable/j.ctv33wwtbk",
+    "sources": [
+      {
+        "kind": "研讨会",
+        "source": "Analysis",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/analys/anad026"
+      }
+    ]
+  },
+  {
+    "title": "Affect in Artistic Creativity: Painting to Feel",
+    "zh": "艺术创造中的情感",
+    "author": "Jussi A. Saarinen",
+    "fields": [
+      "美学",
+      "艺术"
+    ],
+    "topic": "美学 · 艺术",
+    "pub_year": 2021,
+    "summary": "以绘画实践为重点，考察艺术家怎样借创作形成、探索和改变自己的情感体验。",
+    "book_url": "https://www.routledge.com/Affect-in-Artistic-Creativity-Painting-to-Feel/Saarinen/p/book/9781003057161",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal of Aesthetics",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/aesthj/ayab069"
+      }
+    ]
+  },
+  {
+    "title": "Ethical Concepts and Problems",
+    "zh": "伦理概念与问题",
+    "author": "K. E. Løgstrup",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2020,
+    "summary": "汇集关于道德判断、规范与人际生活的论述。该英译本与《伦理的要求》的英译本由同一篇书评讨论。",
+    "book_url": "https://doi.org/10.1093/oso/9780198859048.001.0001",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab043"
+      }
+    ]
+  },
+  {
+    "title": "Modern Art and the Remaking of Human Disposition",
+    "zh": "现代艺术与人的姿态重塑",
+    "author": "Emmelyn Butterfield-Rosen",
+    "fields": [
+      "艺术史",
+      "美学"
+    ],
+    "topic": "艺术史 · 美学",
+    "pub_year": 2021,
+    "summary": "从十九世纪末的姿态、身体与动物性研究出发，解释艺术家怎样以新的表现方式理解人的行为与本性。",
+    "book_url": "https://press.uchicago.edu/ucp/books/book/chicago/M/bo89966631.html",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal of Aesthetics",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/aesthj/ayac004"
+      }
+    ]
+  },
+  {
+    "title": "The Aesthetics of Science: Beauty, Imagination and Understanding",
+    "zh": "科学的美学",
+    "author": "Milena Ivanova、Steven French 编",
+    "fields": [
+      "科学哲学",
+      "美学"
+    ],
+    "topic": "科学哲学 · 美学",
+    "pub_year": 2020,
+    "summary": "讨论美、想象与审美判断在实验、模型和理论选择中的作用，并考察这些价值如何帮助科学理解。",
+    "book_url": "https://www.routledge.com/The-Aesthetics-of-Science-Beauty-Imagination-and-Understanding/French-Ivanova/p/book/9780367141141",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal of Aesthetics",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/aesthj/ayab039"
+      }
+    ]
+  },
+  {
+    "title": "A History of Scientific Journals: Publishing at the Royal Society, 1665–2015",
+    "zh": "科学期刊史",
+    "author": "Aileen Fyfe、Noah Moxham、Julie McDougall-Waters、Camilla Mørk Røstvik",
+    "fields": [
+      "科学哲学",
+      "媒介学"
+    ],
+    "topic": "科学哲学 · 媒介学",
+    "pub_year": 2022,
+    "summary": "据英国皇家学会档案重建三百五十年的出版历史，说明编辑、审稿、发行和财政如何共同塑造期刊。",
+    "book_url": "https://doi.org/10.14324/111.9781800082328",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal for the History of Science",
+        "year": 2023,
+        "url": "https://doi.org/10.1017/S0007087423000444"
+      }
+    ]
+  },
+  {
+    "title": "Philosophy of Comics: An Introduction",
+    "zh": "漫画哲学导论",
+    "author": "Sam Cowling、Wesley D. Cray",
+    "fields": [
+      "美学",
+      "艺术",
+      "媒介学"
+    ],
+    "topic": "美学 · 艺术 · 媒介学",
+    "pub_year": 2022,
+    "summary": "从漫画的媒介特征讲起，讨论图文组合、连续画格、人物身份和作品改编如何引出哲学问题。",
+    "book_url": "https://www.bloomsbury.com/us/philosophy-of-comics-9781350098442/",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Journal of Aesthetics and Art Criticism",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/jaac/kpac073"
+      }
+    ]
+  },
+  {
+    "title": "Game: Animals, Video Games, and Humanity",
+    "zh": "游戏：动物、电子游戏与人类",
+    "author": "Tom Tyler",
+    "fields": [
+      "媒介学",
+      "批评与文化理论"
+    ],
+    "topic": "媒介学 · 批评与文化理论",
+    "pub_year": 2022,
+    "summary": "比较作为玩家、角色和隐喻的动物，追问电子游戏怎样改变人对动物经验与自身地位的想象。",
+    "book_url": "https://www.upress.umn.edu/9781517910198/game/",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Journal of Aesthetics and Art Criticism",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/jaac/kpac071"
+      }
+    ]
+  },
+  {
+    "title": "Aesthetic Life and Why It Matters",
+    "zh": "审美生活及其重要性",
+    "author": "Dominic McIver Lopes、Bence Nanay、Nick Riggle",
+    "fields": [
+      "美学"
+    ],
+    "topic": "美学",
+    "pub_year": 2022,
+    "summary": "三位作者分别从价值、心理和生活实践说明审美参与为何重要，并围绕彼此的解释展开对话。",
+    "book_url": "https://academic.oup.com/book/38761",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Journal of Aesthetics and Art Criticism",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/jaac/kpad050"
+      }
+    ]
+  },
+  {
+    "title": "A History of Western Philosophy of Music",
+    "zh": "西方音乐哲学史",
+    "author": "James O. Young",
+    "fields": [
+      "美学",
+      "哲学史"
+    ],
+    "topic": "美学 · 哲学史",
+    "pub_year": 2023,
+    "summary": "追踪西方关于音乐本质、情感表现和价值的理论，说明古典与近代的争论怎样进入当代音乐美学。",
+    "book_url": "https://assets.cambridge.org/97811087/21936/frontmatter/9781108721936_frontmatter.pdf#page=3",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Journal of Aesthetics and Art Criticism",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/jaac/kpad047"
+      }
+    ]
+  },
+  {
+    "title": "The Ruins Lesson: Meaning and Material in Western Culture",
+    "zh": "废墟的启示",
+    "author": "Susan Stewart",
+    "fields": [
+      "艺术史",
+      "美学"
+    ],
+    "topic": "艺术史 · 美学",
+    "pub_year": 2020,
+    "summary": "并读艺术、文学与建筑中的废墟，考察遗存怎样使损毁、记忆与历史时间成为可感经验。",
+    "book_url": "https://press.uchicago.edu/ucp/books/book/chicago/R/bo43058141.html",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal of Aesthetics",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/aesthj/ayac019"
+      }
+    ]
+  },
+  {
+    "title": "Literature and Understanding: The Value of a Close Reading of Literary Texts",
+    "zh": "文学与理解",
+    "author": "Jon Phelan",
+    "fields": [
+      "美学",
+      "文学与诗学"
+    ],
+    "topic": "美学 · 文学与诗学",
+    "pub_year": 2021,
+    "summary": "区分细读所产生的几种理解，分析关注文体与视角如何帮助读者形成认识。",
+    "book_url": "https://www.routledge.com/link/link/p/book/9780367337056",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "British Journal of Aesthetics",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/aesthj/ayac008"
+      }
+    ]
+  },
+  {
+    "title": "The Semantic Conception of Logic: Essays on Consequence, Invariance, and Meaning",
+    "zh": "逻辑的语义观",
+    "author": "Gil Sagi、Jack Woods 编",
+    "fields": [
+      "逻辑学",
+      "数学"
+    ],
+    "topic": "逻辑学 · 数学",
+    "pub_year": 2021,
+    "summary": "聚焦逻辑后承、置换不变性和逻辑常项，比较何种语义特征能够界定逻辑。",
+    "book_url": "https://assets.cambridge.org/97811084/35543/frontmatter/9781108435543_frontmatter.pdf#page=3",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Philosophical Quarterly",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/pq/pqac069"
+      }
+    ]
+  },
+  {
+    "title": "Shared and Institutional Agency: Toward a Planning Theory of Human Practical Organization",
+    "zh": "共享与制度行动",
+    "author": "Michael E. Bratman",
+    "fields": [
+      "分析哲学"
+    ],
+    "topic": "分析哲学",
+    "pub_year": 2022,
+    "summary": "把个人计划如何相互协调的问题扩展至社会规则和组织，说明人如何维持跨越时间的共同活动。",
+    "book_url": "https://academic.oup.com/book/41847",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Philosophical Quarterly",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/pq/pqad017"
+      }
+    ]
+  },
+  {
+    "title": "Markets with Limits: How the Commodification of Academia Derails Debate",
+    "zh": "有限度的市场",
+    "author": "James Stacey Taylor",
+    "fields": [
+      "哲学"
+    ],
+    "topic": "哲学",
+    "pub_year": 2022,
+    "summary": "检视以市场和商品化来框定学术制度的论争，讨论这些框架会怎样使人误认问题及其制度根源。",
+    "book_url": "https://www.routledge.com/Markets-with-Limits-How-the-Commodification-of-Academia-Derails-Debate/Taylor/p/book/9781032171487",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Philosophical Quarterly",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/pq/pqac028"
+      }
+    ]
+  },
+  {
+    "title": "Plato’s Essentialism: Reinterpreting the Theory of Forms",
+    "zh": "柏拉图的本质主义",
+    "author": "Vasilis Politis",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2021,
+    "summary": "从苏格拉底式定义问题重释理念，说明柏拉图为何把事物的本质置于其共同特征之前。",
+    "book_url": "https://search.worldcat.org/title/1261406841",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The Philosophical Quarterly",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/pq/pqac033"
+      }
+    ]
+  },
+  {
+    "title": "Determined: A Science of Life Without Free Will",
+    "zh": "被决定的行动",
+    "author": "Robert M. Sapolsky",
+    "fields": [
+      "科学哲学",
+      "心灵哲学"
+    ],
+    "topic": "科学哲学 · 心灵哲学",
+    "pub_year": 2023,
+    "summary": "从神经生物学、成长环境和长期演化考察人类选择的因果链，并讨论自由意志受到质疑时该如何理解责任与惩罚。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Notre Dame Philosophical Reviews",
+        "year": 2023,
+        "url": "https://ndpr.nd.edu/reviews/determined-a-science-of-life-without-free-will/"
+      }
+    ]
+  },
+  {
+    "title": "Ignorance: A Philosophical Study",
+    "zh": "无知",
+    "author": "Rik Peels",
+    "fields": [
+      "分析哲学"
+    ],
+    "topic": "分析哲学",
+    "pub_year": 2023,
+    "summary": "区分缺少知识与持有错误判断等不同的无知形态，考察人为何无知以及何时应对无知负责。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Notre Dame Philosophical Reviews",
+        "year": 2023,
+        "url": "https://ndpr.nd.edu/reviews/ignorance-a-philosophical-study/"
+      }
+    ]
+  },
+  {
+    "title": "Heidegger in Ruins: Between Philosophy and Ideology",
+    "zh": "废墟中的海德格尔",
+    "author": "Richard Wolin",
+    "fields": [
+      "哲学史"
+    ],
+    "topic": "哲学史",
+    "pub_year": 2023,
+    "summary": "结合已发表的笔记和思想史材料，考察海德格尔的政治承诺如何同其哲学工作相交。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Notre Dame Philosophical Reviews",
+        "year": 2023,
+        "url": "https://ndpr.nd.edu/reviews/heidegger-in-ruins-between-philosophy-and-ideology/"
+      }
+    ]
+  },
+  {
+    "title": "Proust’s In Search of Lost Time: Philosophical Perspectives",
+    "zh": "《追忆似水年华》的哲学视角",
+    "author": "Katherine Elkins 编",
+    "fields": [
+      "文学与诗学",
+      "美学"
+    ],
+    "topic": "文学与诗学 · 美学",
+    "pub_year": 2023,
+    "summary": "以普鲁斯特的小说为材料，讨论记忆、时间、欲望与艺术如何参与塑造叙述者对自身生活的理解。",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Notre Dame Philosophical Reviews",
+        "year": 2023,
+        "url": "https://ndpr.nd.edu/reviews/prousts-in-search-of-lost-time-philosophical-perspectives/"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "卡文迪什选集",
+    "title": "Essential Writings",
+    "author": "Margaret Cavendish 著，David Cunning 编",
+    "pub_year": 2019,
+    "summary": "选编卡文迪什关于物质、知觉和自然秩序的哲学文字，为比较她在不同体裁中的论证提供入口。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "自然哲学的根基",
+    "title": "Grounds of Natural Philosophy",
+    "author": "Margaret Cavendish 著，Anne M. Thell 编",
+    "pub_year": 2020,
+    "summary": "收录卡文迪什晚期的自然哲学著作，讨论物质如何自我运动，以及知觉怎样遍及自然。此处记录述评讨论的校订本。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "格鲁希论同情书简",
+    "title": "Sophie de Grouchy’s Letters on Sympathy: A Critical Engagement with Adam Smith’s The Theory of Moral Sentiments",
+    "author": "Sophie de Grouchy 著，Sandrine Bergès 译",
+    "pub_year": 2019,
+    "summary": "通过细读亚当·斯密的情感理论，提出关于同情的成长及其在教育和制度中的作用的解释。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "凯瑟琳·麦考利书信集",
+    "title": "The Correspondence of Catharine Macaulay",
+    "author": "Catharine Macaulay 著，Karen Green 编",
+    "pub_year": 2020,
+    "summary": "以书信呈现麦考利与思想界的交往，并为研究其共和政治、教育和历史写作提供背景。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "玛丽·谢泼德选集",
+    "title": "Lady Mary Shepherd: Selected Writings",
+    "author": "Mary Shepherd 著，Deborah Boyle 编",
+    "pub_year": 2018,
+    "summary": "汇编谢泼德关于因果关系和认识的著述，便于比较她对休谟等人的批评。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
+      }
+    ]
+  },
+  {
+    "topic": "哲学史",
+    "zh": "玛丽·谢泼德论外部宇宙的知觉",
+    "title": "Mary Shepherd’s Essays on the Perception of an External Universe",
+    "author": "Mary Shepherd 著，Antonia LoLordo 编",
+    "pub_year": 2020,
+    "summary": "以知觉和因果推理为线索，考察相信外在世界具有怎样的根据。此处记录述评讨论的校订本。",
+    "fields": [
+      "哲学史",
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Mind",
+        "year": 2023,
+        "url": "https://doi.org/10.1093/mind/fzab057"
       }
     ]
   }
