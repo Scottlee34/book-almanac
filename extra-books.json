@@ -6889,9 +6889,9 @@
     "zh": "无限的意识：贝克莱的唯心论及其批判性转化",
     "title": "Unendliches Bewusstsein. Berkeleys Idealismus und dessen kritische Weiterentwicklung bei Kant und Schopenhauer",
     "author": "Jan Kerkmann",
-    "pub_year": 2023,
+    "pub_year": 2024,
     "summary": "Kerkmann 系统比较贝克莱、康德与叔本华：贝克莱开创并毫无保留地捍卫唯心论，到了康德和叔本华那里，它一步步受到质疑与改造。",
-    "book_url": "https://doi.org/10.1515/9783111362045",
+    "book_url": "https://www.degruyterbrill.com/document/doi/10.1515/9783111362045/html",
     "fields": [
       "哲学史"
     ],
@@ -6911,7 +6911,7 @@
     "author": "Thomas Zingelmann",
     "pub_year": 2023,
     "summary": "什么是展览？说展览有认识价值，说得通吗？Zingelmann 从大量日常例子出发，建立一个有层次的“展览”概念，用来区分展览的不同形式与功能，并说明它的认识价值从何而来。",
-    "book_url": "https://books.google.com/books?id=wpr0EAAAQBAJ",
+    "book_url": "https://meiner.de/fmv_de/die-ausstellung",
     "fields": [
       "美学",
       "艺术"
@@ -19750,6 +19750,759 @@
         "source": "Philosophy in Review",
         "year": 2025,
         "url": "https://journals.uvic.ca/index.php/pir/article/view/22539"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 科学哲学 · 哲学史",
+    "zh": "歌德、里特与极性",
+    "title": "Goethe, Ritter und die Polarität: Geschichte und Kontroversen",
+    "author": "A. Klug、O. Müller、A. Reinacher 等编",
+    "pub_year": 2021,
+    "summary": "考察歌德与里特怎样借极性解释自然现象，并重建这种思想在近代自然研究中的争论。",
+    "book_url": "https://brill.com/fileasset/SFm/Kataloge/NVZ_1-2021_web_neu1.pdf#page=77",
+    "fields": [
+      "科学哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024838386211"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "现代启蒙",
+    "title": "Moderne Aufklärung: Erkenntnisse für die Krisen der Gegenwart",
+    "author": "Johannes Rohbeck",
+    "pub_year": 2023,
+    "summary": "以启蒙时期关于真理、平等、和平与自然灾害的讨论为起点，追问这些思想如何回应当代危机。",
+    "book_url": "https://link.springer.com/book/10.1007/978-3-662-66655-5",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024838386211"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学 · 心灵哲学",
+    "zh": "自然中的理性",
+    "title": "Reason in Nature: New Essays on Themes from John McDowell",
+    "author": "Matthew Boyle、Evgenia Mylonaki 编",
+    "pub_year": 2022,
+    "summary": "围绕麦克道尔的自然主义展开，讨论理性如何属于人的自然，同时又以规范性方式塑造知觉和行动。",
+    "book_url": "https://www.jstor.org/stable/j.ctv30c9frh",
+    "fields": [
+      "哲学",
+      "分析哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024838386211"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史 · 科学哲学",
+    "zh": "哲学批判主义及其对实证科学的意义·第一卷",
+    "title": "Der philosophische Kritizismus und seine Bedeutung für die positive Wissenschaft. Erster Band: Geschichte und Methode des philosophischen Kritizismus",
+    "author": "Alois Riehl",
+    "pub_year": 1876,
+    "summary": "从近代认识论的发展解释批判哲学的方法。书评对象为 Rudolf Meer 等整理的现代校订版。",
+    "book_url": "https://meiner-elibrary.de/book/1627/der-philosophische-kritizismus-und-seine-bedeutung-fuumlr-die-positive-wissenschaft",
+    "fields": [
+      "哲学",
+      "哲学史",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024838386211"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 美学",
+    "zh": "何谓复制品？",
+    "title": "Was ist eine Kopie?",
+    "author": "Amrei Bahr",
+    "pub_year": 2022,
+    "summary": "通过艺术和日常的复制实例，分析复制品与原件之间的依赖关系，以及什么性质可以被复制。",
+    "book_url": "https://meiner-elibrary.de/book/173/was-ist-eine-kopie",
+    "fields": [
+      "哲学",
+      "美学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024838386211"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学",
+    "zh": "什么是自由主义？",
+    "title": "Was ist Liberalismus?",
+    "author": "Elif Özmen",
+    "pub_year": 2023,
+    "summary": "从权利、法治和宽容出发，考察自由主义如何面对价值分歧，又凭什么限制政治权力。",
+    "book_url": "https://www.suhrkamp.de/buch/elif-oezmen-was-ist-liberalismuso-t-9783518300053",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 科学哲学",
+    "zh": "科学中的失败",
+    "title": "Scheitern in den Wissenschaften: Perspektiven der Wissenschaftsforschung",
+    "author": "Michael Jungert、Sebastian Schuol 编",
+    "pub_year": 2022,
+    "summary": "用科研案例考察失败如何被识别、解释和利用，以及哪些制度条件影响科学界对失败的判断。",
+    "book_url": "https://www.mentis.de/view/title/61426?rskey=Zp9rgt&result=5&contents=editorial-content",
+    "fields": [
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-2"
+      }
+    ]
+  },
+  {
+    "topic": "意大利语 · 艺术 · 美学",
+    "zh": "迈向新的眼睛",
+    "title": "Verso nuovi occhi: L'arte dello sguardo sul tutto",
+    "author": "Yvonne Dohna Schlobitten",
+    "pub_year": 2023,
+    "summary": "借艺术观看与沉思的练习，探讨理论知识、直接经验和宗教观看如何共同改变观察方式。",
+    "book_url": "https://www.paolinestore.it/verso-nuovi-occhi-33033.html",
+    "fields": [
+      "艺术",
+      "美学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学",
+    "zh": "童年哲学",
+    "title": "Philosophie der Kindheit",
+    "author": "Johannes Drerup、Gottfried Schweiger 编",
+    "pub_year": 2023,
+    "summary": "从儿童的权利、教育和政治参与等议题入手，检验成年人应如何理解儿童的需要与自主性。",
+    "book_url": "https://www.suhrkamp.de/buch/philosophie-der-kindheit-t-9783518300060",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-2"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 哲学史",
+    "zh": "虚无主义时代",
+    "title": "Nihilistic Times: Thinking with Max Weber",
+    "author": "Wendy Brown",
+    "pub_year": 2023,
+    "summary": "重读韦伯关于科学与政治的演讲，讨论价值失去依据后，知识与政治行动如何承担各自的责任。",
+    "book_url": "https://doi.org/10.4159/9780674293274",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "虚无主义时代·德译本",
+    "title": "Nihilistische Zeiten: Denken mit Max Weber",
+    "author": "Wendy Brown",
+    "pub_year": 2023,
+    "summary": "德译本。借韦伯讨论虚无主义如何改变学术判断和政治生活，以及承认价值冲突为何仍有公共意义。",
+    "book_url": "https://www.suhrkamp.de/buch/wendy-brown-nihilistische-zeiten-t-9783518588031",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学",
+    "zh": "值得做的事",
+    "title": "Good Things to Do: Practical Reason without Obligation",
+    "author": "Rüdiger Bittner",
+    "pub_year": 2021,
+    "summary": "提出实践推理应寻找在具体处境中值得做的行动，并以此重新说明行动理由和道德义务的关系。",
+    "book_url": "https://academic.oup.com/book/46447",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "脆弱的幸福",
+    "title": "Prekäres Glück: Adorno und die Quellen der Normativität",
+    "author": "Peter E. Gordon",
+    "pub_year": 2023,
+    "summary": "从阿多诺对幸福和受损生活的论述出发，追问社会批判的规范依据能够从何而来。",
+    "book_url": "https://www.suhrkamp.de/buch/peter-e-gordon-prekaeres-glueck-t-9783518588079",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学",
+    "zh": "行为后果的规范意义",
+    "title": "Normative Bedeutung von Handlungsfolgen: Paradigmatische utilitaristische Ansätze und katholische Moraltheologie",
+    "author": "Stefan Hofmann",
+    "pub_year": 2022,
+    "summary": "比较功利主义与天主教道德神学对行为后果的理解，讨论结果在个人与集体行动的道德判断中有多大分量。",
+    "book_url": "https://www.degruyterbrill.com/de/document/doi/10.1515/9783110781670/html",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学",
+    "zh": "自愿同意",
+    "title": "Voluntary Consent: Theory and Practice",
+    "author": "Maximilian Kiener",
+    "pub_year": 2023,
+    "summary": "区分胁迫、操纵和缺少可接受选择等情形，分析这些约束何时会损害同意的自愿性。",
+    "book_url": "https://www.routledge.com/Voluntary-Consent-Theory-and-Practice/Kiener/p/book/9781003301417",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 美学",
+    "zh": "语言的游戏",
+    "title": "Spiele der Sprache",
+    "author": "Martin Seel",
+    "pub_year": 2023,
+    "summary": "通过语言的多样用法，讨论谈话、表达和文学如何以各自方式组织人的经验。",
+    "book_url": "https://www.fischerverlage.de/buch/martin-seel-spiele-der-sprache-9783103973310",
+    "fields": [
+      "哲学",
+      "美学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/004433024839033086"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 分析哲学",
+    "zh": "什么是意义？",
+    "title": "Was ist Bedeutung? Eine kommunikationstheoretische Erklärung",
+    "author": "Yongjun Cai",
+    "pub_year": 2024,
+    "summary": "从交际实践解释意义，追问说话者表达的内容如何在交流中成为听者能够理解的东西。",
+    "book_url": "https://d-nb.info/1347419195/34#page=6",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-4"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学",
+    "zh": "自由主义的逻辑结构",
+    "title": "Der logische Aufbau des Liberalismus: Eine phänomenologische Untersuchung",
+    "author": "Berthold Oelze",
+    "pub_year": 2024,
+    "summary": "用现象学方法考察自由主义的基本概念及其相互关系，说明它对个人与共同体提出怎样的要求。",
+    "book_url": "https://doi.org/10.5771/9783748916390",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-4"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 心灵哲学",
+    "zh": "共情伦理学",
+    "title": "Ethik der Empathie: Eine Grundlegung",
+    "author": "Kerstin Krauß",
+    "pub_year": 2023,
+    "summary": "综合关于共情的跨学科研究，区分理解他人与感受他人情绪，并考察这些能力如何参与道德判断。",
+    "book_url": "https://isdistribution.com/work/ethik-der-empathie/",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-4"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 生态人文",
+    "zh": "自然的权利",
+    "title": "Die Rechte der Natur: Vom nachhaltigen Eigentum",
+    "author": "Tilo Wesche",
+    "pub_year": 2023,
+    "summary": "探讨自然如何能够成为权利主体，并从财产权承担的生态责任提出可持续所有权的构想。",
+    "book_url": "https://www.suhrkamp.de/buch/tilo-wesche-die-rechte-der-natur-t-9783518300145",
+    "fields": [
+      "哲学",
+      "生态人文"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-4"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "世界观",
+    "title": "Weltanschauung: Konturierungen eines umstrittenen Themas",
+    "author": "Winfried Löffler 编",
+    "pub_year": 2024,
+    "summary": "梳理世界观概念的历史用法与政治滥用，评估这个概念还能怎样帮助分析不同的整体信念。",
+    "book_url": "https://www.uibk.ac.at/de/philtheol/publikationen/2024-weltanschauung/",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2024,
+        "url": "https://doi.org/10.3196/0044-3301-2024-4"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "哲学的论述",
+    "title": "Der Diskurs der Philosophie",
+    "author": "Michel Foucault",
+    "pub_year": 2024,
+    "summary": "福柯考察哲学作为一种论述实践的运行方式，把它与文学和科学等论述的组织原则相比较。此处录入德译本。",
+    "book_url": "https://www.suhrkamp.de/buch/michel-foucault-der-diskurs-der-philosophie-t-9783518300992",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/004433025839766820"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 人类学",
+    "zh": "人的本性",
+    "title": "Die Natur des Menschen: Eine dialektische Anthropologie",
+    "author": "Daniel Martin Feige",
+    "pub_year": 2022,
+    "summary": "由黑格尔与批判理论出发，讨论人的自然条件如何在历史与社会实践中获得不同形式。",
+    "book_url": "https://www.suhrkamp.de/buch/daniel-martin-feige-die-natur-des-menschen-t-9783518299531",
+    "fields": [
+      "哲学",
+      "人类学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 科学哲学",
+    "zh": "脑死亡者真的死了吗？",
+    "title": "Hirntod – sind „Hirntote“ wirklich tot?",
+    "author": "Héctor Wittwer",
+    "pub_year": 2024,
+    "summary": "分析完整而不可逆的脑功能丧失能否成为死亡判据，区分诊断事实与对生命和死亡的概念判断。",
+    "book_url": "https://link.springer.com/book/10.1007/978-3-662-69465-7",
+    "fields": [
+      "哲学",
+      "科学哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "成为自己与错失自己",
+    "title": "Selbstwerdung und Selbstverfehlung: Eine Strukturanalyse der Begriffe Verzweiflung und Schwermut in Søren Kierkegaards Die Krankheit zum Tode (Sygdommen til Døden)",
+    "author": "Moritz René Pretzsch",
+    "pub_year": 2024,
+    "summary": "细读克尔凯郭尔《致死的疾病》，区分绝望和忧郁，并追问二者怎样改变人对自身的理解。",
+    "book_url": "https://www.nomos-shop.de/de/p/selbstwerdung-und-selbstverfehlung-gr-978-3-495-99372-9",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-2"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 心灵哲学",
+    "zh": "具身情感",
+    "title": "Verkörperte Gefühle: Zur Phänomenologie von Affektivität und Interaffektivität",
+    "author": "Thomas Fuchs",
+    "pub_year": 2024,
+    "summary": "以身体感觉和人际互动为基础描述情感，考察情绪如何在动作、姿势和共同处境中相互传递。",
+    "book_url": "https://www.suhrkamp.de/buch/thomas-fuchs-verkoerperte-gefuehle-t-9783518300541",
+    "fields": [
+      "哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-2"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学 · 心灵哲学",
+    "zh": "论信念",
+    "title": "On Believing: Being Right in a World of Possibilities",
+    "author": "David Hunter",
+    "pub_year": 2022,
+    "summary": "从信念主体出发综合讨论信念的逻辑、心理和规范性质，追问信念如何指向真理与可能情形。",
+    "book_url": "https://academic.oup.com/book/41379",
+    "fields": [
+      "哲学",
+      "分析哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-2"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 哲学史",
+    "zh": "美国被遗忘的诗人哲学家",
+    "title": "America's Forgotten Poet-Philosopher: The Thought of John Elof Boodin in His Time and Ours",
+    "author": "Michael A. Flannery",
+    "pub_year": 2023,
+    "summary": "将约翰·埃洛夫·布丁放回美国哲学史，介绍他的思想形成及其与实用主义等时代论争的关系。",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-3"
+      }
+    ],
+    "book_url": "https://ctr4process.org/new-book/americas-forgotten-poet-philosopher-the-thought-of-john-elof-boodin-in-his-time-and-ours/"
+  },
+  {
+    "topic": "德语 · 人类学 · 批评与文化理论",
+    "zh": "爆炸性的现代性",
+    "title": "Explosive Moderne",
+    "author": "Eva Illouz",
+    "pub_year": 2024,
+    "summary": "考察愤怒、羞耻和失望等情感如何由现代社会的政治、经济与文化安排塑造，并进入公共生活。",
+    "book_url": "https://www.suhrkamp.de/buch/eva-illouz-explosive-moderne-t-9783518475133",
+    "fields": [
+      "人类学",
+      "批评与文化理论"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-3"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "阿多诺的早期哲学著述与通信",
+    "title": "Theodor W. Adorno: Philosophische Frühschriften und früher Briefwechsel",
+    "author": "Manfred Clemenz",
+    "pub_year": 2024,
+    "summary": "把阿多诺的早期论文与他和本雅明、克拉考尔等人的书信并读，追踪其思想形成的过程。",
+    "book_url": "https://www.nomos-shop.de/de/p/theodor-w-adorno-gr-978-3-495-99237-1",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-3"
+      }
+    ]
+  },
+  {
+    "topic": "科学哲学 · 心灵哲学",
+    "zh": "能动性的演化",
+    "title": "The Evolution of Agency: Behavioral Organization from Lizards to Humans",
+    "author": "Michael Tomasello",
+    "pub_year": 2022,
+    "summary": "比较不同动物的行为组织，追踪目标导向、灵活决策和共同意图如何成为不同层次的能动性。",
+    "book_url": "https://mitpress.mit.edu/9780262047005/the-evolution-of-agency/",
+    "fields": [
+      "科学哲学",
+      "心灵哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-3"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学",
+    "zh": "生活中的事",
+    "title": "Lebensdinge: Alltagsphilosophische Zugänge",
+    "author": "Anton Leist",
+    "pub_year": 2024,
+    "summary": "从日常生活里的具体困惑出发，以简短和展开两种方式讨论这些处境中隐含的判断。",
+    "book_url": "https://meiner-elibrary.de/book/1734/lebensdinge",
+    "fields": [
+      "哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-4-553"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "康德式无政府主义",
+    "title": "Kantischer Anarchismus: Eine Auseinandersetzung mit dem Nachlasswerk Hans Friedrich Fuldas",
+    "author": "Martin Welsch",
+    "pub_year": 2025,
+    "summary": "讨论富尔达遗著对康德的解读，追问批判哲学、自主与政治权威之间可以建立怎样的关系。",
+    "book_url": "https://www.nomos-shop.de/de/p/kantischer-anarchismus-gr-978-3-465-04682-0",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-4-553"
+      }
+    ]
+  },
+  {
+    "topic": "哲学 · 分析哲学",
+    "zh": "道德感、道德实在与道德进步",
+    "title": "Moral Feelings, Moral Reality, and Moral Progress",
+    "author": "Thomas Nagel",
+    "pub_year": 2023,
+    "summary": "并论道德心理学与道德实在问题，考察人能够凭什么判定道德观念的变化是一种进步。",
+    "book_url": "https://academic.oup.com/book/46724",
+    "fields": [
+      "哲学",
+      "分析哲学"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-4-553"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "语言分析与形而上学",
+    "title": "Sprachanalyse und Metaphysik: Eine Einführung in die moderne Philosophie",
+    "author": "Axel Hutter",
+    "pub_year": 2025,
+    "summary": "从日常语言如何表达自我、世界、时间和自由入手，引介语言分析与近现代形而上学的关系。",
+    "book_url": "https://doi.org/10.17104/9783406823473",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-4-553"
+      }
+    ]
+  },
+  {
+    "topic": "德语 · 哲学 · 哲学史",
+    "zh": "不朽的哲学",
+    "title": "Philosophie der Unsterblichkeit",
+    "author": "Sebastian Gäb、Georg Gasser 编",
+    "pub_year": 2022,
+    "summary": "比较哲学史与当代讨论中的不朽观，追问人格同一性、心身关系和死后存续之间的联系。",
+    "book_url": "https://shop.kohlhammer.de/philosophie-der-unsterblichkeit-40968.html",
+    "fields": [
+      "哲学",
+      "哲学史"
+    ],
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Zeitschrift für philosophische Forschung",
+        "year": 2025,
+        "url": "https://doi.org/10.3196/0044-3301-2025-4-553"
       }
     ]
   }
