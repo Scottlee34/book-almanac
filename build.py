@@ -27,6 +27,10 @@ ROOT = Path(__file__).resolve().parent
 SPECIAL_SOURCE_LABELS: dict[tuple[str, str], str] = {
     ("Universa", "书评"): "博士项目书评刊 · Universa",
     ("Actu Philosophia", "书评"): "书评网刊 · Actu Philosophia",
+    ("Notre Dame Philosophical Reviews", "书评"): "书评网刊 · Notre Dame Philosophical Reviews",
+    ("Bryn Mawr Classical Review", "书评"): "书评网刊 · Bryn Mawr Classical Review",
+    ("Philosophy in Review", "书评"): "书评网刊 · Philosophy in Review",
+    ("BJPS Review of Books", "书评"): "书评网刊 · BJPS Review of Books",
     ("New Left Review", "书评"): "思想杂志 · New Left Review",
     ("New Left Review", "研讨会"): "思想杂志研讨 · New Left Review",
     ("Senses of Cinema", "书评"): "影评网刊 · Senses of Cinema",
