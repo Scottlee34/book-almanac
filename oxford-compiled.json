@@ -335,6 +335,134 @@
       "Angelos Koutsourakis",
       "67-84",
       "https://doi.org/10.1093/ywcct/mbw004"
+    ],
+    "606": [
+      "2024",
+      32,
+      "Poetics",
+      "Jessi MacEachern",
+      "194-216",
+      "https://doi.org/10.1093/ywcct/mbae001"
+    ],
+    "601": [
+      "2024",
+      32,
+      "Feminist Theory",
+      "Stephanie Clare",
+      "110-129",
+      "https://doi.org/10.1093/ywcct/mbae008"
+    ],
+    "599": [
+      "2024",
+      32,
+      "Ecocriticism",
+      "John Charles Ryan",
+      "68-90",
+      "https://doi.org/10.1093/ywcct/mbae002"
+    ],
+    "596": [
+      "2024",
+      32,
+      "Animal Studies",
+      "Dominic O’Key",
+      "19-36",
+      "https://doi.org/10.1093/ywcct/mbae003"
+    ],
+    "600": [
+      "2024",
+      32,
+      "Economic Criticism",
+      "Camille L Stallings",
+      "91-109",
+      "https://doi.org/10.1093/ywcct/mbae009"
+    ],
+    "595": [
+      "2024",
+      32,
+      "Affect Theory",
+      "Jack Warren",
+      "1-18",
+      "https://doi.org/10.1093/ywcct/mbae004"
+    ],
+    "610": [
+      "2024",
+      32,
+      "Queer Medical Humanities",
+      "Benjamin Dalton, Chase Ledin",
+      "280-296",
+      "https://doi.org/10.1093/ywcct/mbae005"
+    ],
+    "605": [
+      "2024",
+      32,
+      "Plastic Theory/Studies",
+      "James Martell",
+      "180-193",
+      "https://doi.org/10.1093/ywcct/mbae006"
+    ],
+    "607": [
+      "2024",
+      32,
+      "Popular Culture",
+      "Rukmini Pande",
+      "217-233",
+      "https://doi.org/10.1093/ywcct/mbae007"
+    ],
+    "608": [
+      "2024",
+      32,
+      "Posthumanism",
+      "Pramod K Nayar",
+      "234-254",
+      "https://doi.org/10.1093/ywcct/mbae010"
+    ],
+    "598": [
+      "2024",
+      32,
+      "Disability Studies",
+      "Amanda Dilodovico",
+      "54-67",
+      "https://doi.org/10.1093/ywcct/mbae011"
+    ],
+    "603": [
+      "2024",
+      32,
+      "New Materialism",
+      "Colleen Taylor",
+      "147-165",
+      "https://doi.org/10.1093/ywcct/mbae012"
+    ],
+    "611": [
+      "2024",
+      32,
+      "Science and Medicine",
+      "Anna K Sagal, Leah Benedict, William J Ryan",
+      "297-316",
+      "https://doi.org/10.1093/ywcct/mbae014"
+    ],
+    "604": [
+      "2024",
+      32,
+      "Plant Theory",
+      "Sumana Roy",
+      "166-179",
+      "https://doi.org/10.1093/ywcct/mbae015"
+    ],
+    "609": [
+      "2024",
+      32,
+      "Psychoanalysis",
+      "Naomi Wynter-Vincent",
+      "255-279",
+      "https://doi.org/10.1093/ywcct/mbae016"
+    ],
+    "597": [
+      "2024",
+      32,
+      "Digital Humanities",
+      "Dibyadyuti Roy, Aditya Deshbandhu",
+      "37-53",
+      "https://doi.org/10.1093/ywcct/mbae019"
     ]
   },
   "rows": [
@@ -3904,6 +4032,4310 @@
         "批评与文化理论",
         "电影学",
         "哲学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "学院先锋派",
+      "The Academic Avant-Garde: Poetry and the American University",
+      "Kimberly Quiogue Andrews",
+      "大学怎样让反学院的先锋诗歌成为一种可教、可保存的传统？本书沿诗人与大学的往来考察这层矛盾。",
+      "",
+      "https://press.jhu.edu/books/title/12559/academic-avant-garde",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "寓言时刻",
+      "Allegorical Moments: Call to the Everyday",
+      "Lyn Hejinian",
+      "赫金尼安把日常知觉、语言和写诗并置，讨论看似平常的经验如何要求读者重新解释。",
+      "",
+      "https://doi.org/10.1353/book.113907",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "生态诗学的地方营造",
+      "Ecopoetic Place-Making: Nature and Mobility in Contemporary American Poetry",
+      "Judith Rauscher",
+      "从当代美国诗歌考察两个看似冲突的过程：对特定地方的依恋，和人及其他生命在地方之间的移动。",
+      "",
+      "https://doi.org/10.14361/9783839469347",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "语调",
+      "Tone",
+      "Sofia Samatar, Kate Zambreno",
+      "同一句话在不同笔调下为何像是出自不同世界？两位作者把语调当作作品与读者之间的一种关系来分析。",
+      "",
+      "https://cup.columbia.edu/book/tone/9780231211215/",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "模糊边界的诗学",
+      "Borderblur Poetics: Intermedia and Avant-Gardism in Canada, 1963–1988",
+      "Eric Schmaltz",
+      "以加拿大先锋诗歌的文字、声音和视觉实验为例，讨论一种艺术何时跨进另一种媒介。",
+      "",
+      "https://press.ucalgary.ca/books/9781773854571/",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "寻常札记",
+      "Ordinary Notes",
+      "Christina Sharpe",
+      "夏普借照片、记忆与文字片段考察反黑人暴力如何进入普通生活，也追问批评应当怎样书写这些经验。",
+      "",
+      "https://dauntbookspublishing.co.uk/book/ordinary-notes/",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606,
+        601
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "反对监禁档案",
+      "Against the Carceral Archive: The Art of Black Liberatory Practice",
+      "Damien M. Sojoyner",
+      "借黑人艺术实践追问：当国家通过档案划定什么算作证据时，另一些讲述、保存与见证过去的方式如何可能？",
+      "",
+      "https://doi.org/10.5422/fordham/9781531503765.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "错误的诗学",
+      "The Poetics of Wrongness",
+      "Rachel Zucker",
+      "以写诗与教诗的经验追问：诗人何时被判为写错了，又是什么样的审美和伦理标准支撑这个判断？",
+      "",
+      "https://www.wavepoetry.com/products/the-poetics-of-wrongness",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "老龄研究与生态批评",
+      "Aging Studies and Ecocriticism: Interdisciplinary Encounters",
+      "Nassim W. Balestrini, Julia Hoydis, Anna-Christina Kainradl, Ulla Kriebernegg 编",
+      "把老化放回物质环境与代际关系中，检验把衰老仅仅理解为个人衰退的叙事。",
+      "",
+      "https://www.bloomsbury.com/us/aging-studies-and-ecocriticism-9781666914740/",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "跨媒介生态批评",
+      "Intermedial Ecocriticism: The Climate Crisis Through Art and Media",
+      "Jørgen Bruhn, Niklas Salmose",
+      "把气候危机的表述放到多种艺术与传播媒介之间比较：形式的改变也会改变公众能感知哪些生态关系。",
+      "",
+      "https://www.bloomsbury.com/uk/intermedial-ecocriticism-9781793653260/",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "蓝色人文",
+      "Blue Humanities: Storied Waterscapes in the Anthropocene",
+      "Serpil Oppermann",
+      "从水域而不是陆地出发，追问海洋与其他水体怎样进入人类世关于生命、物质和历史的叙述。",
+      "",
+      "https://www.cambridge.org/core/books/blue-humanities/B95115121CBA76A908DD6BDE8B320D6F",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "经验生态批评",
+      "Empirical Ecocriticism: Environmental Narratives for Social Change",
+      "Matthew Schneider-Mayerson, Alexa Weik von Mossner, W. P. Małecki, Frank Hakemulder 编",
+      "将环境叙事的道德意图与对读者产生的效果区分开来，考察怎样用实证方法检验二者的联系。",
+      "",
+      "https://www.upress.umn.edu/9781517915353/empirical-ecocriticism/",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "漠然",
+      "Indifference: On the Praxis of Interspecies Being",
+      "Naisargi N. Davé",
+      "从人与动物共处的实践追问：只有同情与认同才构成伦理关系，还是不把对方看成自己的情感投射也有价值？",
+      "",
+      "https://doi.org/10.1215/9781478027133",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "写给猫的马克思",
+      "Marx for Cats: A Radical Bestiary",
+      "Leigh Claire La Berge",
+      "沿资本主义历史中的猫追踪劳动、所有权与支配，把通常限于人类的政治经济学带入物种关系。",
+      "同卷的动物研究与经济批评两篇均讨论此书。",
+      "https://doi.org/10.1215/9781478023883",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596,
+        600
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "非人类的人道主义者",
+      "Nonhuman Humanitarians: Animal Interventions in Global Politics",
+      "Benjamin Meiches",
+      "从救援实践中的动物劳动切入，检验把人道主义行动者预设为人的政治与伦理后果。",
+      "",
+      "https://doi.org/10.5749/9781452969435",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "母牛，母亲印度",
+      "Mother Cow, Mother India: A Multispecies Politics of Dairy in India",
+      "Yamini Narayanan",
+      "考察奶业、宗教与国家政治如何共同塑造牛的地位，揭示尊崇动物与剥削动物何以并行。",
+      "",
+      "https://doi.org/10.1515/9781503634381",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "动物与资本",
+      "Animals and Capital",
+      "Dinesh Joseph Wadiwel",
+      "用马克思的劳动和资本概念考察动物生产，追问工业生产中的动物只是商品，还是也在劳动。",
+      "",
+      "https://doi.org/10.3366/edinburgh/9781399518062.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "生机勃勃的城市",
+      "Lively Cities: Reconfiguring Urban Ecology",
+      "Maan Barua",
+      "通过城市中的非人生命重新理解城市生态：建筑、动物与人的活动共同决定哪些生存方式是可能的。",
+      "综述点名提及，并明确未作展开评述。",
+      "https://doi.org/10.5749/9781452969657",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "另一个：对动物生命的黑人女性主义思考",
+      "an other: a black feminist consideration of animal life",
+      "Sharon Patricia Holland",
+      "从黑人女性主义出发，重新考察人和动物的界线，以及种族化如何参与这条界线的形成。",
+      "综述点名提及，并明确未作展开评述。",
+      "https://doi.org/10.1215/9781478027065",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "一路皆是展演",
+      "Performance All the Way Down: Genes, Development, and Sexual Difference",
+      "Richard O. Prum",
+      "把性别差异与展演的哲学问题带入演化生物学，追问基因、发育和生命活动在差异的产生中各起什么作用。",
+      "综述点名提及，并明确未作展开评述。",
+      "https://doi.org/10.7208/chicago/9780226829777.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "情动实验室",
+      "The Affect Lab: The History and Limits of Measuring Emotion",
+      "Grant Bollmer",
+      "追溯把表情、身体或行为变成情绪测量指标的实践，区分测量装置记录到的东西与人所感受到的东西。",
+      "",
+      "https://doi.org/10.5749/9781452970608",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "诺亚的方舟档案",
+      "Noah’s Arkive",
+      "Jeffrey J. Cohen, Julian Yates",
+      "以洪水和方舟的故事反思灾难中保存生命的选择：谁被收进档案，谁被留在外面？",
+      "",
+      "https://doi.org/10.5749/9781452969336",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "共情的另一面",
+      "The Other Side of Empathy",
+      "Jade E. Davis",
+      "将共情从一种当然有益的情感转为批判对象，追问声称能理解他人经验时所预设的关系。",
+      "",
+      "https://doi.org/10.1215/9781478027010",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "以关怀做基因组学",
+      "Genomics with Care: Minding the Double Binds of Science",
+      "Mike Fortun",
+      "考察基因组知识生产中的责任与依存，并追问如何在无法消除所有矛盾的研究实践中落实关怀。",
+      "",
+      "https://doi.org/10.1215/9781478024521",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "情动理论读本Ⅱ",
+      "The Affect Theory Reader 2: Worldings, Tensions, Futures",
+      "Gregory J. Seigworth, Carolyn Pedwell 编",
+      "这部论文集关心情动理论怎样成为实践：研究者如何记录身体感受，又如何处理无法被记录的部分。",
+      "",
+      "https://doi.org/10.1215/9781478027201",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "锐舞",
+      "Raving",
+      "McKenzie Wark",
+      "从舞池中的身体、声音与集体节奏出发，考察夜生活能产生怎样的欲望和暂时性的共同生活。",
+      "",
+      "https://doi.org/10.1215/9781478024040",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "世界烦躁不安",
+      "Dysphoria Mundi",
+      "Paul B. Preciado",
+      "普雷西亚多从身体、性别和疫情经验出发，考察一个时代如何命名正常与病态，又如何可能摆脱这种划分。",
+      "",
+      "https://www.grasset.fr/livre/dysphoria-mundi-9782246830641/",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "一枚关于放纵的药丸",
+      "A Pill for Promiscuity: Gay Sex in an Age of Pharmaceuticals",
+      "Andrew R. Spieldenner, Jeffrey Escoffier 编",
+      "讨论药物进入男同性恋性生活之后，风险、责任和亲密关系的意义发生了怎样的变化。",
+      "",
+      "https://doi.org/10.36019/9781978824591",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "可塑性理论",
+      "政治的可塑性",
+      "Political Plasticity: The Future of Democracy and Dictatorship",
+      "Fathali M. Moghaddam",
+      "借可塑性的概念考察民主与独裁制度能够改变多少、由谁改变，以及哪些制度习惯限制了变革。",
+      "",
+      "https://doi.org/10.1017/9781009277129",
+      "https://doi.org/10.1093/ywcct/mbae006",
+      0,
+      [
+        605
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "女性主义粉丝文化",
+      "Feminist Fandom: Media Fandom, Digital Feminisms, and Tumblr",
+      "Briony Hannell",
+      "研究 Tumblr 上的粉丝实践，讨论数字平台怎样让女性主义批评、社群身份和流行文化生产彼此交织。",
+      "",
+      "https://doi.org/10.5040/9798765101797",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "舌头的档案",
+      "Archive of Tongues: An Intimate History of Brownness",
+      "Moon Charania",
+      "把亲密关系与私人记忆当作批评材料，探问种族化经验怎样经由家庭和身体传递。",
+      "",
+      "https://doi.org/10.1215/9781478024101",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "学习疗愈",
+      "On Learning to Heal; or, What Medicine Doesn’t Know: or, What Medicine Doesn't Know",
+      "Ed Cohen",
+      "从患病与康复的经验追问，医学擅长描述病理，却为何难以说明活着的身体怎样恢复。",
+      "",
+      "https://www.dukeupress.edu/on-learning-to-heal",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "神圣的回路",
+      "Circuits of the Sacred: A Faggotology in the Black Latinx Caribbean",
+      "Carlos Ulises Decena",
+      "借黑人拉丁裔加勒比经验考察宗教、酷儿生活与知识的形成，追问哪些日常经验得以算作证据。",
+      "",
+      "https://dukeupress.edu/circuits-of-the-sacred",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "伤痕",
+      "Scarred: A Feminist Journey Through Pain",
+      "L. Ayu Saraswati",
+      "用女性主义的自我叙事追问疼痛怎样被感知、记住和讲述，以及私人体验如何成为政治问题。",
+      "",
+      "https://doi.org/10.18574/nyu/9781479817115.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "缝补",
+      "Mendings",
+      "Megan Sweeney",
+      "把衣物的保存与修补同记忆和失落相联系，把照护理解为发生在日常物质实践中的关系。",
+      "",
+      "https://www.dukeupress.edu/mendings",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "经济批评",
+      "投机时间",
+      "Speculative Time: American Literature in an Age of Crisis",
+      "Paul Crosthwaite",
+      "在美国文学与金融危机之间比较对未来的想象，分析投机怎样改变人理解当下与预期的方式。",
+      "",
+      "https://doi.org/10.1093/oso/9780198891796.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae009",
+      0,
+      [
+        600
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "经济批评",
+      "十九世纪女性的经济写作",
+      "Women’s Economic Writing in the Nineteenth Century",
+      "Lana L. Dalley 编",
+      "汇集女性对劳动、财富和经济生活的讨论，让家庭经验也进入经济思想史的视野。",
+      "",
+      "https://doi.org/10.4324/9780429321511",
+      "https://doi.org/10.1093/ywcct/mbae009",
+      0,
+      [
+        600
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "经济批评",
+      "想象维多利亚小说中的女性财产",
+      "Imagining Women’s Property in Victorian Fiction",
+      "Jill Rappoport",
+      "把小说中女性取得、持有和转移财产的情节当作思想实验，讨论经济独立与社会关系。",
+      "",
+      "https://doi.org/10.1093/oso/9780192867261.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae009",
+      0,
+      [
+        600
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "重新想象城市自然",
+      "Reimagining Urban Nature: Literary Imaginaries for Posthuman Cities",
+      "Chantelle Bayes",
+      "从后人类主义的城市小说追问，如果动植物及环境也参与建构城市，文学中的城市主体将如何改变。",
+      "",
+      "https://doi.org/10.2307/j.ctv33b9qcd",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "后人类术语续编",
+      "More Posthuman Glossary",
+      "Rosi Braidotti, Emily Jones, Goda Klumbytė 编",
+      "沿一组概念梳理后人类思想如何回应技术、物种与生态变化，适合比较不同论者对同一术语的用法。",
+      "",
+      "https://www.bloomsbury.com/us/more-posthuman-glossary-9781350231429/",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "实践中的后人类主义",
+      "Posthumanism in Practice",
+      "Christine Daigle, Matthew Hayler 编",
+      "考察后人类主义在研究和行动中意味着什么，而不只是在定义上否认人类处于中心。",
+      "",
+      "https://www.bloomsbury.com/uk/posthumanism-in-practice-9781350293847/",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "后人类照护小说中的奇异亲缘",
+      "Curious Kin in Fictions of Posthuman Care",
+      "Amelia DeFalco",
+      "通过小说里并非由血缘或同一物种决定的关系，探问照护可以如何跨越人的边界。",
+      "",
+      "https://doi.org/10.1093/oso/9780192886125.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "成为后人类的艺术",
+      "The Art of Being Posthuman: Who Are We in the 21st Century?",
+      "Francesca Ferrando",
+      "把后人类主义的本体论问题化为生活中的问题：技术、动物和环境改变了我们对自身的哪一种理解？",
+      "",
+      "https://www.wiley.com/en-us/-p-9781509548958",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "绘制后人类图谱",
+      "Mapping the Posthuman",
+      "Grant Hamilton, Carolyn Lau 编",
+      "从跨学科概念与实例梳理后人类研究，比较各条研究路线对身体、技术和主体提出的问题。",
+      "",
+      "https://www.routledge.com/Mapping-the-Posthuman/HamiltonLau/p/book/9781032334615",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "当代美国小说中的后人类增强技术",
+      "Representing (Post)Human Enhancement Technologies in Twenty-First Century US Fiction",
+      "Carmen Laguarta-Bueno",
+      "以小说中的技术增强为例，考察改变身体与能力的技术怎样重画自然、人工与自我的界线。",
+      "",
+      "https://doi.org/10.4324/9781003276401",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "银幕上的后人类",
+      "Screening the Posthuman",
+      "Missy Molloy, Pansy Duncan, Claire Henry",
+      "把电影里的非人身体、混合体与技术作为理论问题，分析银幕如何改变观众对人的界定。",
+      "",
+      "https://doi.org/10.1093/oso/9780197538562.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "内在的假体",
+      "Visceral Prostheses: Somatechnics and Posthuman Embodiment",
+      "Margrit Shildrick",
+      "从器官移植等身体改造追问：假体若存在于身体内部，身体的统一性、独立性和边界还能怎样理解？",
+      "",
+      "https://doi.org/10.5040/9781350176522",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "后人类处境中的生命",
+      "Life in the Posthuman Condition: Critical Responses to the Anthropocene",
+      "S. E. Wilmer, Audronė Žukauskaitė 编",
+      "从人类世的环境与技术条件重新探讨生命，把非人存在者纳入关于责任与共存的问题。",
+      "",
+      "https://edinburghuniversitypress.com/book-life-in-the-posthuman-condition.html",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "残障谱系",
+      "Crip Genealogies",
+      "Mel Y. Chen, Alison Kafer, Eunjung Kim, Julie Avril Minich 编",
+      "以多条交错而非单一的谱系重读残障研究，检验种族、性别和殖民历史怎样参与其概念的形成。",
+      "",
+      "https://doi.org/10.1215/9781478023852",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "残障作者实践",
+      "Crip Authorship: Disability as Method",
+      "Mara Mills, Rebecca Sanchez 编",
+      "把残障理解为写作与制作知识的方法，而不仅当作写作对象，追问合作和书写工具如何界定作者身份。",
+      "",
+      "https://doi.org/10.18574/nyu/9781479819386.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "尘世之物",
+      "Earthly Things: Immanence, New Materialisms, and Planetary Thinking",
+      "Karen Bray, Heather Eaton, Whitney Bauman 编",
+      "从内在性与新唯物论重新思考行星上的共存，讨论物如何参与行动，而非只是思想的对象。",
+      "",
+      "https://doi.org/10.5422/fordham/9781531503055.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "反人类中心的想象",
+      "The Counterhuman Imaginary: Earthquakes, Lapdogs, and Traveling Coinage in Eighteenth-Century Literature",
+      "Laura Brown",
+      "以十八世纪文学中的地震、宠物和流通的钱币为例，考察非人的事物如何改变故事的视角与行动单位。",
+      "",
+      "https://doi.org/10.7591/cornell/9781501772559.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "花园政治",
+      "The Garden Politic: Global Plants and Botanical Nationalism in Nineteenth-Century America",
+      "Mary Kuhn",
+      "研究跨境流动的植物如何被塑造成国家象征，借植物自身的物质历史检验关于土地和归属的想象。",
+      "",
+      "https://doi.org/10.18574/nyu/9781479820184.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "环境无意识",
+      "The Environmental Unconscious: Ecological Poetics from Spenser to Milton",
+      "Steven Swarbrick",
+      "借精神分析与生态理论细读英国早期现代诗，探问人与自然的关系如何在文本中既显现又被遮蔽。",
+      "",
+      "https://doi.org/10.5749/9781452968834",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599,
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "科学与医学",
+      "海滨的现代主义",
+      "Modernism at the Beach: Queer Ecologies and the Coastal Commons",
+      "Hannah Freed-Thall",
+      "把海滩视作人类与其他生命共享的空间，重读文学现代主义对性、休闲和公共生活的想象。",
+      "",
+      "https://doi.org/10.7312/free19708",
+      "https://doi.org/10.1093/ywcct/mbae014",
+      0,
+      [
+        611
+      ],
+      [
+        "科学哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "科学与医学",
+      "英国文学与技术，1600—1830",
+      "British Literature and Technology, 1600–1830",
+      "Kristin M. Girten, Aaron R. Hanlon 编",
+      "从工艺、器具与实验追踪文学如何参与技术知识的形成，也考察技术变化如何改变可写与可知的边界。",
+      "",
+      "https://doi.org/10.36019/9781684483990",
+      "https://doi.org/10.1093/ywcct/mbae014",
+      0,
+      [
+        611
+      ],
+      [
+        "科学哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "科学与医学",
+      "黑人百科全书",
+      "Encyclopédie Noire: The Making of Moreau de Saint Méry’s Intellectual World",
+      "Sara E. Johnson",
+      "考察圣梅里知识工程中被遮蔽的劳动与声音，追问殖民知识的作者身份与智识贡献如何分配。",
+      "",
+      "https://uncpress.org/9781469676913/encyclopedie-noire/",
+      "https://doi.org/10.1093/ywcct/mbae014",
+      0,
+      [
+        611
+      ],
+      [
+        "科学哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "科学与医学",
+      "珊瑚的生命",
+      "Coral Lives: Literature, Labor, and the Making of America",
+      "Michele Currie Navakas",
+      "沿珊瑚在文学、劳动与贸易中的多重角色，重新理解人类共同体赖以形成的非人关系。",
+      "",
+      "https://doi.org/10.1515/9780691240107",
+      "https://doi.org/10.1093/ywcct/mbae014",
+      0,
+      [
+        611
+      ],
+      [
+        "科学哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "科学与医学",
+      "读错了",
+      "Reading It Wrong: An Alternative History of Early Eighteenth-Century Literature",
+      "Abigail Williams",
+      "追踪十八世纪读者被视为误读的阅读活动，用实际读法检验后世对何谓正确理解的假设。",
+      "",
+      "https://doi.org/10.1515/9780691252346",
+      "https://doi.org/10.1093/ywcct/mbae014",
+      0,
+      [
+        611
+      ],
+      [
+        "科学哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "树的语言",
+      "The Language of Trees: A Rewilding of Literature and Landscape",
+      "Katie Holten 编",
+      "以树形字母、艺术和文字实验发问：植物能否留下可读的痕迹，人类的阅读方式又隐藏了什么？",
+      "",
+      "https://eandtbooks.com/books/the-language-of-trees/",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "玛丽昂·米尔纳传统",
+      "The Marion Milner Tradition: Lines of Development: Evolution of Theory and Practice over the Decades",
+      "Margaret Boyle Spelman, Joan Raphael-Leff 编",
+      "梳理米尔纳的临床与创作思想在后来的精神分析实践中怎样发展，并辨明理论传承中的变化。",
+      "",
+      "https://doi.org/10.4324/9780429433535",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "精神分析中词语的诗性",
+      "The Poetry of the Word in Psychoanalysis: Selected Papers of Pere Folch Mateu",
+      "Pere Folch Mateu；J. O. Esteve、Jordi Sala 编",
+      "这部选集考察分析情境中的词语如何借声音、意象与隐喻取得意义，而不限于传递明确内容。",
+      "",
+      "https://doi.org/10.4324/9781003342472",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "反犹主义与种族主义：精神分析的伦理挑战",
+      "Antisemitism and Racism: Ethical Challenges for Psychoanalysis",
+      "Stephen Frosh",
+      "追问精神分析如何理解种族仇恨，同时也让这一学科自身的历史与实践接受伦理审视。",
+      "",
+      "https://doi.org/10.5040/9798765104743",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "玛丽昂·米尔纳的方法",
+      "The Marion Milner Method: Psychoanalysis, Autobiography, Creativity",
+      "Emilia Halton-Hernandez",
+      "考察米尔纳如何把自传式观察、绘画与分析实践放在一起，从创造过程研究心灵。",
+      "",
+      "https://repository.essex.ac.uk/32534/",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "玛丽昂·米尔纳：当代导论",
+      "Marion Milner: A Contemporary Introduction",
+      "Alberto Stefana, Alessio Gamba",
+      "围绕创造、游戏与自我观察介绍米尔纳的精神分析思想，并考察它在今天的临床与理论意义。",
+      "",
+      "https://www.kinokuniya.co.jp/f/dsg-02-9781032361161",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "带着彻底自觉做黑人数字人文",
+      "Doing Black Digital Humanities with Radical Intentionality: A Practical Guide",
+      "Catherine Knight Steele, Jessica H. Lu, Kevin C. Winstead",
+      "从研究者如何选择材料、设计项目和建立合作切入，讨论数字人文方法中的种族与知识责任。",
+      "",
+      "https://www.routledge.com/Doing-Black-Digital-Humanities-with-Radical-Intentionality-A-Practical/Steele-Lu-Winstead/p/book/9781032287232",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "主人的眼睛",
+      "The Eye of the Master: A Social History of Artificial Intelligence",
+      "Matteo Pasquinelli",
+      "从劳动分工与社会知识的历史追溯人工智能，考察算法如何吸收、重组并控制已有的人类劳动。",
+      "",
+      "https://www.versobooks.com/products/735-the-eye-of-the-master",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "论数字人文",
+      "On the Digital Humanities: Essays and Provocations",
+      "Stephen Ramsay",
+      "通过一系列方法论问题讨论计算怎样改变人文学科的解释活动，以及何时不应把解释简化为技术。",
+      "",
+      "https://doi.org/10.5749/9781452969411",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "数字与人文之间的建模",
+      "Modelling Between Digital and Humanities: Thinking in Practice",
+      "Arianna Ciula, Øyvind Eide, Cristina Marras, Patrick Sahle",
+      "追问模型如何在计算形式与人文对象之间工作，把建模理解为一种产生认识的实践。",
+      "",
+      "https://doi.org/10.11647/obp.0369",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "在尾流中",
+      "In the Wake: On Blackness and Being",
+      "Christina Sharpe",
+      "从跨大西洋奴隶制留下的“尾流”重新思考黑人的生活、死亡与照护，把看似结束的历史放回当下经验。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822373452",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606,
+        609
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "跨媒介实践中的多物种叙事",
+      "Multispecies Storytelling in Intermedial Practices",
+      "Ida Bencke, Jørgen Bruhn 编",
+      "追问当叙述者不再只是人，声音、图像与写作怎样共同记录其他生命的活动。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.53288/0338.1.00",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "当代叙事与物质性的光谱",
+      "Contemporary Narrative and the Spectrum of Materiality",
+      "Marco Caracciolo",
+      "以当代叙事为例，考察故事如何让读者体验物质世界，而不只是为人物行动提供背景。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1515/9783111142562",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "水的酷儿性",
+      "The Queerness of Water: Troubled Ecologies in the Eighteenth Century",
+      "Jeremy Chow",
+      "透过十八世纪水域的书写和物质历史，重新审视自然、性别与欲望之间被认为稳定的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2307/jj.2089632",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "气候变化与原罪",
+      "Climate Change and Original Sin: The Moral Ecology of John Milton’s Poetry",
+      "Katherine Cox",
+      "从弥尔顿诗歌中人的过错与自然秩序的关系切入，追问环境责任何以成为一道道德问题。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2307/jj.3685366",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "没有未来",
+      "No Future: Queer Theory and the Death Drive",
+      "Lee Edelman",
+      "从精神分析与酷儿理论追问，以未来儿童作保证的政治想象把哪些生活排除在外。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822385981",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599,
+        610
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "地图容纳不了的地方",
+      "Places That the Map Can’t Contain: Poetics in the Anthropocene",
+      "Julia Fiedorczuk, Paweł Piszczatowski 编",
+      "用人类世诗学追问“地方”如何从生活、物质与想象中生成，而不仅是地图上的坐标。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.14220/9783737015899",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "生态批评",
+      "Ecocriticism",
+      "Greg Garrard",
+      "围绕文化如何想象自然的问题梳理生态批评，比较不同自然观怎样决定研究者能看见的环境关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.routledge.com/Ecocriticism/Garrard/p/book/9781003174011",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "衰老的地球",
+      "Aging Earth: Senescent Environmentalism for Dystopian Futures",
+      "Jacob Jewusiak",
+      "把衰老与生态危机并读，检验把地球描述成步入衰退的身体究竟揭示了什么、遮蔽了什么。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1017/9781009318372",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "蓝色人文导论",
+      "An Introduction to the Blue Humanities",
+      "Steve Mentz",
+      "以海洋和水体为出发点，重新组织文学、历史与环境研究中的尺度、流动和相互依赖。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003166665",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "人类世诗歌",
+      "Anthropocene Poetry: Place, Environment, and Planet",
+      "Yvonne Reddick",
+      "比较诗歌如何在地方经验和行星尺度之间移动，处理人类既是观察者又是生态力量的双重位置。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1007/978-3-031-39389-1",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "气候小说与阶级",
+      "Cli-Fi and Class: Socioeconomic Justice in Contemporary American Climate Fiction",
+      "Debra J. Rosenthal",
+      "考察气候小说如何分配行动能力、风险和损失，追问环境正义为何不能绕开阶级。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2307/jj.6047911",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "人类世现实主义",
+      "Anthropocene Realism: Fiction in the Age of Climate Change",
+      "John Thieme",
+      "考察气候变化给小说的现实主义惯例带来的压力：漫长、分散的因果关系怎样进入有限的故事？",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5040/9781350296060",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "动物讽刺",
+      "Animal Satire",
+      "Robert McKay, Susan McHugh 编",
+      "讨论动物怎样成为讽刺的工具，也追问这种手法何时遮蔽、何时揭露人对其他物种的支配。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1007/978-3-031-24872-6",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "规管厌恶",
+      "Regulating Aversion: Tolerance in the Age of Identity and Empire",
+      "Wendy Brown",
+      "分析“宽容”作为政治术语的作用：它如何在表面尊重差异的同时，规定谁有资格容忍谁。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1515/9781400827473",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "幸福产业",
+      "The Happiness Industry: How the Government and Big Business Sold Us Well-Being",
+      "William Davies",
+      "追溯经济与心理测量如何把幸福转化为可管理的指标，并考察这种转化的政治后果。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.penguinrandomhouse.com/books/246222/the-happiness-industry-by-william-davies/",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "无限亲密",
+      "Unlimited Intimacy: Reflections on the Subculture of Barebacking",
+      "Tim Dean",
+      "从性、风险与关系的经验考察亲密的伦理，追问保护个体与向他人开放之间的张力。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226139401.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595,
+        610
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "失败的酷儿艺术",
+      "The Queer Art of Failure",
+      "Judith Halberstam",
+      "从大众文化中被判作失败的姿态出发，追问拒绝成功规范能否开辟不同的知识与生活方式。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822394358",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595,
+        610
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "量化自我",
+      "The Quantified Self: A Sociology of Self-Tracking",
+      "Deborah Lupton",
+      "研究人们用软件和设备记录身体的实践：当日常活动成为数据，人如何理解自己又如何被他人判断？",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.wiley.com/en-us/the-quantified-self-p-9781509500598",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "情动理论",
+      "没有档案会让你复原",
+      "No Archive Will Restore You",
+      "Julietta Singh",
+      "反思用档案找回身体与过去的欲望，追问残缺、失落和不能被记录的东西如何参与认识。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.21983/p3.0231.1.00",
+      "https://doi.org/10.1093/ywcct/mbae004",
+      0,
+      [
+        595
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "直肠是坟墓吗？及其他文章",
+      "Is the Rectum a Grave? And Other Essays: and Other Essays",
+      "Leo Bersani",
+      "从性与自我丧失的关系重新思考主体性，检验道德恐慌怎样进入关于亲密行为的理论。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226043449.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "集会的表演性理论札记",
+      "Notes Toward a Performative Theory of Assembly",
+      "Judith Butler",
+      "从身体共同占据空间的行动出发，阐明集会可以怎样在发言之前就提出一项政治要求。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4159/9780674495548",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "关怀宣言",
+      "The Care Manifesto: The Politics of Interdependence",
+      "The Care Collective",
+      "把相互依赖而非个人自足作为政治出发点，讨论照护怎样贯穿家庭、公共制度与生态关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.versobooks.com/en-ca/products/2625-the-care-manifesto",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "与麻烦共处",
+      "Staying with the Trouble: Making Kin in the Chthulucene",
+      "Donna J. Haraway",
+      "借跨物种结亲的实践追问，面对环境危机时，如何在受损的世界中建立持续的责任关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822373780",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "酷儿理论导论",
+      "Queer Theory: An Introduction",
+      "Annamarie Jagose",
+      "梳理酷儿理论与身份政治的分合，说明它如何追问正常性的形成而不只代表一种身份。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://nyupress.org/9780814742341/queer-theory/",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "酷儿生态学",
+      "Queer Ecologies: Sex, Nature, Politics, Desire",
+      "Catriona Mortimer-Sandilands, Bruce Erickson 编",
+      "把性、自然、政治和欲望放入同一视野，追问自然秩序如何被用来判定哪些生活方式正常。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2979/5988.0",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "巡游乌托邦",
+      "Cruising Utopia: The Then and There of Queer Futurity",
+      "José Esteban Muñoz",
+      "通过表演和审美经验中的未来感，论证酷儿政治不必困在当下已有的身份与制度中。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://nyupress.org/9781479813780/cruising-utopia-10th-anniversary-edition/",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "奇异的自然",
+      "Strange Natures: Futurity, Empathy, and the Queer Ecological Imagination",
+      "Nicole Seymour",
+      "通过酷儿生态想象重读共情与未来，考察环境关怀如何超出传统家庭与繁殖的框架。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5406/illinois/9780252037627.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "互助",
+      "Mutual Aid: Building Solidarity During This Crisis (and the Next)",
+      "Dean Spade",
+      "把互助与自上而下的慈善区分开，分析危机中的集体照护如何成为政治组织的方法。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.versobooks.com/en-gb/products/2722-mutual-aid",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "可塑性理论",
+      "塑料转向",
+      "The Plastic Turn",
+      "Ranjan Ghosh",
+      "沿塑料的物质特征与可塑性的概念，考察一种普通材料如何改变我们理解语言、社会与环境的方式。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7591/cornell/9781501766268.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae006",
+      0,
+      [
+        605
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "不驯的档案",
+      "Rogue Archives: Digital Cultural Memory and Media Fandom",
+      "Abigail De Kosnik",
+      "从粉丝保存与重组文化材料的实践追问：在数字媒介中，谁有权决定哪些文化记忆值得保留？",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7551/mitpress/10248.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "融合文化",
+      "Convergence Culture: Where Old and New Media Collide",
+      "Henry Jenkins",
+      "研究旧媒介与新媒介相遇时，观众如何跨平台参与叙事，而这种参与又如何受产业控制。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://nyupress.org/9780814743072/convergence-culture/",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "文本盗猎者",
+      "Textual Poachers: Television Fans and Participatory Culture",
+      "Henry Jenkins",
+      "把粉丝的再写作、讨论和共同观看当作文化生产，重新评估作者、读者与作品所有权的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780203114339",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "非二元：一种女性主义自我理论",
+      "Nonbinary: A Feminist Autotheory",
+      "Stephanie D. Clare",
+      "从个人经验出发反思性别二分，追问第一人称写作在什么意义上可以成为理论。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1017/9781009278645",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "艺术、写作与批评中的女性主义自我理论",
+      "Autotheory as Feminist Practice in Art, Writing, and Criticism",
+      "Lauren Fournier",
+      "梳理艺术家和作家把生活经验写进理论的做法，考察何为证据、谁能作为理论的发言者。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://mitpress.mit.edu/9780262045568/autotheory-as-feminist-practice-in-art-writing-and-criticism/",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "癌症日记",
+      "The Cancer Journals",
+      "Audre Lorde",
+      "从乳腺癌的身体经验进入医疗、性别与种族问题，讨论在强求沉默和复原的规范下如何发声。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.penguinrandomhouse.com/books/623541/the-cancer-journals-by-audre-lorde-foreword-by-tracy-k-smith/",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "疼痛中的身体",
+      "The Body in Pain: The Making and Unmaking of the World",
+      "Elaine Scarry",
+      "研究疼痛如何瓦解语言与共享世界，也追问折磨、战争和创造如何以不同方式连接身体与意义。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://iucat.iu.edu/iub/4094212",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "种族与权利的炼金术",
+      "The Alchemy of Race and Rights: Diary of a Law Professor",
+      "Patricia J. Williams",
+      "以日常经验检验法律抽象如何处理种族与财产权，追问形式上的权利能否表达具体的不平等。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://books.google.com/books/about/The_Alchemy_of_Race_and_Rights.html?id=uig7N_dvGhUC",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "经济批评",
+      "市场化的推动者",
+      "The Marketizers: Public Choice and the Origins of the Neoliberal Order",
+      "Jacob Jensen",
+      "追溯公共选择理论怎样从一种政治经济研究方案，进入按市场原则重新设计制度的实践。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.gold.ac.uk/goldsmiths-press/publications/the-marketizers/",
+      "https://doi.org/10.1093/ywcct/mbae009",
+      0,
+      [
+        600
+      ],
+      [
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "后人类术语表",
+      "Posthuman Glossary",
+      "Rosi Braidotti, Maria Hlavajova 编",
+      "用跨学科词条澄清后人类研究如何改写主体、身体、技术与环境之间的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.bloomsbury.com/us/posthuman-glossary-9781350030251/",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "关怀之事",
+      "Matters of Care: Speculative Ethics in More Than Human Worlds",
+      "María Puig De La Bellacasa",
+      "在超出人类社会的世界里讨论关怀作为伦理与物质实践，追问哪些劳动让共同生活成为可能。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5749/9781452953465",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "我们何以成为后人类",
+      "How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics",
+      "N. Katherine Hayles",
+      "从控制论、计算与文学的历史追踪“信息可以离开身体”的观念，并考察它怎样重塑人的定义。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226321394.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "有生性",
+      "Animacies: Biopolitics, Racial Mattering and Queer Affect",
+      "Mel Y. Chen",
+      "把语法和文化里的生命等级放在一起考察，追问种族化、性别及物质性如何共同划分哪些存在者更“活”。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822395447",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "女性主义、酷儿、残障",
+      "Feminist, Queer, Crip",
+      "Alison Kafer",
+      "把残障放回关于未来的政治争辩，追问为何某些未来必须以残障者消失为条件才被当作美好。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2979/6841.0",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "残障理论",
+      "Crip Theory: Cultural Signs of Queerness and Disability",
+      "Robert McRuer",
+      "从残障与酷儿文化交会处研究健全身体的规范，揭示这种规范如何参与塑造性与公共生活。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.18574/nyu/9780814759868.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "公正的照护",
+      "Just Care: Messy Entanglements of Disability, Dependency and Desire",
+      "Akemi Nishida",
+      "从照护关系中的依赖、欲望与矛盾切入，讨论怎样设计不靠自足理想排除残障者的实践。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://tupress.temple.edu/books/just-care",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "物质女性主义",
+      "Material Feminisms",
+      "Stacy Alaimo, Susan Hekman 编",
+      "把身体、环境与物质过程重新带入女性主义理论，探问能动性是否必须属于有意图的主体。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2979/4326.0",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "与宇宙半途相遇",
+      "Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning",
+      "Karen Barad",
+      "巴拉德从量子物理与测量实践出发，论证物质与意义不是各自存在后才相互作用的两个领域。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822388128",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "活力物质",
+      "Vibrant Matter: A Political Ecology of Things",
+      "Jane Bennett",
+      "从身边物与政治过程出发，追问因果效力如何分布于人与非人事物构成的组合中。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822391623",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "流入与流出",
+      "Influx and Efflux: Writing up with Walt Whitman",
+      "Jane Bennett",
+      "借惠特曼的诗思考身体与周遭世界彼此渗透，讨论个体并不封闭时何谓行动与自我。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9781478009290",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "新唯物论",
+      "New Materialisms: Ontology, Agency, and Politics",
+      "Diana Coole, Samantha Frost 编",
+      "比较把物质理解为主动过程的理论，并讨论这种存在论如何改变政治分析中的能动性概念。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822392996",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "物质生态批评",
+      "Material Ecocriticism",
+      "Serenella Iovino, Serpil Oppermann 编",
+      "把物质环境视作能够留下痕迹、形成故事的存在，重新思考叙述是否只属于人。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2307/j.ctt16gzq85",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "十亿个黑人类世，或一个也没有",
+      "A Billion Black Anthropocenes or None",
+      "Kathryn Yusoff",
+      "追问把“人类”统称为地质力量的叙述，怎样遮蔽地质学、殖民与奴隶制之间的历史关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5749/9781452962054",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "安德烈·巴赞读本",
+      "The André Bazin Reader",
+      "André Bazin；Timothy Barnard 译注",
+      "通过一组批评文章考察摄影现实主义、电影形式与观众经验之间的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://sema.seoul.go.kr/semaaa/front/book/view.do?bkId=5981",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "电影Ⅰ：运动－影像",
+      "Cinema 1: The Movement-Image",
+      "Gilles Deleuze",
+      "德勒兹用运动、感知、情感与行动区分电影影像，尝试从影像本身建立哲学分类。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.upress.umn.edu/9780816614004/cinema-1/",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "电影Ⅱ：时间－影像",
+      "Cinema 2: The Time-Image",
+      "Gilles Deleuze",
+      "当行动无法再把影像连成稳定的感知运动链，电影如何直接呈现时间？本书通过现代电影展开这个问题。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.upress.umn.edu/9780816616770/cinema-2/",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "编结甜草",
+      "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants",
+      "Robin Wall Kimmerer",
+      "把植物学训练与原住民知识传统放在一起，追问认识植物是否也意味着对它承担互惠义务。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://milkweed.org/book/braiding-sweetgrass",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "论悖论",
+      "On Paradox: The Claims of Theory",
+      "Elizabeth S. Anker",
+      "以批判理论偏爱的悖论形式为对象，追问这种论证方法带来哪些洞见，又在哪些时候妨碍判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9781478023609",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "为判断辩护",
+      "A Defense of Judgment",
+      "Michael W. Clune",
+      "为文学研究辨别作品好坏的实践辩护，考察这种判断与趣味、专业知识以及教学的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226770291.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "永久危机",
+      "Permanent Crisis: The Humanities in a Disenchanted Age",
+      "Paul Reitter, Chad Wellmon",
+      "追溯人文学科为何长期把自身描绘为处在危机之中，并检验这种叙述如何塑造其学科身份。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226738376.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "幽灵工作",
+      "Ghost Work: How To Stop Silicon Valley from Building a New Global Underclass",
+      "Mary L. Gray, Siddharth Suri",
+      "揭示许多被称作自动化的服务背后仍有人的判断与劳动，追问平台怎样让这些工作者变得不可见。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://ghostwork.info/ghost-work/",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "新的数字世界",
+      "New Digital Worlds: Postcolonial Digital Humanities in Theory, Praxis, and Pedagogy",
+      "Roopika Risam",
+      "从后殖民视角思考数字人文的方法与基础设施，讨论谁能进入全球数字知识的记录。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.2307/j.ctv7tq4hg",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "二十与二十一世纪加拿大诗歌导论",
+      "The Routledge Introduction to Twentieth- and Twenty-First-Century Canadian Poetry",
+      "Erin Wunker",
+      "梳理不同诗学传统如何把国家、语言与诗歌形式联系起来，留意文学分类本身排除了哪些声音。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780429352966",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "帕尔格雷夫跨媒介性手册",
+      "The Palgrave Handbook of Intermediality",
+      "Jørgen Bruhn, Asun López-Varela Azcárate, Miriam de Paiva Vieira 编",
+      "比较不同媒介能传达什么、不能传达什么，并分析作品从一种媒介进入另一种时意义怎样改变。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1007/978-3-031-28322-2",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "阿巴拉契亚生态批评与地方的悖论",
+      "Appalachian Ecocriticism and the Paradox of Place",
+      "Jessica Cory, Laura Wright 编",
+      "从地方依恋与环境正义的冲突切入，讨论地方认同何时支持生态责任，又何时造成排斥。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1515/9780820363936",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "蓝色生态批评与海洋命令",
+      "Blue Ecocriticism and the Oceanic Imperative",
+      "Sidney I. Dobrin",
+      "以海洋而不是陆地为文学和环境思想的参照，追问不同的物质条件会要求什么样的批评方法。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780429456466",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "当代文学与电影中的老龄化手册",
+      "The Bloomsbury Handbook to Ageing in Contemporary Literature and Film",
+      "Sarah Falcus, Heike Hartung, Raquel Medina 编",
+      "从叙事、影像与身体表征研究老去的经验，比较艺术形式怎样固化或挑战年龄规范。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5040/9781350204362",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "批判人文与老龄化",
+      "Critical Humanities and Ageing: Forging Interdisciplinary Dialogues",
+      "Marlene Goldman, Kate de Medeiros, Thomas R. Cole 编",
+      "把衰老放进文学、艺术与公共话语的交会处，追问人文研究如何重新界定晚年中的价值与主体性。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003112112",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "实证文学研究手册",
+      "Handbook of Empirical Literary Studies",
+      "Donald Kuiken, Arthur M. Jacobs 编",
+      "梳理研究阅读经验的实证方法，讨论文本解释何时能与观察、实验和统计证据配合。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1515/9783110645958",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "生态批评",
+      "寻找母亲树",
+      "Finding the Mother Tree: Discovering the Wisdom of the Forest",
+      "Suzanne Simard",
+      "从森林生态研究与个人经验追踪树木之间的联系，提出把森林看作关系网络而不是树木总和的视角。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.penguinrandomhouse.com/books/602589/finding-the-mother-tree-by-suzanne-simard/",
+      "https://doi.org/10.1093/ywcct/mbae002",
+      0,
+      [
+        599
+      ],
+      [
+        "生态人文",
+        "文学与诗学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "重访法国文化中的艾滋病",
+      "Revisiting HIV/AIDS in French Culture: Raw Matters",
+      "Loïc Bourdeau, V. Hunter Capps 编",
+      "从文化记忆、污名和身体的呈现追问艾滋病如何变得可见，以及何种经验持续被忽略。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5771/9781793650092",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "爱丁堡批判医学人文指南",
+      "The Edinburgh Companion to the Critical Medical Humanities",
+      "Anne Whitehead, Angela Woods 等编",
+      "从文化、历史与批判理论检验医学中的疾病、身体、证据和照护概念，探问医学本身怎样生产知识。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.3366/edinburgh/9781474400046.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "可塑性理论",
+      "跨注：批判思维反思",
+      "Trans(in)fusion: Reflections for Critical Thinking",
+      "Ranjan Ghosh",
+      "借输注、渗透与跨越等意象讨论批判思维如何在学科和文化之间发生。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003097600",
+      "https://doi.org/10.1093/ywcct/mbae006",
+      0,
+      [
+        605
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "剑桥韩国流行音乐指南",
+      "The Cambridge Companion to K-Pop",
+      "Suk-Young Kim 编",
+      "研究流行音乐的跨国生产、数字传播与受众活动，把粉丝能动性放在全球文化工业中考察。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1017/9781108938075",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "极客：穿行粉丝世界",
+      "Nerd: Adventures in Fandom from This Universe to the Multiverse",
+      "Maya Phillips",
+      "比较不同粉丝环境中的参与、身份和文化归属，追问“粉丝”一词如何在不同社群中产生不同含义。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.mayabphillips.com/",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "进取的女性",
+      "Enterprising Women: Television Fandom and the Creation of Popular Myth",
+      "Camille Bacon-Smith",
+      "通过女性科幻粉丝的再创作研究叙事所有权，分析观众怎样把商业文本改造成共享的文化资源。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.pennpress.org/9780812213799/enterprising-women/",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "热爱的观众",
+      "The Adoring Audience: Fan Culture and Popular Media",
+      "Lisa A. Lewis 编",
+      "从粉丝文化重新讨论被动受众的成见，分析热爱、共同体与大众传媒之间的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://api.pageplace.de/preview/DT0400.9781134899197_A24757739/preview-9781134899197_A24757739.pdf#page=3",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "同性恋的主流化",
+      "Mainstreaming Gays: Critical Convergences of Queer Media, Fan Cultures, and Commercial Television",
+      "Eve Ng",
+      "把酷儿媒体、电视产业和粉丝实践放在一起，考察可见度增加时哪些表现形式获得承认、哪些失去空间。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.36019/9781978831360",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "来自边缘的欢呼",
+      "Squee from the Margins: Fandom and Race",
+      "Rukmini Pande",
+      "从种族与全球粉丝文化的关系出发，检验把少数地方的粉丝经验当作普遍模式的习惯。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1353/book62687",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "千禧一代粉丝文化",
+      "Millennial Fandom: Television Audiences in the Transmedia Age",
+      "Louisa Ellen Stein",
+      "讨论跨媒介时代的电视观众怎样建构社群，考察人的参与、媒介环境与产业规则之间的相互作用。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1353/book41549",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "这座以我的背为名的桥",
+      "This Bridge Called My Back: Writings by Radical Women of Color",
+      "Cherríe Moraga, Gloria Anzaldúa 编",
+      "这部女性主义文集从肤色、阶级与个人经验的交错出发，讨论解放运动怎样在差异中形成联盟。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://iucat.iu.edu/iuk/4022070",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "新自由主义与当代文学文化",
+      "Neoliberalism and Contemporary Literary Culture",
+      "Mitchum Huehls, Rachel Greenwald Smith 编",
+      "把文学形式与制度放入新自由主义社会考察，追问市场价值怎样进入对写作和阅读的判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.press.jhu.edu/books/title/11882/neoliberalism-and-contemporary-literary-culture",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "生育黑人母亲",
+      "Birthing Black Mothers",
+      "Jennifer C. Nash",
+      "追踪黑人母职的公共表述与实际政治，分析谁的照护被看见、谁的身体被当作风险。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9781478021728",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "阿尔戈号英雄",
+      "The Argonauts",
+      "Maggie Nelson",
+      "以亲密关系、怀孕与性别经验反思名称与身份的稳定性，试验生活叙述如何成为理论。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://academic.macmillan.com/academictrade/9781555977351/theargonauts/",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "睾酮迷幻",
+      "Testo Junkie: Sex, Drugs, and Biopolitics in the Pharmacopornographic Era",
+      "Paul B. Preciado；Bruce Benderson 译",
+      "从激素使用的第一人称经验连接药物、性产业与权力，追问政治制度怎样深入身体的物质层面。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://wellcomecollection.org/works/epkdzef7",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "血、面包与诗",
+      "Blood, Bread, and Poetry: Selected Prose, 1979–1985",
+      "Adrienne Rich",
+      "从诗人和女性主义者的位置讨论语言、政治与写作的责任，考察个人经验怎样通向公共判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://wwnorton.co.uk/books/9780393311624-blood-bread-and-poetry",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "破碎的纽带",
+      "Shattered Bonds: The Color of Child Welfare",
+      "Dorothy Roberts",
+      "以儿童福利制度怎样处置黑人家庭为切入点，检验保护儿童的道德语言及其实际权力后果。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.hachette.co.uk/titles/dorothy-roberts/shattered-bonds/9780465070596/",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "女性主义理论",
+      "被撕裂",
+      "Torn Apart: How the Child Welfare System Destroys Black Families—and How Abolition Can Build a Safer World",
+      "Dorothy Roberts",
+      "研究儿童福利制度怎样拆散黑人家庭，并追问怎样从惩罚性的监督转向对家庭的实质支持。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.hachettebookgroup.com/titles/dorothy-roberts/torn-apart/9781541675445/?lens=basic-books",
+      "https://doi.org/10.1093/ywcct/mbae008",
+      0,
+      [
+        601
+      ],
+      [
+        "性别研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "巴拉德小说中的后人类主体性",
+      "Posthuman Subjectivity in the Novels of J. G. Ballard",
+      "Carolyn Lau",
+      "通过巴拉德笔下与技术、空间相互作用的身体，追问主体是否能脱离环境被独立理解。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003412250",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "后人类主义",
+      "自创生与认知：生命的实现",
+      "Autopoiesis and Cognition: The Realization of the Living",
+      "Humberto R. Maturana, Francisco J. Varela",
+      "马图拉纳与瓦雷拉以维持自身组织的过程界定生命，由此提出认知和有机体的存在方式不能分开讨论。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1007/978-94-009-8947-4",
+      "https://doi.org/10.1093/ywcct/mbae010",
+      0,
+      [
+        608
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "治愈性暴力",
+      "Curative Violence: Rehabilitating Disability, Gender, and Sexuality in Modern Korea",
+      "Eunjung Kim",
+      "借韩国残障史追问：“治愈”何时不再只是医疗目标，而变成规定什么样的身体值得存在的力量？",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822373513",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "激进健康",
+      "Radical Health: Unwellness, Care, and Latinx Expressive Culture",
+      "Julie Avril Minich",
+      "从拉丁裔文化表达中寻找理解疾病、照护与政治的新语言，反思把健康当作个人成就的习惯。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9781478027393",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "事物的秘密生活",
+      "The Secret Life of Things: Animals, Objects, and It-Narratives in Eighteenth-Century England",
+      "Mark Blackwell 编",
+      "从物品讲述自身流通的文学形式入手，讨论物、动物与人的视角怎样改变十八世纪文化中的主体概念。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www1.bucknell.edu/script/upress/book.asp?id=255",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "没有人类的小说",
+      "Fiction without Humanity: Person, Animal, Thing in Early Enlightenment Literature and Culture",
+      "Lynn Festa",
+      "研究启蒙时代小说如何让物与动物获得叙事位置，从而检验“人”作为叙事中心的历史条件。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.9783/9780812296198",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "新唯物论",
+      "心灵是一种收藏",
+      "The Mind Is a Collection: Case Studies in Eighteenth-Century Thought",
+      "Sean Silver",
+      "以十八世纪收藏实践为线索追踪记忆、知识与物质秩序的关系，讨论心灵模型怎样借助具体物品形成。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.9783/9780812291568",
+      "https://doi.org/10.1093/ywcct/mbae012",
+      0,
+      [
+        603
+      ],
+      [
+        "哲学",
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "论一般形象与特殊身体",
+      "De la figure en général et du corps en particulier: L’Invention figurative au cinéma",
+      "Nicole Brenez",
+      "布勒内从电影创造形象的方式出发，把身体视为剪辑、动作与画面组织的结果，而不只把它当作预先存在的人物。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://catalogue.bnf.fr/ark%3A/12148/cb37553646x",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "阿贝尔·费拉拉",
+      "Abel Ferrara",
+      "Nicole Brenez；Adrian Martin 译",
+      "通过费拉拉电影中的身体、暴力与影像秩序，讨论一个导演的影像形式如何构成世界观。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.press.uillinois.edu/books/?id=p074110",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "西部的地平线",
+      "Horizons West: Directing the Western from John Ford to Clint Eastwood",
+      "Jim Kitses",
+      "从导演、类型与传统之间的张力分析美国西部片，讨论同一套形式如何容纳相反的价值选择。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5040/9781838711276",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "珀金斯论电影",
+      "V. F. Perkins on Movies: Collected Shorter Film Criticism",
+      "V. F. Perkins；Douglas Pye 编",
+      "汇集珀金斯对电影片段的细读，考察镜头、动作与叙事细节如何构成对作品价值的判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://blogs.lse.ac.uk/lsereviewofbooks/2021/02/05/book-review-v-f-perkins-on-movies-collected-shorter-film-criticism-edited-by-douglas-pye/",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "未表达者",
+      "Abyakta",
+      "Jagadish Chandra Bose",
+      "波色把植物对刺激的反应写进科学与思想随笔，追问怎样用仪器和书写辨认非人生命的表达。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.jcbose.ac.in/assets/uploads/af64554385164dbaff516d9989cfe600.pdf#page=2",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "植物的自书与启示",
+      "Plant-Autographs and Their Revelations",
+      "Jagadis Chunder Bose",
+      "从记录植物对外界刺激之反应的装置出发，考察怎样把不易觉察的生命过程转化为可读的痕迹。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5962/bhl.title.139749",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "树之书",
+      "The Book of Trees: Visualizing Branches of Knowledge",
+      "Manuel Lima",
+      "以树形图的历史考察人们怎样给知识分类，说明一种图像结构何以跨越宗教、科学与信息设计。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.chroniclebooks.com/products/the-book-of-trees",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "意大利研讨班",
+      "The Italian Seminars",
+      "Wilfred R. Bion",
+      "从精神分析的临床讨论反思倾听、概念与未知经验之间的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780429482168",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "艺术、创造与生活",
+      "Art, Creativity, Living",
+      "Lesley Caldwell 编",
+      "围绕精神分析与审美经验的交叉，讨论创造活动如何重塑人与自身及外部世界的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780429471971",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "聚焦",
+      "Focusing",
+      "Eugene T. Gendlin",
+      "根德林从难以用词表达的身体感受出发，讨论注意与言说怎样共同改变人对经验的理解。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://catalog.library.tamu.edu/Record/in00000038405/Details",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "与缪里尔·戴门一起阅读与写作",
+      "Reading with Muriel Dimen/ Writing with Muriel Dimen: Experiments in Theorizing a Field",
+      "Stephen Hartman 编",
+      "通过实验性的分析写作追问，临床知识如何受到性别、主观位置与师承关系的影响。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003335252",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "玛丽昂·米尔纳传",
+      "Marion Milner: The Life",
+      "Emma Letley",
+      "重建米尔纳作为精神分析者、艺术家与观察者的思想历程，展示其方法如何从长期的生活实验中形成。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9780203767122",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "格蕾丝·佩尔索普论精神分析与超现实主义",
+      "Grace Pailthorpe’s Writings on Psychoanalysis and Surrealism",
+      "Grace Pailthorpe；Lee Ann Montanaro、Alberto Stefana 编",
+      "通过佩尔索普的文字考察梦、图像与无意识的联系，并追问如何把艺术创作当作分析活动。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003333098",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "威尔弗雷德·比昂与文学批评",
+      "Wilfred Bion and Literary Criticism",
+      "Naomi Wynter-Vincent",
+      "追问比昂关于思维和情绪的精神分析概念如何用于文本与阅读，比较临床解释与文学解释的条件。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003006619",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "教学档案",
+      "The Teaching Archive: A New History for Literary Study",
+      "Rachel Sagner Buurma, Laura Heffernan",
+      "利用课堂和教学材料重写文学研究史，追问学科的方法仅仅出自理论专著，还是也形成于教学实践。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.7208/chicago/9780226736273.001.0001",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "詹姆逊谈詹姆逊",
+      "Jameson on Jameson: Conversations on Cultural Marxism",
+      "Fredric Jameson；Ian Buchanan 编",
+      "在关于文化马克思主义的访谈中检视历史化、叙事与批评等概念，呈现理论选择怎样随问题而改变。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.1215/9780822390176",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "数字人文的关联数据",
+      "Linked Data for Digital Humanities",
+      "Terhi Nurmikko-Fuller",
+      "研究人文材料如何被表示为相互连接的数据，追问建模时设定的关系怎样影响检索与解释。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://researchportalplus.anu.edu.au/en/publications/linked-data-for-digital-humanities/",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "做数字人文",
+      "Doing Digital Humanities: Practice, Training, Research",
+      "Constance Crompton, Richard J. Lane, Ray Siemens 编",
+      "把数字人文作为训练与研究实践考察，讨论工具、合作和教学如何改变人文学者提出问题的方式。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://api.pageplace.de/preview/DT0400.9781317481133_A27749568/preview-9781317481133_A27749568.pdf#page=5",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "我们教数字人文时在教什么",
+      "What We Teach When We Teach DH: Digital Humanities in the Classroom",
+      "Brian Croxall, Diane K. Jakacki 编",
+      "通过数字人文课堂中的具体选择追问，教授工具、方法与批判性思考之间是什么关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5749/9781452969558",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "交叉性技术",
+      "Intersectional Tech: Black Users in Digital Gaming",
+      "Kishonna L. Gray",
+      "从黑人游戏玩家的经验考察游戏平台如何把性别和种族规范带入日常互动。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://lsupress.org/9780807174555/intersectional-tech/",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "数字人文",
+      "数字人文与实验室",
+      "Digital Humanities and Laboratories: Perspectives on Knowledge, Infrastructure and Culture",
+      "Urszula Pawlicka-Deger, Christopher Thomson 编",
+      "考察实验室进入人文学科之后，空间、基础设施和协作形式怎样改变知识的产出。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.4324/9781003185932",
+      "https://doi.org/10.1093/ywcct/mbae019",
+      0,
+      [
+        597
+      ],
+      [
+        "媒介学",
+        "计算机与人工智能",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "快乐的科学",
+      "The Gay Science",
+      "Friedrich Nietzsche；Walter Kaufmann 译",
+      "尼采以格言探索知识的价值与生活形式，检验追求真理本身依赖哪些评价。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.penguinrandomhouse.com/books/121942/the-gay-science-by-friedrich-nietzsche/",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "可塑性理论",
+      "宗教的行动",
+      "Acts of Religion",
+      "Jacques Derrida；Gil Anidjar 编",
+      "这部德里达文集讨论宗教、信仰与行动的关系，追问承诺或见证怎样获得权威。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.routledge.com/Acts-of-Religion/Anidjar-Derrida-Anidjar/p/book/9780203724309",
+      "https://doi.org/10.1093/ywcct/mbae006",
+      0,
+      [
+        605
+      ],
+      [
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "叙事的伦理：1998—2007",
+      "The Ethics of Narrative: Essays on History, Literature, and Theory, 1998–2007",
+      "Hayden White；Robert Doran 编",
+      "怀特在这批文章中重访历史与文学的界线，追问叙述形式如何参与对过去的伦理判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://cornellpress.cornell.edu/book/9781501764745/the-ethics-of-narrative/",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "理论反思",
+      "叙事的伦理：2007—2017",
+      "The Ethics of Narrative: Essays on History, Literature, and Theory, 2007–2017",
+      "Hayden White；Robert Doran 编",
+      "这卷晚期文章与讲稿追问历史写作怎样对当下产生意义，并检验事实、虚构与叙事责任的关系。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://books.google.com/books?id=Cc64zwEACAAJ",
+      "https://doi.org/10.1093/ywcct/mbae017",
+      0,
+      [
+        612
+      ],
+      [
+        "批评与文化理论",
+        "文学与诗学"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "关怀伦理与政治理论",
+      "Care Ethics and Political Theory",
+      "Daniel Engster, Maurice Hamington 编",
+      "把照护与依赖放到正义和民主理论的中心，追问政治制度怎样承认普遍存在而分配不均的照护劳动。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://academic.oup.com/book/1506",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "残障研究",
+      "我的身体政治",
+      "My Body Politic: A Memoir",
+      "Simi Linton",
+      "从残障者的日常生活、运动与公共参与出发，考察哪些障碍来自身体，哪些来自制度与空间。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://press.umich.edu/Books/M/My-Body-Politic",
+      "https://doi.org/10.1093/ywcct/mbae011",
+      0,
+      [
+        598
+      ],
+      [
+        "残障研究",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "动物研究",
+      "狮子的历史学家",
+      "The Lion’s Historian: Africa’s Animal Past",
+      "Sandra Swart",
+      "以非洲动物史检验以人为唯一主角的历史叙述，追问动物怎样参与殖民、劳动与环境变化。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://jacana.co.za/product/the-lions-historian-africas-animal-past/",
+      "https://doi.org/10.1093/ywcct/mbae003",
+      0,
+      [
+        596
+      ],
+      [
+        "生态人文",
+        "人类学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "找点正经事做？",
+      "Getting a Life: The Social Worlds of Geek Culture",
+      "Benjamin Woo",
+      "从极客文化的社群实践追问，爱好如何成为一种社会身份，以及谁有资格得到成员的承认。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.degruyterbrill.com/document/doi/10.1515/9780773552951/html",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "大众文化",
+      "酷儿变形",
+      "Queer Transfigurations: Boys Love Media in Asia",
+      "James Welker 编",
+      "比较亚洲多个语境中的男男恋爱媒介，分析跨境传播如何改变性别、欲望与参与文化的表达。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://uhpress.hawaii.edu/title/queer-transfigurations-boys-love-media-in-asia/?attribute_pa_format=hardback",
+      "https://doi.org/10.1093/ywcct/mbae007",
+      0,
+      [
+        607
+      ],
+      [
+        "媒介学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "植物理论",
+      "我怎样成为一棵树",
+      "How I Became a Tree",
+      "Sumana Roy",
+      "从想象成为树的个人实验出发，追问人的时间感、身体经验与植物生活有何不可简单等同之处。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://yalebooks.yale.edu/book/9780300262681/how-i-became-a-tree/",
+      "https://doi.org/10.1093/ywcct/mbae015",
+      0,
+      [
+        604
+      ],
+      [
+        "生态人文",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "克拉拉·汤普森的早年与专业觉醒",
+      "Clara M. Thompson’s Early Years and Professional Awakening: An American Psychoanalyst (1893–1933)",
+      "Ann D’Ercole",
+      "沿汤普森的教育与早期行医经验，追踪她后来重视关系与文化的精神分析如何形成。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://api.pageplace.de/preview/DT0400.9781000713633_A43287944/preview-9781000713633_A43287944.pdf#page=11",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "精神分析",
+      "克拉拉·汤普森的专业演进与遗产",
+      "Clara M. Thompson’s Professional Evolution and Legacy: An American Psychoanalyst (1933–1958)",
+      "Ann D’Ercole",
+      "从后期临床与制度实践考察汤普森怎样发展人际精神分析，以及这种工作如何被后来的学派记住。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://www.routledge.com/Clara-M-Thompsons-Professional-Evolution-and-Legacy-An-American-Psychoanalyst/DErcole/p/book/9781032257532",
+      "https://doi.org/10.1093/ywcct/mbae016",
+      0,
+      [
+        609
+      ],
+      [
+        "精神分析",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "电影理论",
+      "格言录",
+      "Aphorisms",
+      "Georg Christoph Lichtenberg；R. J. Hollingdale 译",
+      "利希滕贝格以日常观察和悖论检验习惯性的推断，把思想实验压缩为短小的语言形式。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://ci.nii.ac.jp/ncid/BA12318565",
+      "https://doi.org/10.1093/ywcct/mbae013",
+      0,
+      [
+        602
+      ],
+      [
+        "电影学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "以艺术为方法的医疗研究",
+      "Arts Based Health Care Research: A Multidisciplinary Perspective",
+      "Kathryn Hinsliff-Smith, Julie McGarry, Parveen Ali 编",
+      "比较图像、书写和表演作为研究工具的能力，追问它们如何记录量表难以捕捉的医疗经验。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://link.springer.com/book/10.1007/978-3-030-94423-0",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "诗学",
+      "怎样阅读诗歌并论述它",
+      "How to Read (and Write About) Poetry",
+      "Susan Holbrook",
+      "从声音、节奏和形式等可观察的细节入手，说明对诗的解释怎样提出并支持自己的判断。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://broadviewpress.com/product/how-to-read-and-write-about-poetry-second-edition/",
+      "https://doi.org/10.1093/ywcct/mbae001",
+      0,
+      [
+        606
+      ],
+      [
+        "文学与诗学",
+        "美学",
+        "批评与文化理论"
+      ]
+    ],
+    [
+      "2024",
+      12,
+      0,
+      "酷儿医学人文",
+      "医学与环境人文手册",
+      "The Bloomsbury Handbook to the Medical-Environmental Humanities",
+      "Scott Slovic, Swarnalatha Rangarajan, Vidya Sarveswaran 编",
+      "把健康放回气候、污染与生态关系中考察，连接医疗伦理、环境正义与不同生命的相互依赖。",
+      "综述列入参考书目；不是专篇书评，也不表示推荐。",
+      "https://doi.org/10.5040/9781350197336",
+      "https://doi.org/10.1093/ywcct/mbae005",
+      0,
+      [
+        610
+      ],
+      [
+        "性别研究",
+        "哲学",
+        "批评与文化理论"
       ]
     ]
   ]

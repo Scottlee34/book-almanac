@@ -26,7 +26,7 @@ const link=(u,l)=>'<a href="'+u+'" target="_blank" rel="noopener">'+l+' ↗</a>'
 id('sources').innerHTML=awards.map(([n,e,s,u],i)=>!data.some(x=>x[1]===i)?'':'<p>'+(u?link(u,n):n)+' <b>'+data.filter(x=>x[1]===i).length+' 条</b>'+' · '+e+'<br>'+s+'</p>').join('');
 // 书卡左上角：本条来源在前，同一本书的其他奖项或提及随后
 function tierTag(t){return t?'<b class="tier '+t.toLowerCase()+'" title="'+(tierTip[t]||t)+'">'+t+'</b>':''}
-function sourceName(x){return x[1]===12?'综述论文提及 · 牛津年评':x[0].includes('–')?'APA 前身 · Matchette 奖':awards[x[1]][0]}
+function sourceName(x){return x[1]===12?(String(x[8]||'').includes('综述列入参考书目')?'综述参考文献提及 · 牛津年评':String(x[8]||'').includes('未作展开评述')?'综述点名（未展开） · 牛津年评':'综述论文提及 · 牛津年评'):x[0].includes('–')?'APA 前身 · Matchette 奖':awards[x[1]][0]}
 const tierRank={T1:1,T2:2,T3:3,T4:4};
 function badges(row){
  const list=[row,...data.filter(d=>d!==row&&d[5]===row[5])];

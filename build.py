@@ -264,7 +264,11 @@ def parse_domains(template: str) -> set[str]:
     return names
 
 
-def format_source_label(kind: str, source: str) -> str:
+def format_source_label(kind: str, source: str, relation: str = "") -> str:
+    # Distinguish collateral citations from the work under review; preserve all legacy labels.
+    label = {"body": "正文提及", "bibliography": "参考文献提及", "mentioned": "提及（非主评）"}.get(relation)
+    if label:
+        return f"{kind}{label} · {source}"
     if (source, kind) in SPECIAL_SOURCE_LABELS:
         return SPECIAL_SOURCE_LABELS[(source, kind)]
     return f"{kind}提及 · {source}"
@@ -375,7 +379,7 @@ def build_extra_rows(extra: list[dict], pub_years: dict, domains: set[str]) -> t
             tier = get_source_tier(s["source"], unrated)
             src_entries.append([
                 kind_id,
-                format_source_label(kind, s["source"]),
+                format_source_label(kind, s["source"], s.get("relation", "")),
                 str(s["year"]),
                 s["url"],
                 tier,
