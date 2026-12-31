@@ -503,6 +503,9 @@ def main() -> None:
         extra, pub_years_after_awards, domains, rev_idx=rev_idx, sym_idx=sym_idx
     )
     pushed_data = ox_rows + extra_rows
+    from award_identity import compact
+    base_data, pushed_data, _identity_audit = compact(base_data, pushed_data, awards, award_tiers_map, oxford["reviews"])
+    print(f"Award-priority: {len(_identity_audit)} works with attached review evidence")
     rating_guide_html = build_rating_guide_html(awards, award_tiers_map, extra)
     award_tiers_list = [award_tiers_map.get(i, "T2") for i in range(ox_idx + 1)]
 
@@ -543,7 +546,7 @@ def main() -> None:
     print(
         f"Built index.html & annual.html successfully: "
         f"{unique_titles} unique books, {len(base_data) + len(pushed_data)} records "
-        f"(awards={len(base_data)}, oxford={len(oxford['rows'])}, extra={len(extra_rows)})."
+        f"(award cards={len(base_data)}, non-award cards={len(pushed_data)})."
     )
 
 
