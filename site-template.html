@@ -32,7 +32,7 @@ function badges(row){
  const list=[row,...data.filter(d=>d!==row&&d[5]===row[5])];
  const seen=new Set(),items=[];
  for(const d of list){
-  const entries=d[14]?d[14].map(s=>({t:s[4]||'',y:s[2],l:s[1]})):[{t:awardTiers[d[1]]||'',y:d[0],l:sourceName(d)}];
+  const entries=d[14]?d[14].map(s=>({t:s[4]||'',y:s[2],l:s[1]})):d[1]===12&&d[15]?(d[12]||[]).map(j=>({t:awardTiers[12],y:d[0],l:d[15][j]?'牛津年评 · '+d[15][j]:sourceName(d)})):[{t:awardTiers[d[1]]||'',y:d[0],l:sourceName(d)}];
   for(const e of entries){const key=e.y+'|'+e.l;if(!seen.has(key)){seen.add(key);items.push(e)}}
  }
  items.sort((a,b)=>(tierRank[a.t]||9)-(tierRank[b.t]||9)||String(b.y).localeCompare(String(a.y)));
@@ -92,8 +92,8 @@ function citation(j){
 function oxLinks(x){
  const refs=x[12]||[],u=x[9];
  const items=[
-  ...refs.map(j=>'<div>'+citation(j)+'</div>'),
-  ...[...(x[14]||[])].sort((a,b)=>(tierRank[a[4]]||9)-(tierRank[b[4]]||9)||String(b[2]).localeCompare(String(a[2]))).map(s=>'<div>'+link(esc(s[3]),esc(s[1].replace('提及','')))+'</div>')
+  ...refs.map(j=>'<div>'+(x[15]&&x[15][j]?'<small>'+esc(x[15][j])+'</small>':'')+citation(j)+'</div>'),
+  ...[...(x[14]||[])].sort((a,b)=>(tierRank[a[4]]||9)-(tierRank[b[4]]||9)||String(b[2]).localeCompare(String(a[2]))).map(s=>'<div>'+link(esc(s[3]),esc(/正文提及|参考文献提及|提及（非主评）/.test(s[1])?s[1]:s[1].replace('提及','')))+'</div>')
  ];
  const srcHtml=items.length<=1?items.join(''):items[0]+'<details class="links-more"><summary>另有 '+(items.length-1)+' 条来源链接</summary><div class="links-rest">'+items.slice(1).join('')+'</div></details>';
  return '<div class="links">'+srcHtml+(u?'<div>'+link(esc(u),'书籍资料')+'</div>':'')+'</div>'
