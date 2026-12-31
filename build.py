@@ -281,7 +281,7 @@ def get_source_tier(source: str, unrated: set[str]) -> str:
     return "T3"
 
 
-def build_rating_guide_html(awards: list, extra: list[dict]) -> str:
+def build_rating_guide_html(awards: list, award_tiers_map: dict[int, str], extra: list[dict]) -> str:
     """Build the collapsible top rating guide HTML reflecting all active sources."""
     active_extra_sources = {s["source"] for item in extra for s in item.get("sources", [])}
     award_names = [a[0] for a in awards] + ["牛津年评（YWCCT）"]
@@ -289,7 +289,7 @@ def build_rating_guide_html(awards: list, extra: list[dict]) -> str:
     total_sources = len(award_names) + len(active_extra_sources)
     tier_blocks = []
     for code, title, desc in TIER_META:
-        tier_awards = [award_names[i] for i in range(len(award_names)) if AWARD_TIERS.get(i) == code]
+        tier_awards = [award_names[i] for i in range(len(award_names)) if award_tiers_map.get(i) == code]
         tier_journals = sorted(s for s in active_extra_sources if SOURCE_TIERS.get(s, "T3") == code)
         count = len(tier_awards) + len(tier_journals)
         parts = []
@@ -328,7 +328,71 @@ def build_rating_guide_html(awards: list, extra: list[dict]) -> str:
     )
 
 
-def build_extra_rows(extra: list[dict], pub_years: dict, domains: set[str]) -> tuple[list, dict]:
+def build_extra_awards(
+    extra_awards: list[dict],
+    awards: list,
+    pub_years: dict,
+    domains: set[str],
+) -> tuple[list, dict[int, str], dict]:
+    """Append additional awards from extra-awards.json and return their data rows & tier map."""
+    merged_pub_years = dict(pub_years)
+    award_tiers_map: dict[int, str] = {i: AWARD_TIERS.get(i, "T2") for i in range(len(awards))}
+    rows = []
+
+    for a_idx, aw in enumerate(extra_awards):
+        for req in ("name", "en", "desc", "url", "tier", "books"):
+            if req not in aw:
+                raise ValueError(f"extra-awards.json[{a_idx}] missing required field: {req}")
+        idx = len(awards)
+        awards.append([aw["name"], aw["en"], aw["desc"], aw["url"]])
+        award_tiers_map[idx] = aw["tier"]
+        for b_idx, b in enumerate(aw["books"]):
+            for req in ("year", "topic", "zh", "title", "author", "pub_year", "summary", "award_url", "fields"):
+                if req not in b:
+                    raise ValueError(f"extra-awards.json[{a_idx}].books[{b_idx}] missing required field: {req}")
+            unknown = [f for f in b["fields"] if f not in domains]
+            if unknown:
+                raise ValueError(
+                    f"extra-awards.json[{a_idx}].books[{b_idx}] ({b['title']}) unknown fields: {', '.join(unknown)}"
+                )
+            title = b["title"]
+            py = b["pub_year"]
+            if py is not None:
+                if title in merged_pub_years and merged_pub_years[title] != py:
+                    raise ValueError(
+                        f"pub_year mismatch for '{title}': existing={merged_pub_years[title]}, extra-awards.json={py}"
+                    )
+                merged_pub_years[title] = py
+            book_url = b.get("book_url") or b["award_url"]
+            rows.append([
+                str(b["year"]),
+                idx,
+                0,
+                b["topic"],
+                b["zh"],
+                title,
+                b["author"],
+                b["summary"],
+                b.get("note") or "",
+                book_url,
+                b["award_url"],
+                1 if b.get("classic") else 0,
+                [],
+                b["fields"],
+            ])
+
+    # Index len(awards) is 牛津年评 (T1)
+    award_tiers_map[len(awards)] = "T1"
+    return rows, award_tiers_map, merged_pub_years
+
+
+def build_extra_rows(
+    extra: list[dict],
+    pub_years: dict,
+    domains: set[str],
+    rev_idx: int = 13,
+    sym_idx: int = 14,
+) -> tuple[list, dict]:
     merged_pub_years = dict(pub_years)
     rows = []
     warnings = []
@@ -369,7 +433,7 @@ def build_extra_rows(extra: list[dict], pub_years: dict, domains: set[str]) -> t
             raise ValueError(f"extra-books.json[{idx}] ({title}) has empty sources")
 
         primary = sources[0]
-        award_idx = 14 if primary["kind"] == "研讨会" else 13
+        award_idx = sym_idx if primary["kind"] == "研讨会" else rev_idx
         src_entries = []
         for s in sources:
             kind = s["kind"]
@@ -414,13 +478,33 @@ def main() -> None:
     base_data, awards, quotes = parse_awards_base(ROOT / "awards-base.txt")
     oxford = json.loads((ROOT / "oxford-compiled.json").read_text(encoding="utf-8"))
     extra = json.loads((ROOT / "extra-books.json").read_text(encoding="utf-8"))
+    extra_awards_path = ROOT / "extra-awards.json"
+    extra_awards = json.loads(extra_awards_path.read_text(encoding="utf-8")) if extra_awards_path.exists() else []
     pub_years = json.loads((ROOT / "pub-years.json").read_text(encoding="utf-8"))
     template = (ROOT / "site-template.html").read_text(encoding="utf-8")
 
-    extra_rows, merged_pub_years = build_extra_rows(extra, pub_years, parse_domains(template))
-    pushed_data = oxford["rows"] + extra_rows
-    rating_guide_html = build_rating_guide_html(awards, extra)
-    award_tiers_list = [AWARD_TIERS.get(i, "T2") for i in range(len(awards) + 1)]
+    domains = parse_domains(template)
+    extra_award_rows, award_tiers_map, pub_years_after_awards = build_extra_awards(
+        extra_awards, awards, pub_years, domains
+    )
+    base_data = base_data + extra_award_rows
+
+    ox_idx = len(awards)
+    rev_idx = ox_idx + 1
+    sym_idx = ox_idx + 2
+
+    ox_rows = []
+    for r in oxford["rows"]:
+        r_copy = list(r)
+        r_copy[1] = ox_idx
+        ox_rows.append(r_copy)
+
+    extra_rows, merged_pub_years = build_extra_rows(
+        extra, pub_years_after_awards, domains, rev_idx=rev_idx, sym_idx=sym_idx
+    )
+    pushed_data = ox_rows + extra_rows
+    rating_guide_html = build_rating_guide_html(awards, award_tiers_map, extra)
+    award_tiers_list = [award_tiers_map.get(i, "T2") for i in range(ox_idx + 1)]
 
     def dump(obj) -> str:
         return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")

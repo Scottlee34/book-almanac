@@ -1,0 +1,2357 @@
+[
+  {
+    "name": "斯蒂尔数学阐释奖 · 图书",
+    "en": "Leroy P. Steele Prize for Mathematical Exposition · AMS",
+    "desc": "美国数学会（AMS）1993 年分设数学阐释奖起。仅收录官方授奖辞明确点名表彰具体专著或教材的届次，不含表彰终身著述、在线网站或论文集的届次。",
+    "url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+    "tier": "T1",
+    "books": [
+      {
+        "year": "2027",
+        "topic": "数学 · 图论",
+        "zh": "现代图论",
+        "title": "Modern Graph Theory",
+        "author": "Béla Bollobás",
+        "pub_year": 1998,
+        "summary": "从电网络、随机游走、拉姆齐理论到极值图论与代数图论，系统勾勒现代图论的核心结构与方法，并以大量精巧习题贯通组合数学与概率论、分析学之间的深层联系。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2026",
+        "topic": "数学 · 偏微分方程",
+        "zh": "偏微分方程（全三卷）",
+        "title": "Partial Differential Equations, Volumes I–III",
+        "author": "Michael E. Taylor",
+        "pub_year": 1996,
+        "summary": "横跨线性理论、流形上的微局部与谱分析以及非线性流体与几何方程，把微分几何、泛函分析与物理模型织成一体，成为当代偏微分方程研究者最常查阅的三卷本经典专著。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "数学 · 低维拓扑",
+        "zh": "映射类群导论",
+        "title": "A Primer on Mapping Class Groups",
+        "author": "Benson Farb & Dan Margalit",
+        "pub_year": 2011,
+        "summary": "以曲面自同胚的同伦类为主线，从戴恩扭转、曲线复形一直讲到泰希米勒空间与尼尔森–瑟斯顿分类，把低维拓扑、几何群论与黎曼曲面研究汇成清晰自足的现代入口。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2023",
+        "topic": "数学 · 偏微分方程",
+        "zh": "偏微分方程",
+        "title": "Partial Differential Equations",
+        "author": "Lawrence C. Evans",
+        "pub_year": 1998,
+        "summary": "从输运、拉普拉斯、热与波动四大基本方程出发，循序引入索伯列夫空间、变分法、黏性解与非线性守恒律，以极度清晰的结构奠定当代研究生阶段偏微分方程教学的标准范本。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "数学 · 概率与组合",
+        "zh": "概率方法",
+        "title": "The Probabilistic Method",
+        "author": "Noga Alon & Joel H. Spencer",
+        "pub_year": 1992,
+        "summary": "要证明某种离散结构存在，不必直接构造，只要证明随机抽中它的概率大于零。本书系统总结埃尔德什开创的概率方法，从一二阶矩、洛瓦兹局部引理讲到集中不等式与随机图。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "数学 · 几何群论",
+        "zh": "非正曲率度量空间",
+        "title": "Metric Spaces of Non-Positive Curvature",
+        "author": "Martin R. Bridson & André Haefliger",
+        "pub_year": 1999,
+        "summary": "将黎曼几何里的非正曲率概念推广到一般度量空间（CAT(0) 与双曲空间），系统建立起现代几何群论的基础框架，展示大尺度几何怎样反过来刻画无限离散群的代数结构。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2019",
+        "topic": "数学 · 组合与算法分析",
+        "zh": "解析组合学",
+        "title": "Analytic Combinatorics",
+        "author": "Philippe Flajolet & Robert Sedgewick",
+        "pub_year": 2009,
+        "summary": "将符号组合构造与复分析奇点渐近方法结合起来，给出从离散数据结构与算法直接推导渐近计数与极限分布的统一理论，架起纯粹组合数学与理论计算机科学之间的桥梁。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "数学 · 证明美学",
+        "zh": "来自“天书”的证明",
+        "title": "Proofs from THE BOOK",
+        "author": "Martin Aigner & Günter M. Ziegler",
+        "pub_year": 1998,
+        "summary": "受埃尔德什“上帝藏有最美证明之天书”的比喻启发，精选数论、几何、分析、组合与图论中数十个构思惊艳、直击要害的经典证明，让读者直观体会数学论证的优雅与洞察力。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "数学 · 辛拓扑",
+        "zh": "J-全纯曲线与辛拓扑",
+        "title": "J-holomorphic Curves and Symplectic Topology",
+        "author": "Dusa McDuff & Dietmar Salamon",
+        "pub_year": 2004,
+        "summary": "系统阐发格罗莫夫引入伪全纯曲线之后的辛拓扑理论，完整交代模空间紧性、横截性、量子上同调与格罗莫夫–威滕不变量的严格基础，成为该领域无可替代的标准文献。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "数学 · 计算代数几何",
+        "zh": "理想、簇与算法",
+        "title": "Ideals, Varieties, and Algorithms: An Introduction to Computational Algebraic Geometry and Commutative Algebra",
+        "author": "David A. Cox, John Little & Donal O'Shea",
+        "pub_year": 1992,
+        "summary": "借助格罗布纳基与具体多项式计算，把抽象的代数几何与交换代数变成可动手演算的几何与算法工具，并示范其在机器人运动学与自动几何定理证明中的直接应用。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "数学 · 代数几何",
+        "zh": "代数几何中的正性（全二卷）",
+        "title": "Positivity in Algebraic Geometry I and II",
+        "author": "Robert Lazarsfeld",
+        "pub_year": 2004,
+        "summary": "围绕丰沛线丛、消失定理、乘子理想层与奇点不变量，系统整理近几十年来高维复代数几何中关于“正性”的几何与解析技术，深刻塑造了当代双有理几何的研究语言。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "数学 · 度量几何",
+        "zh": "度量几何教程",
+        "title": "A Course in Metric Geometry",
+        "author": "Dmitri Burago, Yuri Burago & Sergei Ivanov",
+        "pub_year": 2001,
+        "summary": "从长度空间、格罗莫夫–豪斯多夫收敛讲到亚历山德罗夫曲率上下界空间，脱离光滑流形框架重写几何基础，用极富直观的方式引介现代综合度量几何的核心思想。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "数学 · 动力系统",
+        "zh": "非线性振动、动力系统与向量场分岔",
+        "title": "Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields",
+        "author": "John Guckenheimer & Philip Holmes",
+        "pub_year": 1983,
+        "summary": "把斯梅尔马蹄、中心流形、余维分岔与混沌吸引子等抽象拓扑动力系统理论，直接用于分析达芬振子、洛伦兹方程等经典物理与工程非线性模型，成为应用动力系统的奠基之作。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2012",
+        "topic": "数学 · 有限群论",
+        "zh": "有限单群分类：特征 2 型群",
+        "title": "The Classification of Finite Simple Groups: Groups of Characteristic 2 Type",
+        "author": "Michael Aschbacher, Richard Lyons, Stephen D. Smith & Ronald Solomon",
+        "pub_year": 2011,
+        "summary": "面向跨越数十年、长达万余页的有限单群分类定理，系统梳理其中最复杂的一翼——特征 2 型群的全局架构与关键论证线索，让非专家也能看清这座庞大定理的骨架。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "数学 · 交换代数",
+        "zh": "面向代数几何的交换代数",
+        "title": "Commutative Algebra with a View Toward Algebraic Geometry",
+        "author": "David Eisenbud",
+        "pub_year": 1995,
+        "summary": "始终以几何图像为向导展开交换代数，从维数理论、准素分解、同调方法到科恩–麦考利环与格罗布纳基，兼顾概念深度与计算实例，重塑了当代代数几何学者的入门路径。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2009",
+        "topic": "数学 · 代数组合",
+        "zh": "对称函数与霍尔多项式",
+        "title": "Symmetric Functions and Hall Polynomials",
+        "author": "I. G. Macdonald",
+        "pub_year": 1979,
+        "summary": "围绕舒尔函数、霍尔–利特尔伍德多项式与麦克唐纳多项式，建立起对称函数理论的典范体系，将有限一般线性群表示、组合分拆与代数拓扑紧密连接在一起。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2008",
+        "topic": "数学 · 椭圆偏微分方程",
+        "zh": "二阶椭圆型偏微分方程",
+        "title": "Elliptic Partial Differential Equations of Second Order",
+        "author": "David Gilbarg & Neil S. Trudinger",
+        "pub_year": 1977,
+        "summary": "从极值原理、绍德尔估计、德乔治–纳什–莫泽正则性到非线性蒙日–安培方程，全面系统地整理二阶椭圆方程的先验估计与存在性理论，被誉为该领域的“圣经”。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2007",
+        "topic": "数学 · 代数几何",
+        "zh": "簇与概形的红皮书",
+        "title": "The Red Book of Varieties and Schemes",
+        "author": "David Mumford",
+        "pub_year": 1988,
+        "summary": "用最富几何直觉的语言和手绘示意图，向读者解释格罗滕迪克的概形概念为何自然且必要，将经典代数簇与现代交换代数语言无缝衔接起来。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2006",
+        "topic": "数学 · 偏微分算子",
+        "zh": "线性偏微分算子分析（全四卷）",
+        "title": "The Analysis of Linear Partial Differential Operators",
+        "author": "Lars Hörmander",
+        "pub_year": 1983,
+        "summary": "以广义函数、波前集、拟微分算子与傅里叶积分算子为工具，完成了线性偏微分算子一般理论的集大成总结，构筑了二十世纪微局部分析的纪念碑式体系。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2005",
+        "topic": "数学 · 离散几何",
+        "zh": "凸多胞形",
+        "title": "Convex Polytopes",
+        "author": "Branko Grünbaum",
+        "pub_year": 1967,
+        "summary": "全面整理高维凸多胞形的组合结构、面数向量、施泰尼茨定理与盖尔图技术，并提出大量影响深远的公开问题，直接催生了现代离散几何与多面体组合学的发展。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2003",
+        "topic": "数学 · 复分析",
+        "zh": "有界解析函数",
+        "title": "Bounded Analytic Functions",
+        "author": "John B. Garnett",
+        "pub_year": 1981,
+        "summary": "以卡尔森的冠定理、BMO 空间与插值序列为核心，展示实变调和分析方法如何彻底革新经典哈代空间与有界解析函数研究，成为复分析与调和分析交汇处的典范专著。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2002",
+        "topic": "数学 · 调和分析",
+        "zh": "调和分析导论",
+        "title": "An Introduction to Harmonic Analysis",
+        "author": "Yitzhak Katznelson",
+        "pub_year": 1968,
+        "summary": "从圆周上的傅里叶级数收敛性讲到局部紧阿贝尔群与巴拿赫代数，以极度精炼、富有启发性的笔法带领读者直抵现代调和分析的核心问题与构造技巧。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2001",
+        "topic": "数学 · 计数组合",
+        "zh": "计数组合学（全二卷）",
+        "title": "Enumerative Combinatorics",
+        "author": "Richard P. Stanley",
+        "pub_year": 1986,
+        "summary": "从生成函数、偏序集莫比乌斯反演、树与对称函数一路展开，不仅确立了现代计数组合学的系统框架，更以数百道分级精妙的习题成为几代组合数学家的试金石。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "1998",
+        "topic": "数学 · 算术几何",
+        "zh": "椭圆曲线的算术",
+        "title": "The Arithmetic of Elliptic Curves",
+        "author": "Joseph H. Silverman",
+        "pub_year": 1986,
+        "summary": "从代数曲线几何出发，系统讲授有限域、局部域与数域上椭圆曲线的莫德尔–韦伊定理、高度函数与形式群，并与续卷一道成为现代算术几何与数论的标准引路书。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "1997",
+        "topic": "数学 · 李群表示论",
+        "zh": "半单群的表示论：基于例子的概览",
+        "title": "Representation Theory of Semisimple Groups: An Overview Based on Examples",
+        "author": "Anthony W. Knapp",
+        "pub_year": 1986,
+        "summary": "反其道而行之，不从庞杂的一般结构定理压人，而是从 SL(2, R) 等具体李群例子出发，逐步引出哈里什–钱德拉特征标、抛物诱导与朗兰兹分类，打通通往无限维表示论的门槛。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "1996",
+        "topic": "数学 · 代数几何",
+        "zh": "相交理论",
+        "title": "Intersection Theory",
+        "author": "William Fulton",
+        "pub_year": 1984,
+        "summary": "利用向法锥变形的新方法，在高度一般性的奇异代数簇上重新建立了周环、陈类、格罗滕迪克–黎曼–罗赫定理与过剩相交公式，彻底简化并统一了现代相交理论。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "1995",
+        "topic": "数学 · 数论",
+        "zh": "算术教程",
+        "title": "A Course in Arithmetic",
+        "author": "Jean-Pierre Serre",
+        "pub_year": 1970,
+        "summary": "篇幅短小却字字珠玑：前半部用 p-进数与哈塞–闵可夫斯基定理讲透二次型算术，后半部用狄利克雷级数与模形式直击解析数论核心，是现代数学写作凝练之美的化身。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "1994",
+        "topic": "数学 · 小波分析",
+        "zh": "小波十讲",
+        "title": "Ten Lectures on Wavelets",
+        "author": "Ingrid Daubechies",
+        "pub_year": 1992,
+        "summary": "系统阐发连续与离散小波变换、框架理论、多分辨分析以及紧支集正交小波的构造，将纯粹调和分析与现代信号处理、图像压缩革命紧密联系在一起。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "1993",
+        "topic": "数学 · 数学分析",
+        "zh": "数学分析原理",
+        "title": "Principles of Mathematical Analysis",
+        "author": "Walter Rudin",
+        "pub_year": 1953,
+        "summary": "以极度严密、紧凑且结构优雅的论证方式，从实数构造、度量空间拓扑、黎曼–斯蒂尔杰斯积分讲到多元微分形式，与《实分析与复分析》一起培养了半个多世纪的数学家。",
+        "award_url": "https://www.ams.org/prizes-awards/pabrowse.cgi?parent_id=26",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "欧拉数学图书奖",
+    "en": "Euler Book Prize · Mathematical Association of America",
+    "desc": "美国数学协会（MAA）自 2007 年起按年颁发，表彰写作极为出色、能够拓宽学界与公众对数学之理解的数学专著、数学史与跨学科数学著作。",
+    "url": "https://maa.org/euler-book-prize/",
+    "tier": "T2",
+    "books": [
+      {
+        "year": "2026",
+        "topic": "数学 · 植物形态学",
+        "zh": "植物懂数学吗？从达·芬奇至今的植物螺旋之谜",
+        "title": "Do Plants Know Math? Unwinding the Story of Plant Spirals, from Leonardo da Vinci to Now",
+        "author": "Stéphane Douady, Jacques Dumais, Christophe Golé & Nancy Pick",
+        "pub_year": 2024,
+        "summary": "由物理学家、生物学家、数学家与科学作家合写，从达·芬奇到图灵追踪植物叶序与斐波那契螺旋背后的几何与动力学机制，解释自然界如何不靠“计算”而生成精密数学模式。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2025",
+        "topic": "数学 · 社会选择与政治",
+        "zh": "让民主算数：数学如何改进投票、选区划分与代表制",
+        "title": "Making Democracy Count: How Mathematics Improves Voting, Electoral Maps, and Representation",
+        "author": "Ismar Volić",
+        "pub_year": 2024,
+        "summary": "运用社会选择理论、图论与几何方法剖析多数决悖论、选区杰利蝾螈和席位分配难题，说明民主制度看似纯政治的失灵背后往往隐藏着可以诊断并改善的数学结构。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "数学 · 文学与结构",
+        "zh": "从前有个素数：数学与文学的奇妙联结",
+        "title": "Once Upon a Prime: The Wondrous Connections Between Mathematics and Literature",
+        "author": "Sarah Hart",
+        "pub_year": 2023,
+        "summary": "从乌力波派的组合约束写作、博尔赫斯的无限图书馆到童话里的对称叙事与诗歌韵律，展示数学结构不仅为文学提供意象，更在深层塑造故事的节奏与形式。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "文学与诗学"
+        ]
+      },
+      {
+        "year": "2023",
+        "topic": "数学 · 思维与日常",
+        "zh": "释放你内心的数学家",
+        "title": "How to Free Your Inner Mathematician: Notes on Mathematics and Life",
+        "author": "Susan D’Agostino",
+        "pub_year": 2020,
+        "summary": "通过三百则简短随笔与手绘插图，把集合论、拓扑、概率与优化中的核心观念化作面对困惑、试错与创造的思维习惯，破除“只有天才才配思考数学”的刻板成见。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2022",
+        "topic": "数学 · 学术社群与传记",
+        "zh": "活的证明：数学道路上的韧性故事",
+        "title": "Living Proof: Stories of Resilience Along the Mathematical Journey",
+        "author": "Allison K. Henrich, Emille Davie Lawrence, Matthew A. Pons & David Taylor 编",
+        "pub_year": 2019,
+        "summary": "汇集四十余位不同背景数学家的自述，坦诚呈现研究受挫、自我怀疑与制度壁垒如何伴随数学创造的全过程，还原真实而非神话化的数学共同体。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "数学 · 人文与伦理",
+        "zh": "助力人类丰盈的数学",
+        "title": "Mathematics for Human Flourishing",
+        "author": "Francis Su & Christopher Jackson",
+        "pub_year": 2020,
+        "summary": "围绕游戏、美、真理、正义、自由与共同体等人类基本渴望展开，并穿插作者与一位在狱中自学高等数学的囚犯之间的通信，论证数学实践本身是一种培育德性与尊严的人文活动。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "哲学"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "数学 · 计算与日常应用",
+        "zh": "数学字节：用数学看世界的新方式",
+        "title": "Math Bytes: Google Bombs, Chocolate-Covered Pi, and Other Cool Bits in Computing",
+        "author": "Tim Chartier",
+        "pub_year": 2014,
+        "summary": "从搜索引擎网页排名、数字图像处理到体育赛事预测与字体曲线设计，以轻松清晰的计算案例揭示线性代数、概率与微积分如何驱动当代数字生活。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2019",
+        "topic": "数学 · 算法伦理",
+        "zh": "数学杀伤性武器",
+        "title": "Weapons of Math Destruction: How Big Data Increases Inequality and Threatens Democracy",
+        "author": "Cathy O’Neil",
+        "pub_year": 2016,
+        "summary": "剖析量刑预测、教师评分、信贷筛选与精准广告等大数据黑箱模型，指出不透明、大规模且带有反馈回路的算法不仅没有消除偏见，反而以“客观数学”之名固化社会不平等。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": true,
+        "fields": [
+          "数学",
+          "计算机与人工智能",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "数学 · 高维几何",
+        "zh": "在第四维度里折腾点什么",
+        "title": "Things to Make and Do in the Fourth Dimension",
+        "author": "Matt Parker",
+        "pub_year": 2014,
+        "summary": "从折纸、多面体、纽结到高维球体与无穷运算，用大量可动手验证的趣题与模型引导读者跨越三维直觉的局限，体会抽象几何背后的游戏精神。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "数学史 · 方程与科学",
+        "zh": "追寻未知：改变世界的 17 个方程",
+        "title": "In Pursuit of the Unknown: 17 Equations That Changed the World",
+        "author": "Ian Stewart",
+        "pub_year": 2012,
+        "summary": "从毕达哥拉斯定理、对数与微积分讲到麦克斯韦方程、薛定谔方程、信息熵与布莱克–斯科尔斯公式，逐一追溯十七个核心数学公式如何重塑物理学、通信与金融世界。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "数学 · 统计与推理",
+        "zh": "魔鬼数学：大数据时代，数学思维的力量",
+        "title": "How Not to Be Wrong: The Power of Mathematical Thinking",
+        "author": "Jordan Ellenberg",
+        "pub_year": 2014,
+        "summary": "用二战轰炸机幸存者偏差、统计显著性误用、彩票套利与民意测验等鲜活案例，阐明数学并非机械套公式，而是延展常识、戳破似是而非推理的严密工具。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "数学 · 朗兰兹纲领",
+        "zh": "爱与数学：隐藏实在的核心",
+        "title": "Love and Math: The Heart of Hidden Reality",
+        "author": "Edward Frenkel",
+        "pub_year": 2013,
+        "summary": "将个人在苏联时期突破升学歧视的成长回忆与当代数学最宏大的统一构想——朗兰兹纲领交织在一起，向非专业读者揭示对称群、数论与量子物理之间的隐秘对应。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "数学 · 数学通论",
+        "zh": "x 的奇幻之旅",
+        "title": "The Joy of x: A Guided Tour of Math, from One to Infinity",
+        "author": "Steven Strogatz",
+        "pub_year": 2012,
+        "summary": "从自然数、负数与勾股定理出发，轻盈穿过微积分、正态分布、群论直到无穷集合，每一篇短章都紧扣一个令人豁然开朗的核心直觉，重建读者对数学整体图景的感受力。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "数学 · 组合与魔术",
+        "zh": "魔术中的数学",
+        "title": "Magical Mathematics: The Mathematical Ideas That Animate Great Magic Tricks",
+        "author": "Persi Diaconis & Ron Graham",
+        "pub_year": 2011,
+        "summary": "两位数学大师兼资深魔术研究者揭开纸牌洗牌、德布鲁因序列、吉尔布雷斯原理与拓扑戏法背后的组合数学机制，证明许多精妙魔术的秘密正是深刻的离散数学定理。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2012",
+        "topic": "数学 · 非欧几何与手工艺术",
+        "zh": "钩针编织双曲平面历险记",
+        "title": "Crocheting Adventures with Hyperbolic Planes",
+        "author": "Daina Taimiņa",
+        "pub_year": 2009,
+        "summary": "双曲几何诞生一个多世纪以来一直难以做出可触摸的实体模型。作者发现用钩针按指数规律加针即可织出真实双曲曲面，将非欧几何、自然珊瑚形态与纤维艺术融为一体。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "艺术"
+        ]
+      },
+      {
+        "year": "2011",
+        "topic": "数学 · 综合指南",
+        "zh": "普林斯顿数学指南",
+        "title": "The Princeton Companion to Mathematics",
+        "author": "Timothy Gowers 编",
+        "pub_year": 2008,
+        "summary": "菲尔兹奖得主高尔斯领衔百余位一流数学家合编的千页全景指南，以概念、分支、定理、人物与影响五个维度梳理现代纯粹数学全貌，兼顾学术深度与跨方向可读性。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": true,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "数学史 · 拓扑学",
+        "zh": "欧拉的宝石：多面体公式与拓扑学的诞生",
+        "title": "Euler’s Gem: The Polyhedron Formula and the Birth of Topology",
+        "author": "David S. Richeson",
+        "pub_year": 2008,
+        "summary": "围绕看似朴素的“顶点数减棱数加面数等于 2”这一欧拉多面体公式，追溯它如何跨越三百年催生出欧拉示性数、曲面分类与现代代数拓扑学。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      },
+      {
+        "year": "2009",
+        "topic": "数学史 · 几何学传记",
+        "zh": "无限空间之王：拯救几何学的考克斯特",
+        "title": "King of Infinite Space: Donald Coxeter, the Man Who Saved Geometry",
+        "author": "Siobhan Roberts",
+        "pub_year": 2006,
+        "summary": "为二十世纪最著名的古典几何学家考克斯特立传，叙述他在布尔巴基派力推纯代数抽象的年代如何坚守视觉与对称几何传统，并与埃舍尔的艺术创作和现代群论彼此激荡。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "艺术"
+        ]
+      },
+      {
+        "year": "2008",
+        "topic": "数学史 · 二十世纪数学",
+        "zh": "荣誉班：希尔伯特问题及其解决者",
+        "title": "The Honors Class: Hilbert’s Problems and Their Solvers",
+        "author": "Benjamin H. Yandell",
+        "pub_year": 2002,
+        "summary": "以 1900 年希尔伯特在巴黎国际数学家大会提出的 23 个问题为线索，逐一讲述哥德尔、科恩、马季亚谢维奇等攻克者的人生与思想突破，绘出一幅二十世纪数学史的群像画。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学",
+          "逻辑学"
+        ]
+      },
+      {
+        "year": "2007",
+        "topic": "数学史 · 数论",
+        "zh": "素数之恋：黎曼和数学中最大的未解之谜",
+        "title": "Prime Obsession: Bernhard Riemann and the Greatest Unsolved Problem in Mathematics",
+        "author": "John Derbyshire",
+        "pub_year": 2003,
+        "summary": "以历史传记章节与数学讲解章节交替推进，从欧拉乘积、复变函数解析延拓一路讲到黎曼猜想与随机矩阵物理的神秘关联，是最经典的解析数论入门读物之一。",
+        "award_url": "https://maa.org/euler-book-prize/",
+        "classic": false,
+        "fields": [
+          "数学"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "费尔南多·吉尔国际科学哲学奖",
+    "en": "Fernando Gil International Prize for the Philosophy of Science · FCT & Gulbenkian",
+    "desc": "葡萄牙科学技术基金会（FCT）与古尔本基安基金会自 2010 年起联合颁发（2011 年后改为双年颁），纪念哲学家费尔南多·吉尔，表彰科学哲学领域极具原创性的重要著作。",
+    "url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+    "tier": "T2",
+    "books": [
+      {
+        "year": "2019",
+        "topic": "科学哲学 · 历史科学",
+        "zh": "岩石、骨骼与废墟：历史科学的乐观主义指南",
+        "title": "Rock, Bone, and Ruin: An Optimist’s Guide to the Historical Sciences",
+        "author": "Adrian Currie",
+        "pub_year": 2018,
+        "summary": "古生物学、地质学与考古学无法像实验室物理那样反复做受控实验，知识是不是天生低人一等？Currie 通过大量实证案例论证，历史科学家靠“方法论杂食”与证据三角互证照样能做出可靠推断。",
+        "award_url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "哲学"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "数学哲学 · 宇宙学",
+        "zh": "星辰演算：数学与宇宙学中的指称与分析",
+        "title": "Starry Reckoning: Reference and Analysis in Mathematics and Cosmology",
+        "author": "Emily R. Grosholz",
+        "pub_year": 2016,
+        "summary": "考察从伽利略、开普勒、牛顿到现代相对论宇宙学中，数学符号、图表与自然语言的并置如何共同推进知识发现，反驳将科学推理简化为单一形式逻辑的还原观。",
+        "award_url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "数学",
+          "物理",
+          "哲学"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "科学哲学 · 康德哲学",
+        "zh": "康德对自然的建构：《自然科学的形而上学基础》疏解",
+        "title": "Kant’s Construction of Nature: A Reading of the Metaphysical Foundations of Natural Science",
+        "author": "Michael Friedman",
+        "pub_year": 2013,
+        "summary": "逐章深读康德《自然科学的形而上学基础》，说明康德如何借助牛顿《原理》把先验范畴具体化为运动学、动力学与力学法则，进而为纯粹理性的可能性奠基。",
+        "award_url": "https://www.fct.pt/en/media/noticias/premio-internacional-fernando-gil-2015-atribuido-a-michael-friedman/",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "哲学",
+          "哲学史",
+          "物理"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "科学哲学 · 化学史与多元论",
+        "zh": "水是 H2O 吗？证据、实在论与多元论",
+        "title": "Is Water H2O? Evidence, Realism and Pluralism",
+        "author": "Hasok Chang",
+        "pub_year": 2012,
+        "summary": "重审化学革命中燃素说被氧化学说取代以及“水是 H2O”确立的曲折过程，指出教科书式的单一胜利叙事遮蔽了科学实践的丰富性，进而系统提出“积极的科学多元论”。",
+        "award_url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "哲学"
+        ]
+      },
+      {
+        "year": "2011",
+        "topic": "数学史 · 牛顿研究",
+        "zh": "艾萨克·牛顿论数学确定性与方法",
+        "title": "Isaac Newton on Mathematical Certainty and Method",
+        "author": "Niccolò Guicciardini",
+        "pub_year": 2009,
+        "summary": "深入牛顿手稿与《自然哲学的数学原理》，剖析牛顿为何公开推崇古典综合几何、暗中却娴熟运用代数解析与流数术，揭示十七世纪数学方法论之争背后的哲学与神学关切。",
+        "award_url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "数学",
+          "物理",
+          "哲学史"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "数学哲学 · 数学史",
+        "zh": "变迁的模式：古典数学发展中的语言革新",
+        "title": "Patterns of Change: Linguistic Innovations in the Development of Classical Mathematics",
+        "author": "Ladislav Kvasz",
+        "pub_year": 2008,
+        "summary": "借鉴拉卡托斯与维特根斯坦的洞见，考察从欧几里得几何、笛卡尔解析几何、微积分到非欧几何的历次飞跃，主张数学革命的核心动力来自表达能力不断跃升的形式语言重构。",
+        "award_url": "https://web.archive.org/web/20210724163114/http://fernando-gil.org.pt/en/award/",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "数学",
+          "哲学"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "约翰·皮克斯通奖",
+    "en": "John Pickstone Prize · British Society for the History of Science",
+    "desc": "英国科学史学会（BSHS）自 2014 年起每两年颁发一次，表彰英文世界最优秀的科学史、技术史与医学史学术专著。",
+    "url": "https://bshs.org.uk/grants/#pickstone_prize",
+    "tier": "T2",
+    "books": [
+      {
+        "year": "2026",
+        "topic": "科学史 · 化学与资本主义",
+        "zh": "未精炼：资本主义如何重塑糖",
+        "title": "Unrefined: How Capitalism Reinvented Sugar",
+        "author": "David Singerman",
+        "pub_year": 2025,
+        "summary": "追踪十九至二十世纪初大西洋糖业与化学分析技术的纠缠，说明旋光仪、纯度分级与海关化验如何把原本形态各异的蔗糖改造成全球标准化大宗商品，同时加深了殖民种植园的权力不平等。",
+        "award_url": "https://bshs.org.uk/pickstone-prize-2026-shortlist/",
+        "classic": false,
+        "fields": [
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "科学史 · 媒介与认知",
+        "zh": "媒介与心智：作为纸质机器的艺术、科学与笔记本（1700–1830）",
+        "title": "Media and the Mind: Art, Science, and Notebooks as Paper Machines, 1700–1830",
+        "author": "Matthew Daniel Eddy",
+        "pub_year": 2022,
+        "summary": "通过数百册启蒙时代苏格兰与英国学者、学生的手写笔记，揭示表格、图表、列表与页边批注这套“纸质认知工具”怎样塑造了近代科学分类思维与知识记忆方式。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "媒介学",
+          "心灵哲学"
+        ]
+      },
+      {
+        "year": "2022",
+        "topic": "科学史 · 地质学与深时",
+        "zh": "自然的铭文：地质学与古代的自然化",
+        "title": "Inscriptions of Nature: Geology and the Naturalization of Antiquity",
+        "author": "Pratik Chakrabarti",
+        "pub_year": 2020,
+        "summary": "以殖民时期的印度为中心，考察十九世纪地质学与考古学如何把神话遗迹、化石与岩层纳入统一的“深时”框架，重塑了人类历史与地球自然史之间的分界。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "医学史 · 殖民印度",
+        "zh": "殖民印度的方言医学：家庭、市场与顺势疗法",
+        "title": "Vernacular Medicine in Colonial India: Family, Market and Homoeopathy",
+        "author": "Shinjini Das",
+        "pub_year": 2019,
+        "summary": "考察原产欧洲的顺势疗法如何在孟加拉通过家族出版业、印刷手册与本土市场扎根演变为“本土方言医学”，挑战“西方现代医学单向输出”的传统科学传播叙事。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "科学史 · 文艺复兴航海",
+        "zh": "思想的航程：穿越十六世纪世界的知识航行",
+        "title": "The Voyage of Thought: Navigating Knowledge across the Sixteenth-Century World",
+        "author": "Michael Wintroub",
+        "pub_year": 2017,
+        "summary": "以 1529 年法国商船远航苏门答腊为切入点，串联航海日志、星盘、诗歌与人种志记录，说明十六世纪的跨洋航行如何打破中世纪知识权威并催生新的经验观察文化。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "医学史 · 公共卫生",
+        "zh": "沙门氏菌感染、知识网络与英国公共卫生（1880–1975）",
+        "title": "Salmonella Infections, Networks of Knowledge, and Public Health in Britain, 1880–1975",
+        "author": "Anne Hardy",
+        "pub_year": 2015,
+        "summary": "追踪百年间英国流行病学家、细菌实验室、兽医与食品贸易监管体系如何协作识别并追踪沙门氏菌食物中毒，揭示现代传染病防控背后隐形的跨学科知识网络。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "技术史 · 专利与发明",
+        "zh": "可争辩的专利：英国法庭上的电气技术与发明家身份",
+        "title": "Patently Contestable: Electrical Technologies and Inventor Identities on Trial in Britain",
+        "author": "Stathis Arapostathis & Graeme Gooday",
+        "pub_year": 2013,
+        "summary": "通过维多利亚至爱德华时代英国法庭上围绕电灯、电报与无线电的著名专利诉讼，揭示“谁是真正发明人”并非纯技术事实，而是法律、专家证词与商业信任共同角力的产物。",
+        "award_url": "https://bshs.org.uk/grants/#pickstone_prize",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "媒介学"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "卢德维克·弗莱克图书奖",
+    "en": "Ludwik Fleck Prize · Society for Social Studies of Science (4S)",
+    "desc": "科学社会研究学会（4S）自 1994 年起每年颁发，纪念科学哲学家与微生物学家卢德维克·弗莱克，是科学与技术研究（STS）领域最高图书奖。",
+    "url": "https://4sonline.org/ludwik_fleck_prize.php",
+    "tier": "T1",
+    "books": [
+      {
+        "year": "2026",
+        "topic": "STS · 北极与生态政治",
+        "zh": "冰的地理：北极种族与原住民性的殖民政治",
+        "title": "Ice Geographies: The Colonial Politics of Race and Indigeneity in the Arctic",
+        "author": "Jen Rose Smith",
+        "pub_year": 2025,
+        "summary": "检视现代气候科学、制图学与极地治理如何把北极冰雪建构为“无人荒原”，进而追踪原住民知识与殖民种族分类在冰冻地理空间中的持续交锋。",
+        "award_url": "https://4sonline.org/2026_jen_rose__smith.php",
+        "classic": false,
+        "fields": [
+          "生态人文",
+          "人类学",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2025",
+        "topic": "STS · 媒介与深海技术",
+        "zh": "深水炼金术：开采性媒介与海底驯化",
+        "title": "Deepwater Alchemy: Extractive Mediation and the Taming of the Sea Floor",
+        "author": "Lisa Yin Han",
+        "pub_year": 2024,
+        "summary": "从声呐测绘、海底机器人摄影到深海采矿勘探，剖析人类如何借助媒介与传感技术将肉眼不可及的海底转化为可量化、可开采的资源前沿，连接媒介考古学与海洋环境史。",
+        "award_url": "https://4sonline.org/2025_lisa_yin_han.php",
+        "classic": false,
+        "fields": [
+          "媒介学",
+          "生态人文",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "STS · 核废料与风险政治",
+        "zh": "拆解原子弹：环境清理与不可能性的政治",
+        "title": "Unmaking the Bomb: Environmental Cleanup and the Politics of Impossibility",
+        "author": "Shannon Cram",
+        "pub_year": 2023,
+        "summary": "深入美国汉福德核基地长达数十年的放射性废料清理工程，分析风险计算模型与“可接受辐射剂量”如何把不可逆转的核污染包装成可控的技术管理问题。",
+        "award_url": "https://4sonline.org/2024_shannon_cram.php",
+        "classic": false,
+        "fields": [
+          "生态人文",
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2023",
+        "topic": "STS · 情动与科学哲学",
+        "zh": "狂野的实验：达尔文之后的情感、科学与世俗主义",
+        "title": "Wild Experiment: Feeling Science and Secularism after Darwin",
+        "author": "Donovan O. Schaefer",
+        "pub_year": 2022,
+        "summary": "挑战“理性与情感截然二分”的现代启蒙神话，从达尔文、詹姆斯到库恩和当代气候否认论，论证科学探索本身始终由好奇、惊异、焦虑等认知情动所驱动。",
+        "award_url": "https://4sonline.org/2023_donovan_o_schaefer.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "批评与文化理论",
+          "哲学"
+        ]
+      },
+      {
+        "year": "2022",
+        "topic": "STS · 农业科技与民主",
+        "zh": "转基因民主：印度的农业、科学与政治",
+        "title": "Genetically Modified Democracy: Transgenic Crops in Contemporary India",
+        "author": "Aniket Aga",
+        "pub_year": 2021,
+        "summary": "以印度转基因作物长达二十年的激烈争议为田野，追踪科学监管机构、跨国种业、地方零售商与农民如何围绕食品安全与知识权威展开博弈，重新思考发展中国家的科技民主。",
+        "award_url": "https://4sonline.org/2022_aniket_aga.php",
+        "classic": false,
+        "fields": [
+          "人类学",
+          "生态人文",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "STS · 多物种生态人文",
+        "zh": "乌鸦的守夜：在共享世界中生与死",
+        "title": "The Wake of Crows: Living and Dying in Shared Worlds",
+        "author": "Thom van Dooren",
+        "pub_year": 2019,
+        "summary": "从夏威夷濒危乌鸦保护到城市鸦群驱赶，通过五个跨地域故事结合演化生物学与伦理思考，追问在人类世危机下人类与高度聪慧的非人物种如何共担脆弱的未来。",
+        "award_url": "https://4sonline.org/2021_thom_van_dooren.php",
+        "classic": false,
+        "fields": [
+          "生态人文",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "STS · 毒理学与后殖民科学",
+        "zh": "暴露的边缘：后殖民塞内加尔的毒理学与能力难题",
+        "title": "Edges of Exposure: Toxicology and the Problem of Capacity in Postcolonial Senegal",
+        "author": "Noémi Tousignant",
+        "pub_year": 2018,
+        "summary": "追踪塞内加尔达喀尔毒理学实验室数十年来在经费紧缩与国际援助转向间的起落，揭示“有没有能力测出有毒物质”如何直接决定哪些环境伤害能被看见、哪些被迫保持隐形。",
+        "award_url": "https://4sonline.org/2020_noemi_tousignant.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2019",
+        "topic": "STS · 人口与生命政治",
+        "zh": "生命的经济化",
+        "title": "The Economization of Life",
+        "author": "Michelle Murphy",
+        "pub_year": 2017,
+        "summary": "剖析二十世纪人口统计、GDP 模型与冷战生育控制项目如何把“人口”算作可投资、可削减的经济变量，揭示统计学基础设施与性别、种族及殖民治理的深层合谋。",
+        "award_url": "https://4sonline.org/2019_michelle_murphy.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "性别研究",
+          "批评与文化理论"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "STS · 医学仪器与种族",
+        "zh": "把种族吹进机器：肺活量计从种植园到遗传学的惊人历程",
+        "title": "Breathing Race into the Machine: The Surprising Career of the Spirometer from Plantation to Genetics",
+        "author": "Lundy Braun",
+        "pub_year": 2014,
+        "summary": "追溯日常临床仪器肺活量计内置的“种族校正系数”，发现它竟源自十九世纪美国蓄奴制种植园的伪科学测量，却在现代呼吸医学与工伤赔偿标准中延续至今。",
+        "award_url": "https://4sonline.org/2018_lundy_braun.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "STS · 数字技术与时间",
+        "zh": "为时间所迫：数字资本主义下的生活加速",
+        "title": "Pressed for Time: The Acceleration of Life in Digital Capitalism",
+        "author": "Judy Wajcman",
+        "pub_year": 2015,
+        "summary": "为什么节省时间的智能手机与高效算法反而让人觉得越来越忙？作者结合时间利用调查与技术社会学，拆解数字媒介如何重新编排工作、家庭照护与人类对时间的体验。",
+        "award_url": "https://4sonline.org/2017_judy_wajcman.php",
+        "classic": false,
+        "fields": [
+          "媒介学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "STS · 演化生物学与女性主义",
+        "zh": "达尔文的幽灵故事：变异的科学与多样性的政治",
+        "title": "Ghost Stories for Darwin: The Science of Variation and the Politics of Diversity",
+        "author": "Banu Subramaniam",
+        "pub_year": 2014,
+        "summary": "兼具演化生物学家与女性主义学者双重背景，作者通过牵牛花实验与优生学历史，追问生物学中“变异”“外来物种”与“自然选择”概念如何与社会关于种族和性别的想象相互渗透。",
+        "award_url": "https://4sonline.org/2016_banu_subramaniam.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "性别研究",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "STS · 医学人类学",
+        "zh": "恶性：癌症如何成为我们的一部分",
+        "title": "Malignant: How Cancer Becomes Us",
+        "author": "S. Lochlann Jain",
+        "pub_year": 2013,
+        "summary": "结合亲身患癌经历与人类学田野调查，剖析生存率统计曲线、临床试验、商业丝带公益与致癌产业背后的文化逻辑，揭示现代社会如何把癌症塑造成高度商品化的生存状态。",
+        "award_url": "https://4sonline.org/2015_lochlann_jain.php",
+        "classic": false,
+        "fields": [
+          "人类学",
+          "残障研究"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "STS · 殖民科学史",
+        "zh": "作为活体实验室的非洲：帝国、发展与科学知识问题（1870–1950）",
+        "title": "Africa as a Living Laboratory: Empire, Development, and the Problem of Scientific Knowledge, 1870–1950",
+        "author": "Helen Tilley",
+        "pub_year": 2011,
+        "summary": "以英国非洲调查计划为主线，考察生态学、农业、医学与人类学专家如何在殖民地开展大规模田野研究，同时指出殖民地现场反过来深刻改造了欧洲本土的生态与跨学科科学观念。",
+        "award_url": "https://4sonline.org/2014_helen_tilley.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "科学哲学 · 宇宙政治学",
+        "zh": "宇宙政治学（全二卷）",
+        "title": "Cosmopolitics",
+        "author": "Isabelle Stengers",
+        "pub_year": 2010,
+        "summary": "比利时科学哲学家斯唐热代表作英译本，从热力学、量子力学到生态实践重构现代物理学的历史张力，主张把科学看作由众多实践共同协商的“宇宙政治”而非凌驾于生活之上的唯一真理。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "哲学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2012",
+        "topic": "STS · 昆虫与人类学",
+        "zh": "昆虫百科",
+        "title": "Insectopedia",
+        "author": "Hugh Raffles",
+        "pub_year": 2010,
+        "summary": "以从 A 到 Z 的二十六篇跨界随笔，把斗蟋蟀、切尔诺贝利变异椿象、声音艺术与昆虫分类学织成一幅奇异图景，借微小昆虫重新审视人类的感知、语言与自然想象。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "人类学",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2011",
+        "topic": "STS · 知识社会学",
+        "zh": "经济学家与社会：美、英、法的学科与职业（1890s–1990s）",
+        "title": "Economists and Societies: Discipline and Profession in the United States, Britain, and France, 1890s to 1990s",
+        "author": "Marion Fourcade",
+        "pub_year": 2009,
+        "summary": "比较美国、英国与法国百年间经济学界截然不同的制度形态，说明同样号称普适科学的经济学，其数学化程度、政策角色与公共权威实则深受各国政治文化与国家体制塑造。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "STS · 医学史与殖民人类学",
+        "zh": "迷失灵魂的收藏者：把库鲁病变成科学",
+        "title": "The Collectors of Lost Souls: Turning Kuru Scientists into Whitemen",
+        "author": "Warwick Anderson",
+        "pub_year": 2008,
+        "summary": "重访巴布亚新几内亚福雷人的库鲁病与朊病毒诺奖发现史，追踪人脑组织样本如何在原住民礼物交换与西方生物医学实验室之间流转，揭示全球科学合作中的伦理与情感纠葛。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "人类学",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2009",
+        "topic": "STS · 医学研究政治",
+        "zh": "纳入：医学研究中的差异政治",
+        "title": "Inclusion: The Politics of Difference in Medical Research",
+        "author": "Steven Epstein",
+        "pub_year": 2007,
+        "summary": "探讨二十世纪末美国临床试验如何从默认以白人男性为标准样本，转向强制纳入女性、少数族裔与儿童，并分析这种“包容范式”在纠正偏见的同时又如何无意中强化了生物学上的群体标签。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "性别研究"
+        ]
+      },
+      {
+        "year": "2008",
+        "topic": "STS · 环境健康与建筑",
+        "zh": "病态建筑综合征与不确定性政治",
+        "title": "Sick Building Syndrome and the Problem of Uncertainty: Environmental Politics, Technoscience, and Women Workers",
+        "author": "Michelle Murphy",
+        "pub_year": 2006,
+        "summary": "围绕二十世纪八十年代写字楼女职员集体出现的头痛与过敏症状，追踪毒理学、暖通工程与劳工运动如何围绕“看不见的室内化学暴露”争夺证据标准与感知可信度。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "性别研究",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2007",
+        "topic": "STS · 信息基础设施",
+        "zh": "科学中的记忆实践",
+        "title": "Memory Practices in the Sciences",
+        "author": "Geoffrey C. Bowker",
+        "pub_year": 2005,
+        "summary": "横跨十九世纪地质地层学、二十世纪控制论与当代生物多样性数据库，分析分类表、档案与数据结构如何默默决定科学共同体记住什么、遗忘什么，从而塑造我们对自然史的理解。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "媒介学",
+          "计算机与人工智能"
+        ]
+      },
+      {
+        "year": "2006",
+        "topic": "科学史 · 科学经济学",
+        "zh": "不费吹灰之力的科学经济？",
+        "title": "The Effortless Economy of Science?",
+        "author": "Philip Mirowski",
+        "pub_year": 2004,
+        "summary": "批判主流经济学把科学知识简化为无摩擦公共品或纯粹市场激励模型的做法，追溯自然科学隐喻与新古典经济学之间百余年的双向借用及其对当代科研体制商业化的影响。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2005",
+        "topic": "STS · 生物医学技术",
+        "zh": "生物医学平台：重构当代医学中的正常与病理",
+        "title": "Biomedical Platforms: Realigning the Normal and the Pathological in Late-Twentieth-Century Medicine",
+        "author": "Peter Keating & Alberto Cambrosio",
+        "pub_year": 2003,
+        "summary": "以流式细胞仪与单克隆抗体在白血病诊断中的普及为例，提出“生物医学平台”概念，说明实验室仪器、试剂标准与临床规程的联合体如何从根本上重新定义疾病分类。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2004",
+        "topic": "STS · 实践本体论",
+        "zh": "多重身体：医学实践中的本体论",
+        "title": "The Body Multiple: Ontology in Medical Practice",
+        "author": "Annemarie Mol",
+        "pub_year": 2002,
+        "summary": "蹲点一家荷兰医院观察动脉粥样硬化在门诊、病理科、放射科与手术室里如何被诊断与处置，论证疾病并非单一客观实体外加不同视角，而是在多重物质实践中不断被“做出来”的。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "哲学",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2003",
+        "topic": "STS · 数学与人类学",
+        "zh": "科学与一种非洲逻辑",
+        "title": "Science and an African Logic",
+        "author": "Helen Verran",
+        "pub_year": 2001,
+        "summary": "作者在尼日利亚教授小学数学与科学时，遭遇约鲁巴语独特的计数与量化体系与英语现代公制之间的碰撞，借此反思数学“普适性”如何在具体课堂与语言实践中生成。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "数学",
+          "逻辑学",
+          "人类学",
+          "科学哲学"
+        ]
+      },
+      {
+        "year": "2002",
+        "topic": "知识社会学 · 哲学史",
+        "zh": "哲学的社会学：一种全球性的知识变迁理论",
+        "title": "The Sociology of Philosophies: A Global Theory of Intellectual Change",
+        "author": "Randall Collins",
+        "pub_year": 1998,
+        "summary": "纵览古希腊、中国、印度、伊斯兰世界与近代欧洲三千年哲学师承与争论网络，提出“注意力空间法则”与互动仪式链理论，解释伟大哲学创造为何总以学派对立和代际集群的方式涌现。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "哲学",
+          "哲学史",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2001",
+        "topic": "STS · 实验室民族志",
+        "zh": "认识文化：科学如何制造知识",
+        "title": "Epistemic Cultures: How the Sciences Make Knowledge",
+        "author": "Karin Knorr Cetina",
+        "pub_year": 1999,
+        "summary": "历时多年田野对比欧洲核子研究中心高能物理实验组与分子生物学实验室，揭示两门科学在组织架构、仪器依赖、个体作者身份与真理生产方式上竟存在截然不同的“认识文化”。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "人类学",
+          "物理"
+        ]
+      },
+      {
+        "year": "2000",
+        "topic": "STS · 生命科学史",
+        "zh": "规训生殖：现代性、美国生命科学与“性的问题”",
+        "title": "Disciplining Reproduction: Modernity, American Life Sciences, and ‘the Problems of Sex’",
+        "author": "Adele E. Clarke",
+        "pub_year": 1998,
+        "summary": "追溯二十世纪前半叶生殖科学如何在生物学、医学与畜牧农业的交界处建立起独立学科，说明激素研究与避孕技术的发展如何同现代社会对人口和身体控制的诉求紧密相连。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": false,
+        "fields": [
+          "科学哲学",
+          "性别研究"
+        ]
+      },
+      {
+        "year": "1999",
+        "topic": "STS · 女性主义技术科学",
+        "zh": "谦逊的见证者：女性主义与技术科学",
+        "title": "Modest_Witness@Second_Millennium.FemaleMan_Meets_OncoMouse: Feminism and Technoscience",
+        "author": "Donna J. Haraway",
+        "pub_year": 1997,
+        "summary": "从近代实验科学的“谦逊见证者”形象谈到当代专利转基因癌症鼠与基因图谱，剖析生物技术、计算机网络与资本如何重塑自然与人工、人与非人、事实与虚构的边界。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "性别研究",
+          "批评与文化理论"
+        ]
+      },
+      {
+        "year": "1998",
+        "topic": "科学史 · 科学革命",
+        "zh": "规训与经验：科学革命中的数学之道",
+        "title": "Discipline and Experience: The Mathematical Way in the Scientific Revolution",
+        "author": "Peter Dear",
+        "pub_year": 1995,
+        "summary": "十七世纪科学革命究竟怎样改变了“经验”的含义？作者对比经院哲学的日常普遍经验与伽利略、玻意耳式的单次人为实验，说明数学学科传统如何赋予具体实验事件以普遍证明力。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "数学",
+          "物理"
+        ]
+      },
+      {
+        "year": "1997",
+        "topic": "科学史 · 客观性与量化",
+        "zh": "信任数字：科学和公共生活中对客观性的追求",
+        "title": "Trust in Numbers: The Pursuit of Objectivity in Science and Public Life",
+        "author": "Theodore M. Porter",
+        "pub_year": 1995,
+        "summary": "为什么现代社会如此迷信数字指标、成本效益分析与统计评分？Porter 通过英美法三国会计、精算与水利工程史论证，对机械量化的崇拜往往并非源于学科自信，而是弱势专业在缺乏信任时应付外部审查的防御策略。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "数学"
+        ]
+      },
+      {
+        "year": "1996",
+        "topic": "科学史 · 知识社会学",
+        "zh": "真理的社会史：十七世纪英格兰的文明与科学",
+        "title": "A Social History of Truth: Civility and Science in Seventeenth-Century England",
+        "author": "Steven Shapin",
+        "pub_year": 1994,
+        "summary": "科学家不可能亲自重做所有实验，知识必然建立在信任之上。Shapin 以罗伯特·玻意耳与皇家学会为例，揭示十七世纪英格兰的“绅士诚实规范”如何转化为近代经验科学辨别真伪的认识论基石。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "哲学史"
+        ]
+      },
+      {
+        "year": "1995",
+        "topic": "科学史 · 性别与博物学",
+        "zh": "自然的身体：现代科学形成中的性别",
+        "title": "Nature’s Body: Gender in the Making of Modern Science",
+        "author": "Londa Schiebinger",
+        "pub_year": 1993,
+        "summary": "考察十八世纪植物分类学、哺乳动物命名（Mammalia）与解剖学骨骼绘图，展示启蒙时代关于性别、母职与种族的文化观念如何悄然渗入看似中立的自然分类命名体系。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "性别研究"
+        ]
+      },
+      {
+        "year": "1994",
+        "topic": "STS · 技术社会学",
+        "zh": "发明精确性：核导弹制导的历史社会学",
+        "title": "Inventing Accuracy: A Historical Sociology of Nuclear Missile Guidance",
+        "author": "Donald MacKenzie",
+        "pub_year": 1990,
+        "summary": "追踪冷战洲际弹道导弹惯性制导系统的研发史，剖析陀螺仪精度这一看似纯粹的工程参数，如何在军种竞争、战略学说与技术测试争议中被定义、验证并改变核威慑格局。",
+        "award_url": "https://4sonline.org/1994_earlier_fleck_prize_winners.php",
+        "classic": true,
+        "fields": [
+          "科学哲学",
+          "物理"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "爱丽丝·戴维斯·希区柯克图书奖",
+    "en": "Alice Davis Hitchcock Book Award · Society of Architectural Historians (SAH)",
+    "desc": "美国建筑史学会（SAH）1949 年创立，英语世界建筑史领域最高学术图书奖。本批完整收录 2000–2025 年官方正式得主（含 2002、2015、2018 年并列获奖，不含荣誉提及）。",
+    "url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+    "tier": "T1",
+    "books": [
+      {
+        "year": "2025",
+        "topic": "建筑史 · 殖民空间",
+        "zh": "微小空间：重塑帝国的建筑",
+        "title": "Small Spaces: Recasting the Architecture of Empire",
+        "author": "Swati Chattopadhyay",
+        "pub_year": 2023,
+        "summary": "告别传统建筑史只盯宏伟纪念碑的视角，转而聚焦十九至二十世纪英属印度日常住宅里的走廊、后院、门槛与仆役通道，揭示微小建筑空间如何承载殖民治理与日常反抗。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "建筑史 · 中世纪印度",
+        "zh": "湿婆的水岸神庙：中世纪印度的建筑师与观者",
+        "title": "Shiva’s Waterfront Temples: Architects and Their Audiences in Medieval India",
+        "author": "Subhashini Kaligotla",
+        "pub_year": 2022,
+        "summary": "考察公元六至十二世纪德干高原水岸印度教神庙群，打破“古典印度建筑纯粹匿名且墨守仪轨”的成见，还原石匠建筑师如何以风格混融和视觉隐喻回应赞助人与朝圣者。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2023",
+        "topic": "建筑史 · 战后城市重建",
+        "zh": "希特勒之后的三座城市：冷战边界上的救赎式重建",
+        "title": "Three Cities After Hitler: Redemptive Reconstruction Across Cold War Borders",
+        "author": "Andrew Demshuk",
+        "pub_year": 2021,
+        "summary": "并置二战后西德法兰克福、东德莱比锡与波兰弗罗茨瓦夫三座废墟城市的重建过程，追踪规划师、居民与政权如何借“恢复旧城”还是“建造现代新城”争夺历史记忆与合法性。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2022",
+        "topic": "建筑史 · 奥斯曼巴洛克",
+        "zh": "奥斯曼巴洛克：十八世纪伊斯坦布尔的建筑重塑",
+        "title": "Ottoman Baroque: The Architectural Refashioning of Eighteenth-Century Istanbul",
+        "author": "Ünver Rüstem",
+        "pub_year": 2019,
+        "summary": "重估十八世纪奥斯曼帝国清真寺与宫殿对欧洲巴洛克语汇的吸收，指出这绝非衰落期的被动西化，而是帝国建筑师主动融合跨文化形式、向全球重申奥斯曼现代气派的创造性实践。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "建筑史 · 中国建筑通史",
+        "zh": "中国建筑史",
+        "title": "Chinese Architecture: A History",
+        "author": "Nancy Shatzman Steinhardt",
+        "pub_year": 2019,
+        "summary": "从新石器时代聚落一路写到二十一世纪当代地标，结合最新考古发掘与跨欧亚视野，呈现中国木构体系、都城礼制、宗教石窟与多民族边疆建筑绵延数千年的演进脉络。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "建筑史 · 铁路与帝国",
+        "zh": "德国与奥斯曼铁路：艺术、帝国与基础设施",
+        "title": "Germany and the Ottoman Railways: Art, Empire, and Infrastructure",
+        "author": "Peter H. Christensen",
+        "pub_year": 2017,
+        "summary": "考察德意志帝国在奥斯曼境内修筑巴格达铁路等大型工程时，车站建筑、桥梁图纸、摄影档案与考古测绘如何交织成一种跨越艺术史与工程史的帝国基础设施视觉文化。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2019",
+        "topic": "建筑史 · 印度圣城",
+        "zh": "重构贝拿勒斯：一座印度教圣城的建筑与神圣空间",
+        "title": "Banaras Reconstructed: Architecture and Sacred Space in a Hindu Holy City",
+        "author": "Madhuri Desai",
+        "pub_year": 2017,
+        "summary": "颠覆“恒河圣城贝拿勒斯自古不变”的浪漫想象，通过河阶、神庙、莫卧儿清真寺与英国殖民规划的层累变迁，说明今天所见的神圣城市景观其实是在近三百年政治与朝圣实践中逐步建构出来的。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "建筑史 · 墨西哥现代主义",
+        "zh": "墨西哥城的现代建筑：历史、再现与首都塑造",
+        "title": "Modern Architecture in Mexico City: History, Representation, and the Shaping of a Capital",
+        "author": "Kathryn E. O’Rourke",
+        "pub_year": 2016,
+        "summary": "追踪墨西哥革命后数十年间公共学校、住宅、博物馆与大学城建筑，分析胡安·奥戈尔曼等建筑师如何把功能主义现代建筑同前哥伦布历史传统及民族国家想象熔于一炉。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "建筑史 · 现代德里遗迹",
+        "zh": "建构历史：现代德里五座纪念碑的档案与情动生命",
+        "title": "Building Histories: The Archival and Affective Lives of Five Monuments in Modern Delhi",
+        "author": "Mrinalini Rajagopalan",
+        "pub_year": 2016,
+        "summary": "围绕红堡、贾玛清真寺等德里五座历史遗迹，追踪从殖民考古保护到印巴分治与当代民族主义政治中，石头纪念碑如何不断被改写为承载冲突情感的现代历史档案。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "建筑史 · 哥特建筑",
+        "zh": "圣礼拜堂与神圣王权的建构：十三世纪巴黎的皇家建筑",
+        "title": "The Sainte-Chapelle and the Construction of Sacral Monarchy: Royal Architecture in Thirteenth-Century Paris",
+        "author": "Meredith Cohen",
+        "pub_year": 2015,
+        "summary": "深入研究法王路易九世为安放荆棘冠圣物而建的巴黎圣礼拜堂，揭示其通透彩窗、辐射式哥特骨架与宫廷礼仪如何将巴黎塑造成新的“耶路撒冷”并确立法国神圣王权形象。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "建筑史 · 设计与童年",
+        "zh": "设计有创造力的孩子：二十世纪中叶美国的玩具与空间",
+        "title": "Designing the Creative Child: Playthings and Places in Midcentury America",
+        "author": "Amy F. Ogata",
+        "pub_year": 2013,
+        "summary": "把冷战时期美国中产家庭的积木玩具、儿童房、现代主义小学与儿童博物馆放进同一条设计史线索，说明建筑师与教育家如何把“培养创造力”落实为具体的物质与空间装置。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "建筑史 · 住宅与消费文化",
+        "zh": "建造一个市场：家装业的兴起（1914–1960）",
+        "title": "Building a Market: The Rise of the Home Improvement Industry, 1914–1960",
+        "author": "Richard Harris",
+        "pub_year": 2012,
+        "summary": "把目光从名家设计转向亿万普通北美家庭自己动手刷漆、装板材的 DIY 住宅改造潮，揭示建材商、零售目录与房主劳动如何共同改写了现代日常建筑的物质面貌。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "建筑史 · 十九世纪巴黎",
+        "zh": "缔造现代巴黎：维克多·巴尔塔的中央市场与都市实践",
+        "title": "Making Modern Paris: Victor Baltard’s Central Markets and the Urban Practice",
+        "author": "Christopher Curtis Mead",
+        "pub_year": 2012,
+        "summary": "以巴黎标志性的铁骨玻璃建筑群“中央市场”为中心，重现第二帝国奥斯曼改造时期建筑师如何协调市政工程、食品流通、公共卫生与现代都市美学。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "建筑史 · 科技与企业设计",
+        "zh": "界面：IBM 与企业设计的转型（1945–1976）",
+        "title": "The Interface: IBM and the Transformation of Corporate Design, 1945–1976",
+        "author": "John Harwood",
+        "pub_year": 2011,
+        "summary": "考察战后 IBM 如何携手埃罗·沙里宁、保罗·兰德与伊姆斯夫妇，将大型计算机外壳、研发园区建筑与企业视觉识别整合为统一的现代“界面”，把抽象计算机器化作可感的空间形象。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "计算机与人工智能",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "建筑史 · 战争与现代主义",
+        "zh": "穿制服的建筑：为第二次世界大战而设计与建造",
+        "title": "Architecture in Uniform: Designing and Building for the Second World War",
+        "author": "Jean-Louis Cohen",
+        "pub_year": 2011,
+        "summary": "全景考察二战期间从大西洋壁垒掩体、伪装工厂、预制军营到广岛废墟与战后规划的建筑动员，说明总体战不仅摧毁城市，也成为现代主义建筑技术与工业化建造全面爆发的催化剂。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2012",
+        "topic": "建筑史 · 意大利现代主义",
+        "zh": "谦逊中的骄傲：意大利的现代主义建筑与乡土传统",
+        "title": "Pride in Modesty: Modernist Architecture and the Vernacular Tradition in Italy",
+        "author": "Michelangelo Sabatino",
+        "pub_year": 2010,
+        "summary": "打破“现代主义只崇尚冰冷工业机器”的刻板印象，追踪二十世纪意大利建筑师如何发掘地中海乡村农舍与无名民居的空间智慧，在民族认同与现代抽象形式之间走出独特道路。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2011",
+        "topic": "建筑史 · 阿尔瓦·阿尔托",
+        "zh": "阿尔瓦·阿尔托：建筑、现代性与地缘政治",
+        "title": "Alvar Aalto: Architecture, Modernity, and Geopolitics",
+        "author": "Eeva-Liisa Pelkonen",
+        "pub_year": 2009,
+        "summary": "把芬兰现代建筑大师阿尔托放回冷战夹缝与北欧现代国家建构的地缘政治语境中，解析他的有机木构与公共建筑如何成为芬兰向世界展示文化自主性的视觉外交语言。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "建筑史 · 米开朗基罗与素描",
+        "zh": "米开朗基罗、素描与建筑的发明",
+        "title": "Michelangelo, Drawing, and the Invention of Architecture",
+        "author": "Cammy Brothers",
+        "pub_year": 2008,
+        "summary": "从米开朗基罗流传下来的建筑草图与人体素描入手，揭示这位雕塑家如何在纸面上通过不断重叠、涂改与肢体类比突破古典柱式规范，真正“发明”了文艺复兴盛期的动态建筑语言。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2009",
+        "topic": "建筑史 · 景观与青少年",
+        "zh": "人造荒野：美国夏令营与青少年的塑造（1890–1960）",
+        "title": "A Manufactured Wilderness: Summer Camps and the Shaping of American Youth, 1890–1960",
+        "author": "Abigail A. Van Slyck",
+        "pub_year": 2006,
+        "summary": "把木屋、食堂、篝火场与湖畔营地作为严肃建筑史对象，考察现代美国如何精心设计一片“安全的人造荒野”，借空间布局与自然体验塑造不同性别和阶层青少年的品格。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2008",
+        "topic": "建筑史 · 早期美国建筑",
+        "zh": "本杰明·亨利·拉特罗布的住宅建筑",
+        "title": "The Domestic Architecture of Benjamin Henry Latrobe",
+        "author": "Michael W. Fazio & Patrick A. Snadon",
+        "pub_year": 2006,
+        "summary": "全面重建“美国职业建筑师之父”拉特罗布的私人住宅作品，通过大量复原图与档案解析他如何把欧洲新古典主义空间流动性与早期美利坚共和理想转化为新型现代宅邸。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2007",
+        "topic": "建筑史 · 郊区与居住文化",
+        "zh": "建筑与郊区：从英式别墅到美国梦之家（1690–2000）",
+        "title": "Architecture and Suburbia: From English Villa to American Dream House, 1690–2000",
+        "author": "John Archer",
+        "pub_year": 2005,
+        "summary": "跨越三百年大西洋两岸居住史，追踪从十八世纪英国乡村别墅到战后美国独栋郊区住宅的演变，剖析个人主义、家庭私密性与阶层区隔如何被固化进现代居住空间形态。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2006",
+        "topic": "建筑史 · 自然与景观工程",
+        "zh": "建筑与自然：创造美国景观",
+        "title": "Architecture and Nature: Creating the American Landscape",
+        "author": "Christine Macy & Sarah Bonnemaison",
+        "pub_year": 2003,
+        "summary": "通过国家公园木屋、田纳西河谷水坝、世界博览会展馆与巴克敏斯特·富勒测地线穹顶等案例，考察建筑与工程如何在不同历史阶段替美国社会重新定义“自然”的形象。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2005",
+        "topic": "建筑史 · 近代日本住宅",
+        "zh": "近代日本的房屋与家：建筑、居家空间与市民文化（1880–1930）",
+        "title": "House and Home in Modern Japan: Architecture, Domestic Space, and Bourgeois Culture, 1880–1930",
+        "author": "Jordan Sand",
+        "pub_year": 2003,
+        "summary": "追踪明治至昭和初期日本中产家庭如何从传统町家走向融合洋室与和室的“文化住宅”，展示居家平面布局、家具与家政话语如何参与塑造近代日本的现代家庭观念。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2004",
+        "topic": "建筑史 · 摩天楼竞赛",
+        "zh": "芝加哥论坛报大厦竞赛：建筑、商业与现代大众文化",
+        "title": "The Chicago Tribune Tower Competition: Skyscraper Design and Cultural Change in the 1920s",
+        "author": "Katherine Solomonson",
+        "pub_year": 2001,
+        "summary": "重访 1922 年吸引全球两百余份方案的芝加哥论坛报大厦国际设计竞赛，剖析哥特摩天楼与先锋现代主义方案之争如何折射出大众媒体、商业广告与现代都市天际线的文化转型。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2003",
+        "topic": "建筑史 · 芝加哥学派",
+        "zh": "芝加哥礼堂大厦：阿德勒与沙利文的建筑与城市",
+        "title": "The Chicago Auditorium Building: Adler and Sullivan’s Architecture and the City",
+        "author": "Joseph M. Siry",
+        "pub_year": 2002,
+        "summary": "对芝加哥学派里程碑建筑进行全景解剖，将声学工程、结构力学、装饰美学与十九世纪末芝加哥的劳资冲突及市民文化并置，呈现一座建筑如何凝聚整座城市的野心与张力。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2002",
+        "topic": "建筑史 · 土耳其现代主义",
+        "zh": "现代主义与国家建构：共和国早期的土耳其建筑文化",
+        "title": "Modernism and Nation Building: Turkish Architectural Culture in the Early Republic",
+        "author": "Sibel Bozdoğan",
+        "pub_year": 2001,
+        "summary": "研究凯末尔建立世俗共和国后的安卡拉首都建设与现代主义住宅，剖析“新建筑”如何在非西方民族国家里既充当现代化与西化的视觉宣言，又不断遭遇本土认同的协商。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2002",
+        "topic": "建筑史 · 包豪斯与现代主义",
+        "zh": "建筑师马塞尔·布劳耶",
+        "title": "Marcel Breuer, Architect: The Career and the Buildings",
+        "author": "Isabelle Hyman",
+        "pub_year": 2001,
+        "summary": "系统评述从包豪斯钢管椅名扬天下到移居美国后以粗野主义混凝土公共建筑著称的布劳耶一生作品，完整勾勒现代主义从欧洲前卫实验走向战后全球主流建筑的轨迹。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2001",
+        "topic": "建筑史 · 红色维也纳",
+        "zh": "红色维也纳的建筑（1919–1934）",
+        "title": "The Architecture of Red Vienna, 1919–1934",
+        "author": "Eve Blau",
+        "pub_year": 1999,
+        "summary": "聚焦两次大战之间维也纳社会民主党市政府建造的四百余处大型工人公租房社区（如卡尔·马克思大院），展现建筑师如何把公共庭院、托儿所、图书馆与现代居住理想结合成前所未有的都市实验。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2000",
+        "topic": "建筑史 · 文艺复兴建筑理论",
+        "zh": "文艺复兴时期的建筑论著",
+        "title": "The Architectural Treatise in the Renaissance: Architectural Invention, Ornament, and Literary Culture",
+        "author": "Alina A. Payne",
+        "pub_year": 1999,
+        "summary": "深入解读阿尔伯蒂、塞利奥、帕拉第奥等文艺复兴建筑论著，指出这些文本并非呆板的柱式比例手册，而是借修辞学与模仿理论为建筑师争取“创造性发明”合法性的思想战场。",
+        "award_url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "美学"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "阿尔弗雷德·H·巴尔奖",
+    "en": "Alfred H. Barr Jr. Award · College Art Association (CAA)",
+    "desc": "美国大学艺术协会（CAA）1980 年设立，莫雷艺术史图书奖的姊妹奖，表彰英语世界最具学术深度的博物馆馆藏与大型艺术史展览研究图录。本批完整收录 2000–2026 年官方主奖得主（含 2021 年并列获奖）。",
+    "url": "https://www.collegeart.org/programs/awards/barr",
+    "tier": "T2",
+    "books": [
+      {
+        "year": "2026",
+        "topic": "艺术史 · 现代主义与设计",
+        "zh": "索尼娅·德劳内：活着的艺术",
+        "title": "Sonia Delaunay: Living Art",
+        "author": "Waleria Dorogova & Laura Microulis 编",
+        "pub_year": 2024,
+        "summary": "跳出纯架上绘画框架，全面考察德劳内横跨色彩抽象绘画、纺织面料、时装、书籍装帧与剧场舞台的跨媒介实践，展示前卫艺术如何试图彻底渗入现代日常生活。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2025",
+        "topic": "艺术史 · 十九世纪雕塑",
+        "zh": "卡米耶·克洛岱尔",
+        "title": "Camille Claudel",
+        "author": "Emerson Bowyer & Anne-Lise Desmas 编",
+        "pub_year": 2023,
+        "summary": "依托盖蒂博物馆与芝加哥艺术博物馆大型回顾展，摆脱“罗丹情人与悲剧传记”的陈旧叙事，从青铜铸造工艺、缟玛瑙材质与空间叙事出发重新确立克洛岱尔作为独立现代雕塑大师的地位。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "性别研究"
+        ]
+      },
+      {
+        "year": "2024",
+        "topic": "艺术史 · 古代美洲艺术",
+        "zh": "诸神的生命：玛雅艺术中的神性",
+        "title": "Lives of the Gods: Divinity in Maya Art",
+        "author": "Oswaldo Chinchilla Mazariegos, James A. Doyle & Joanne Pillsbury 编",
+        "pub_year": 2022,
+        "summary": "大都会艺术博物馆重磅研究图录，结合最新玛雅象形文字破译成果与玉器、彩陶、石碑实物，呈现古典玛雅艺术如何将神祇描绘为会诞生、衰老、死亡并重生的生命存在。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2023",
+        "topic": "艺术史 · 原住民宇宙观",
+        "zh": "掌中宇宙：古代哥伦比亚原住民的思想与华彩",
+        "title": "The Portable Universe / El universo en tus manos: Thought and Splendor of Indigenous Colombia",
+        "author": "Julia Burtenshaw, Héctor García Botero, Diana Magaloni & María Alicia Uribe Villegas",
+        "pub_year": 2022,
+        "summary": "由博物馆学者与哥伦比亚当代原住民社群合作编撰，把黄金、陶器与石雕从“前哥伦布珍宝”的殖民陈列视角中解放出来，置回平衡人与自然关系的活态宇宙观中加以理解。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "人类学"
+        ]
+      },
+      {
+        "year": "2022",
+        "topic": "艺术史 · 美国视觉文化",
+        "zh": "超自然美国：美国艺术中的灵异现象",
+        "title": "Supernatural America: The Paranormal in American Art",
+        "author": "Robert Cozzolino 编",
+        "pub_year": 2021,
+        "summary": "从十九世纪招魂摄影、通灵绘画一路写到当代装置艺术，追踪幽灵、心灵感应与未知存在如何在美国艺术史中折射战争创伤、种族暴力与现代科技引发的感知焦虑。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "艺术史 · 摄影与媒介",
+        "zh": "《生活》杂志与摄影的力量",
+        "title": "“Life” Magazine and the Power of Photography",
+        "author": "Katherine A. Bussard & Kristen Gresh 编",
+        "pub_year": 2020,
+        "summary": "深入《生活》周刊编辑部档案、接触印相与排版草稿，剖析二十世纪最具影响力的画报如何通过集体编排、图文配比与视觉叙事塑造数百万美国人的国家与世界认知。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2021",
+        "topic": "艺术史 · 版画与政治",
+        "zh": "凯绥·珂勒惠支：版画、工艺与政治",
+        "title": "Käthe Kollwitz: Prints, Process, Politics",
+        "author": "Louis Marchesano 编",
+        "pub_year": 2020,
+        "summary": "依托盖蒂研究所丰富的试印稿与素描收藏，细密追踪珂勒惠支如何在蚀刻、石版与木刻的反复改版中锤炼出震撼人心的反战与底层抗争视觉语言。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2020",
+        "topic": "艺术史 · 生态艺术史",
+        "zh": "自然之国：美国艺术与环境",
+        "title": "Nature’s Nation: American Art and Environment",
+        "author": "Karl Kusserow & Alan C. Braddock",
+        "pub_year": 2019,
+        "summary": "从殖民时期风景画、博物学图谱讲到当代气候危机艺术，开创性地用生态批评视角重写美国艺术史，揭示艺术作品既参与过对荒野的浪漫开发，也不断孕育着环境反思。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "生态人文"
+        ]
+      },
+      {
+        "year": "2019",
+        "topic": "艺术史 · 跨国设计史",
+        "zh": "加州与墨西哥的设计（1915–1985）：转译中的发现",
+        "title": "Design in California and Mexico, 1915–1985: Found in Translation",
+        "author": "Wendy Kaplan",
+        "pub_year": 2017,
+        "summary": "跨越美墨边界追踪七十年间建筑、家具、陶瓷、壁画与平面设计的双向流动，揭示两地现代设计如何在频繁的文化对话与政治张力中彼此激发。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2018",
+        "topic": "艺术史 · 中世纪艺术",
+        "zh": "耶路撒冷（1000–1400）：天下万民",
+        "title": "Jerusalem, 1000–1400: Every People Under Heaven",
+        "author": "Barbara Drake Boehm & Melanie Holcomb",
+        "pub_year": 2016,
+        "summary": "汇聚犹太教、基督教与伊斯兰教中世纪手抄本、马赛克、圣物匣与建筑石雕，展现十字军时代战火之外耶路撒冷极其繁盛的跨宗教艺术交流与共同视觉遗产。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2017",
+        "topic": "艺术史 · 抽象表现主义",
+        "zh": "行进：诺曼·刘易斯的艺术",
+        "title": "Procession: The Art of Norman Lewis",
+        "author": "Ruth Fine",
+        "pub_year": 2015,
+        "summary": "全面重评长期被主流艺术史忽视的非裔抽象表现主义先驱诺曼·刘易斯，阐明他如何在抽象笔触、爵士节奏与民权运动关怀之间建立起既高度形式化又具政治穿透力的绘画语汇。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2016",
+        "topic": "艺术史 · 魏玛德国艺术",
+        "zh": "新客观主义：魏玛共和国时期的德国现代艺术（1919–1933）",
+        "title": "New Objectivity: Modern German Art in the Weimar Republic, 1919–1933",
+        "author": "Stephanie Barron & Sabine Eckmann",
+        "pub_year": 2015,
+        "summary": "将奥托·迪克斯、乔治·格罗茨、奥古斯特·桑德的绘画与摄影并置呈现，剖析一战后德国艺术家如何用冷峻、锐利近乎手术刀般的写实目光直面魏玛社会的繁华、危机与异化。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2015",
+        "topic": "艺术史 · 十八世纪英国设计",
+        "zh": "威廉·肯特：设计乔治时代不列颠",
+        "title": "William Kent: Designing Georgian Britain",
+        "author": "Susan Weber 编",
+        "pub_year": 2013,
+        "summary": "全方位研究十八世纪英国全能设计师威廉·肯特在帕拉第奥式建筑、自然风景园林、宫廷家具与银器上的跨界成就，重建早期现代英国“总体设计”视觉体系的形成过程。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2014",
+        "topic": "艺术史 · 战争摄影",
+        "zh": "摄影与美国内战",
+        "title": "Photography and the American Civil War",
+        "author": "Jeff L. Rosenheim",
+        "pub_year": 2013,
+        "summary": "从战场尸体湿版照片、士兵随身肖像名片到医学伤残档案与废奴宣传，揭示摄影这项新媒介如何首次把工业化战争的残酷现实即时带入千家万户并改写公众对死亡的感知。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2013",
+        "topic": "艺术史 · 大地艺术",
+        "zh": "天涯海角：1974 年之前的大地艺术",
+        "title": "Ends of the Earth: Land Art to 1974",
+        "author": "Philipp Kaiser & Miwon Kwon 编",
+        "pub_year": 2012,
+        "summary": "把大地艺术放回全球视野与当代媒介语境重审，不再仅仅看作美国西部荒漠里的巨型土方雕塑，而是同时考察摄影、电影、地图、航拍与全球生态意识如何共同构成大地艺术本身。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "生态人文",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2012",
+        "topic": "艺术史 · 北方文艺复兴",
+        "zh": "人、神话与感官欢愉：扬·戈萨尔特的文艺复兴全集",
+        "title": "Man, Myth, and Sensual Pleasures: Jan Gossart’s Renaissance, the Complete Works",
+        "author": "Maryan W. Ainsworth 编",
+        "pub_year": 2010,
+        "summary": "借助红外反射成像与颜料科技分析，全面整理十六世纪尼德兰大师戈萨尔特的油画与版画，揭示他如何将意大利古典裸体神话与北方极致细密的物质质感熔于一炉。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2011",
+        "topic": "艺术史 · 南亚纺织艺术",
+        "zh": "坎塔：孟加拉的刺绣织被",
+        "title": "Kantha: The Embroidered Quilts of Bengal",
+        "author": "Darielle Mason 编",
+        "pub_year": 2009,
+        "summary": "系统研究孟加拉女性利用旧纱丽层叠缝制的坎塔刺绣织被，解析其中反复出现的莲花曼荼罗、神话人物与日常叙事图景，为长期被归为“民间工艺”的女性纺织传统确立艺术史坐标。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "性别研究"
+        ]
+      },
+      {
+        "year": "2010",
+        "topic": "艺术史 · 印度宫廷绘画",
+        "zh": "园林与宇宙：焦特布尔的皇家绘画",
+        "title": "Gardens and Cosmos: The Royal Paintings of Jodhpur",
+        "author": "Debra Diamond, Catherine Glynn & Karni Singh Jasol",
+        "pub_year": 2008,
+        "summary": "首次系统公开拉贾斯坦焦特布尔王室珍藏的巨幅细密画，将尘世园林享乐与印度教宇宙创世哲学同置画卷，展现十七至十九世纪印度宫廷绘画惊人的构图革新与精神深度。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2009",
+        "topic": "艺术史 · 大西洋奴隶制与艺术",
+        "zh": "牙买加的艺术与解放：艾萨克·门德斯·贝利萨里奥及其世界",
+        "title": "Art and Emancipation in Jamaica: Isaac Mendes Belisario and His Worlds",
+        "author": "Tim Barringer, Gillian Forrester & Barbaro Martinez-Ruiz 编",
+        "pub_year": 2007,
+        "summary": "以 1830 年代牙买加废奴前夕画家贝利萨里奥的石版画系列为中心，交织种植园风景画、非裔节庆面具表演与大英帝国档案，呈现视觉艺术在奴隶解放历史关口的复杂政治作用。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2008",
+        "topic": "艺术史 · 日常摄影史",
+        "zh": "美国快照的艺术（1888–1978）",
+        "title": "The Art of the American Snapshot, 1888–1978: From the Collection of Robert E. Jackson",
+        "author": "Sarah Greenough & Diane Waggoner",
+        "pub_year": 2007,
+        "summary": "从柯达手持相机问世一路追踪到彩色胶片普及，认真审视普通人镜头下偶然、幽默甚至构图失误的家庭快照，说明非职业大众摄影如何反向启发并重塑了二十世纪艺术摄影美学。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "媒介学"
+        ]
+      },
+      {
+        "year": "2007",
+        "topic": "艺术史 · 美国绘画馆藏",
+        "zh": "布鲁克林博物馆藏美国绘画：1876 年前出生的艺术家",
+        "title": "American Paintings in the Brooklyn Museum: Artists Born by 1876",
+        "author": "Teresa A. Carbone, Barbara Dayer Gallati & Linda S. Ferber",
+        "pub_year": 2006,
+        "summary": "历时多年编纂的典范式博物馆学术馆藏全录，详尽考证数百幅十八至十九世纪美国肖像、风景与风俗画的流传脉络、物质技术与社会文化语境。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2006",
+        "topic": "艺术史 · 安第斯殖民艺术",
+        "zh": "殖民时期的安第斯：挂毯与银器（1530–1830）",
+        "title": "The Colonial Andes: Tapestries and Silverwork, 1530–1830",
+        "author": "Elena Phipps, Johanna Hecht & Cristina Esteras Martín 编",
+        "pub_year": 2004,
+        "summary": "聚焦西班牙殖民统治下秘鲁与玻利维亚的安第斯织造挂毯与银矿礼器，揭示印加传统织艺与欧洲巴洛克纹样在跨洋贸易与殖民宗教环境中碰撞出的混融视觉语言。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2005",
+        "topic": "艺术史 · 晚期拜占庭",
+        "zh": "拜占庭：信仰与权力（1261–1557）",
+        "title": "Byzantium: Faith and Power (1261–1557)",
+        "author": "Helen C. Evans 编",
+        "pub_year": 2004,
+        "summary": "打破“拜占庭晚期仅剩衰微余晖”的偏见，汇集圣像画、金丝刺绣、手抄本与礼器，呈现帝国最后两百年及陷落后拜占庭艺术如何持续深刻影响意大利文艺复兴与东欧及地中海世界。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2004",
+        "topic": "艺术史 · 蒙古帝国与伊斯兰艺术",
+        "zh": "成吉思汗的遗产：西亚宫廷艺术与文化（1256–1353）",
+        "title": "The Legacy of Genghis Khan: Courtly Art and Culture in Western Asia, 1256–1353",
+        "author": "Linda Komaroff & Stefano Carboni 编",
+        "pub_year": 2002,
+        "summary": "聚焦伊尔汗国治下的波斯细密画、建筑彩陶、织锦与金属工艺，展示蒙古帝国打通欧亚大陆之后，中国山水画笔法、龙凤纹样与伊朗伊斯兰艺术传统如何融合并催生波斯艺术黄金时代。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": false,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2003",
+        "topic": "艺术史 · 文艺复兴挂毯",
+        "zh": "文艺复兴时期的挂毯：艺术与辉煌",
+        "title": "Tapestry in the Renaissance: Art and Magnificence",
+        "author": "Thomas P. Campbell",
+        "pub_year": 2002,
+        "summary": "纠正后世过度偏重油画与雕塑的艺术史失衡，还原十五至十六世纪欧洲王室重金委任拉斐尔等大师绘制画稿、以金银丝织就的巨幅挂毯为何才是当时最昂贵、最具政治威仪的巅峰艺术媒介。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2002",
+        "topic": "艺术史 · 道教艺术",
+        "zh": "道教与中国艺术",
+        "title": "Taoism and the Arts of China",
+        "author": "Stephen Little",
+        "pub_year": 2000,
+        "summary": "西方博物馆界首次大规模系统梳理道教视觉文化之作，串联神仙造像、仪式法衣、山水画、符箓版画与内丹图谱，展现道教宇宙观与养生哲学如何深层滋养中国艺术传统。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      },
+      {
+        "year": "2001",
+        "topic": "艺术史 · 现代主义绘画",
+        "zh": "马蒂斯与毕加索",
+        "title": "Matisse and Picasso",
+        "author": "Yve-Alain Bois",
+        "pub_year": 1998,
+        "summary": "艺术史家伊夫–阿兰·博瓦以极为敏锐的形式分析重读二十世纪现代主义最著名的艺术双雄，追踪马蒂斯与毕加索长达半个世纪既相互竞逐又彼此偷师的绘画对话。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史",
+          "美学"
+        ]
+      },
+      {
+        "year": "2000",
+        "topic": "艺术史 · 杰克逊·波洛克",
+        "zh": "杰克逊·波洛克：新路径",
+        "title": "Jackson Pollock: New Approaches",
+        "author": "Kirk Varnedoe & Pepe Karmel 编",
+        "pub_year": 1999,
+        "summary": "配合纽约现代艺术博物馆波洛克世纪回顾展推出的核心研究文集，集结 T. J. 克拉克、罗莎琳·克劳斯等名家，从滴画技术细节、冷战意识形态到照片媒介传播全面刷新对波洛克的理解。",
+        "award_url": "https://www.collegeart.org/programs/awards/barr",
+        "classic": true,
+        "fields": [
+          "艺术",
+          "艺术史"
+        ]
+      }
+    ]
+  }
+]
