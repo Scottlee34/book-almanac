@@ -845,7 +845,7 @@
         "author": "David Singerman",
         "pub_year": 2025,
         "summary": "追踪十九至二十世纪初大西洋糖业与化学分析技术的纠缠，说明旋光仪、纯度分级与海关化验如何把原本形态各异的蔗糖改造成全球标准化大宗商品，同时加深了殖民种植园的权力不平等。",
-        "award_url": "https://bshs.org.uk/pickstone-prize-2026-shortlist/",
+        "award_url": "https://bshs.org.uk/president-letter-chiara-ambrosio/",
         "classic": false,
         "fields": [
           "科学哲学"
@@ -1466,10 +1466,26 @@
   {
     "name": "爱丽丝·戴维斯·希区柯克图书奖",
     "en": "Alice Davis Hitchcock Book Award · Society of Architectural Historians (SAH)",
-    "desc": "美国建筑史学会（SAH）1949 年创立，英语世界建筑史领域最高学术图书奖。本批完整收录 2000–2025 年官方正式得主（含 2002、2015、2018 年并列获奖，不含荣誉提及）。",
+    "desc": "美国建筑史学会（SAH）1949 年创立，英语世界建筑史领域最高学术图书奖。本批完整收录 2000–2026 年官方正式得主（含 2002、2015、2018 年并列获奖，不含荣誉提及）。",
     "url": "https://sah.org/programs/sah-awards/publication-awards/publication-awards-past-winners/",
     "tier": "T1",
     "books": [
+      {
+        "year": "2026",
+        "topic": "建筑史 · 迁徙与人道主义安置",
+        "zh": "迁徙的建筑：达达阿布难民营与人道主义安置",
+        "title": "Architecture of Migration: The Dadaab Refugee Camps and Humanitarian Settlement",
+        "author": "Anooradha Iyer Siddiqi",
+        "pub_year": 2023,
+        "summary": "通过肯尼亚达达阿布难民营的建筑、物质生活和规划档案，追问谁参与建造人道主义安置空间，以及为何这段建筑史长期不易被看见。",
+        "book_url": "https://www.dukeupress.edu/architecture-of-migration",
+        "award_url": "https://sah.org/2026/04/16/society-of-architectural-historians-announces-winners-of-2026-publication-awards-and-film-and-video-award/",
+        "classic": false,
+        "fields": [
+          "艺术史",
+          "人类学"
+        ]
+      },
       {
         "year": "2025",
         "topic": "建筑史 · 殖民空间",

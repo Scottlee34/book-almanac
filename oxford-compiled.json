@@ -543,6 +543,38 @@
       "Colleen Taylor",
       "137–156",
       "https://doi.org/10.1093/ywcct/mbaf002"
+    ],
+    "706": [
+      "2026",
+      34,
+      "Digital Humanities",
+      "Caroline Fish and Spencer Dean Stewart",
+      "38–57",
+      "https://doi.org/10.1093/ywcct/mbag006"
+    ],
+    "716": [
+      "2026",
+      34,
+      "Popular Culture",
+      "Rukmini Pande",
+      "211–229",
+      "https://doi.org/10.1093/ywcct/mbag016"
+    ],
+    "713": [
+      "2026",
+      34,
+      "Postcolonial Theory",
+      "Siddharth Soni and Avani Tandon Vieira",
+      "230–254",
+      "https://doi.org/10.1093/ywcct/mbag013"
+    ],
+    "714": [
+      "2026",
+      34,
+      "Theatre and Performance",
+      "Pravina Cooper",
+      "314–337",
+      "https://doi.org/10.1093/ywcct/mbag014"
     ]
   },
   "rows": [
@@ -10047,6 +10079,132 @@
       {
         "619": "正文提及"
       }
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "重访战后：一部全球艺术史",
+      "Postwar Revisited: A Global Art History",
+      "Okwui Enwezor and Atreyee Gupta (eds.)",
+      "用跨地区的艺术实践重新划定“战后艺术”的地理与时间范围。",
+      "",
+      "https://www.dukeupress.edu/postwar-revisited",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "艺术史"
+      ]
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "不结盟：印度的艺术、去殖民化与第三世界计划",
+      "Non-Aligned: Art, Decolonization, and the Third World Project in India",
+      "Atreyee Gupta",
+      "以印度的展览与艺术网络为线索，讨论不结盟的政治理想怎样进入艺术实践。",
+      "",
+      "https://yalebooks.yale.edu/book/9780300280883/non-aligned/",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "艺术史"
+      ]
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "文选第一卷：迈向新的非洲艺术话语",
+      "Selected Writings, Volume 1: Toward a New African Art Discourse",
+      "Okwui Enwezor",
+      "收入恩维佐关于非洲艺术、摄影与批评的文章。",
+      "",
+      "https://dukeupress.edu/selected-writings-volume-1",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "艺术史"
+      ]
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "文选第二卷：策展与后殖民处境",
+      "Selected Writings, Volume 2: Curating the Postcolonial Condition",
+      "Okwui Enwezor",
+      "收入恩维佐围绕策展实践与后殖民处境所写的文章。",
+      "",
+      "https://dukeupress.edu/selected-writings-volume-2",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "艺术史"
+      ]
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "言语行动",
+      "Speech Acts",
+      "Geeta Kapur",
+      "印度批评家卡普尔借讲演、访谈和论文，反思现代性、全球南方以及批评家的发言位置。",
+      "",
+      "https://cup.columbia.edu/book/speech-acts/9788195639274/",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "艺术史"
+      ]
+    ],
+    [
+      "2026",
+      12,
+      0,
+      "后殖民理论",
+      "普遍性与翻译：哲学与政治中的斗争场所",
+      "Universality and Translation: Sites of Struggle in Philosophy and Politics",
+      "Gavin Arnall and Katie Chenoweth (eds.)",
+      "比较不同哲学与政治传统中翻译如何形成、质疑或重划所谓普遍的界限。",
+      "",
+      "https://fordhampress.com/universality-and-translation-hb-9781531508562.html",
+      "https://doi.org/10.1093/ywcct/mbag013",
+      0,
+      [
+        713
+      ],
+      [
+        "批评与文化理论",
+        "哲学"
+      ]
     ]
   ]
 }
