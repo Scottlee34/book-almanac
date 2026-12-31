@@ -28533,7 +28533,7 @@
         "source": "Universa",
         "year": 2024,
         "url": "https://universa.padovauniversitypress.it/2024/2/16",
-        "relation": "mentioned"
+        "relation": "body"
       }
     ]
   },
@@ -45830,50 +45830,6 @@
     ]
   },
   {
-    "topic": "数学 · 科学哲学",
-    "zh": "数学与科学表征",
-    "title": "Mathematics and Scientific Representation",
-    "author": "Christopher Pincock",
-    "pub_year": 2012,
-    "summary": "探讨数学结构如何使科学模型能够表征经验世界，以及这种表征为科学解释提供什么资源。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199757107.001.0001",
-    "fields": [
-      "数学",
-      "科学哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae007",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "数学 · 哲学",
-    "zh": "数学哲学：结构与本体论",
-    "title": "Philosophy of Mathematics: Structure and Ontology",
-    "author": "Stewart Shapiro",
-    "pub_year": 1997,
-    "summary": "以结构主义说明数学对象的地位：数的身份如何取决于它在一个结构中所处的位置。",
-    "book_url": "https://doi.org/10.1093/0195139305.001.0001",
-    "fields": [
-      "数学",
-      "哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae007",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "法语 · 数学哲学史",
     "zh": "数学哲学的诸阶段",
     "title": "Les étapes de la philosophie mathématique",
@@ -45997,71 +45953,6 @@
     ]
   },
   {
-    "topic": "逻辑学 · 分析哲学",
-    "zh": "逻辑多元论",
-    "title": "Logical Pluralism",
-    "author": "Jc Beall, Greg Restall",
-    "pub_year": 2006,
-    "summary": "为多种后承关系能够同时正确的观点辩护，检验形式逻辑中「有效」一词所容许的不同解释。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199288403.001.0001",
-    "fields": [
-      "逻辑学",
-      "分析哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae014",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "逻辑学 · 分析哲学",
-    "zh": "逻辑后承的概念",
-    "title": "The Concept of Logical Consequence",
-    "author": "John Etchemendy",
-    "pub_year": 1990,
-    "summary": "检验模型论刻画与逻辑必然性之间的差异，追问塔尔斯基式定义是否真正捕捉了后承。",
-    "fields": [
-      "逻辑学",
-      "分析哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae014",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "逻辑学 · 分析哲学",
-    "zh": "逻辑哲学",
-    "title": "Philosophy of Logic",
-    "author": "W. V. Quine",
-    "pub_year": 1970,
-    "summary": "考察逻辑真理、语法和推理规则的关系，并讨论所谓不同逻辑是否总是在回答同一个问题。",
-    "book_url": "https://doi.org/10.2307/j.ctvk12scx",
-    "fields": [
-      "逻辑学",
-      "分析哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae014",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "逻辑学 · 数学",
     "zh": "逻辑的多样性",
     "title": "Varieties of Logic",
@@ -46093,50 +45984,6 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/logical-pluralism-and-logical-consequence/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "逻辑学 · 分析哲学",
-    "zh": "认识的摩擦：论知识、真理与逻辑",
-    "title": "Epistemic Friction: An Essay on Knowledge, Truth, and Logic",
-    "author": "Gila Sher",
-    "pub_year": 2016,
-    "summary": "追问知识和逻辑怎样在面对世界时受到约束，并考察这种约束与真理之间的联系。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780198768685.001.0001",
-    "fields": [
-      "逻辑学",
-      "分析哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae014",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "科学哲学 · 物理",
-    "zh": "万物皆须去：自然化的形而上学",
-    "title": "Every Thing Must Go: Metaphysics Naturalized",
-    "author": "James Ladyman, Don Ross, with David Spurrett and John Collier",
-    "pub_year": 2007,
-    "summary": "以成熟科学而非纯粹直觉裁定形而上学承诺，讨论物理结构以及不同尺度上的实体应如何理解。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199276196.001.0001",
-    "fields": [
-      "科学哲学",
-      "物理"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of Science",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/psa.2023.70",
         "relation": "bibliography"
       }
     ]
@@ -47423,137 +47270,6 @@
     ]
   },
   {
-    "topic": "数学 · 人类学",
-    "zh": "数与人的形成：计数与人类文化的历程",
-    "title": "Numbers and the Making of Us: Counting and the Course of Human Cultures",
-    "author": "Caleb Everett",
-    "pub_year": 2017,
-    "summary": "借不同社会的计数实践说明数字工具如何扩展人们处理数量和建立制度的能力。",
-    "book_url": "https://doi.org/10.4159/9780674979185",
-    "fields": [
-      "数学",
-      "人类学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-024-09997-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "人类学 · 心灵哲学",
-    "zh": "物如何塑造心灵：物质介入理论",
-    "title": "How Things Shape the Mind: A Theory of Material Engagement",
-    "author": "Lambros Malafouris",
-    "pub_year": 2013,
-    "summary": "以工具和人工制品为线索，论证思考并非始终先在头脑中完成、随后才作用于物质。",
-    "book_url": "https://doi.org/10.7551/mitpress/9476.001.0001",
-    "fields": [
-      "人类学",
-      "心灵哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-024-09997-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "数学 · 心灵哲学",
-    "zh": "作为交流的思维：人的发展、话语的成长与数学化",
-    "title": "Thinking as Communicating: Human Development, the Growth of Discourses, and Mathematizing",
-    "author": "Anna Sfard",
-    "pub_year": 2008,
-    "summary": "把学习数学当作参与并改变特定话语实践的过程，讨论这种进路如何重新描述思考与发展。",
-    "book_url": "https://doi.org/10.1017/CBO9780511499944",
-    "fields": [
-      "数学",
-      "心灵哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-024-09997-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "数学 · 心灵哲学",
-    "zh": "数、语言与人类心灵",
-    "title": "Numbers, Language, and the Human Mind",
-    "author": "Heike Wiese",
-    "pub_year": 2003,
-    "summary": "分析数字表达怎样进入自然语言，比较语言结构、数量认知与形式数系统之间的关系。",
-    "book_url": "https://doi.org/10.1017/CBO9780511486562",
-    "fields": [
-      "数学",
-      "心灵哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-024-09997-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 批评与文化理论",
-    "zh": "倦怠社会",
-    "title": "The Burnout Society",
-    "author": "Byung-Chul Han",
-    "pub_year": 2015,
-    "summary": "把耗竭同不断要求自我提升的社会制度联系起来，讨论压力怎样以主动追求绩效的面貌出现；此处为英译本。",
-    "fields": [
-      "哲学",
-      "批评与文化理论"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-022-09849-z",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "精神分析 · 心灵哲学",
-    "zh": "精神分析中的关系概念：一种整合",
-    "title": "Relational Concepts in Psychoanalysis: An Integration",
-    "author": "Stephen A. Mitchell",
-    "pub_year": 1988,
-    "summary": "以人与他人的关系重组精神分析中的若干理论，比较关系进路与以驱力为中心的解释。",
-    "book_url": "https://doi.org/10.4159/9780674041158",
-    "fields": [
-      "精神分析",
-      "心灵哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Phenomenology and the Cognitive Sciences",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11097-021-09797-0",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "哲学",
     "zh": "反对民主",
     "title": "Against Democracy",
@@ -47585,27 +47301,6 @@
         "year": 2025,
         "url": "https://doi.org/10.1017/s0031819125101113",
         "relation": "mentioned"
-      }
-    ]
-  },
-  {
-    "topic": "哲学",
-    "zh": "平等的构成：民主权威及其界限",
-    "title": "The Constitution of Equality: Democratic Authority and Its Limits",
-    "author": "Thomas Christiano",
-    "pub_year": 2008,
-    "summary": "以政治平等解释民主程序何以产生正当权威，同时追问这种权威不能越过哪些界限。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780198297475.001.0001",
-    "fields": [
-      "哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11158-024-09680-0",
-        "relation": "bibliography"
       }
     ]
   },
@@ -47649,72 +47344,6 @@
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/do-numbers-exist-a-debate-about-abstract-objects/",
         "relation": "body"
-      }
-    ]
-  },
-  {
-    "topic": "数学 · 科学哲学",
-    "zh": "数学与实在",
-    "title": "Mathematics and Reality",
-    "author": "Mary Leng",
-    "pub_year": 2010,
-    "summary": "从科学如何使用数学切入，考察成功应用数学是否要求相信抽象对象真实存在。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199280797.001.0001",
-    "fields": [
-      "数学",
-      "科学哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae003",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "分析哲学 · 逻辑学",
-    "zh": "类型与个例：论抽象对象",
-    "title": "Types and Tokens: On Abstract Objects",
-    "author": "Linda Wetzel",
-    "pub_year": 2009,
-    "summary": "借同一词语的不同书写、同一作品的不同实例等情形，检验是否应承认类型这类抽象对象。",
-    "book_url": "https://doi.org/10.7551/mitpress/9780262013017.001.0001",
-    "fields": [
-      "分析哲学",
-      "逻辑学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae003",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "物理 · 科学哲学",
-    "zh": "比特串物理学：自然哲学的有限离散进路",
-    "title": "Bit-String Physics: A Finite and Discrete Approach to Natural Philosophy",
-    "author": "H. Pierre Noyes",
-    "pub_year": 2001,
-    "summary": "探索从有限离散构造出发描述物理世界的方案，作为对连续数学在物理学中地位的另一种理解。",
-    "book_url": "https://doi.org/10.1142/4692",
-    "fields": [
-      "物理",
-      "科学哲学"
-    ],
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/philmat/nkae006",
-        "relation": "bibliography"
       }
     ]
   },
@@ -53903,7 +53532,7 @@
     "author": "John Earman",
     "pub_year": 1995,
     "summary": "奇点究竟是时空的边界，还是理论本身失效的迹象？厄尔曼把奇点定理、宇宙监督猜想与时间旅行放在同一套概念分析中。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/49463",
     "fields": [
       "物理",
@@ -53916,7 +53545,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/smeenk-on-belot/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -53952,7 +53581,7 @@
     "author": "John Earman, Clark Glymour & John Stachel (eds.)",
     "pub_year": 1977,
     "summary": "这部文集从相对论中的观测限制入手，探讨什么证据能区分具有不同结构的时空，以及理论如何给时空结构以物理意义。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。评中引两篇不同章节，同一文集只记一次。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。评中引两篇不同章节，同一文集只记一次。",
     "book_url": "https://www.upress.umn.edu/9780816657520/foundations-of-space-time-theories/",
     "fields": [
       "物理",
@@ -53965,7 +53594,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/smeenk-on-belot/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -53976,7 +53605,7 @@
     "author": "Erwin Schrödinger",
     "pub_year": 1956,
     "summary": "薛定谔考察宇宙膨胀在相对论中意味着什么，区分使用不同坐标产生的表述差异与可观察的物理差异。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。评中作1957；法国国家图书馆纸本记录为1956。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。评中作1957；法国国家图书馆纸本记录为1956。",
     "book_url": "https://catalogue.bnf.fr/ark:/12148/cb32618460s",
     "fields": [
       "物理",
@@ -53989,7 +53618,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/smeenk-on-belot/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54073,7 +53702,7 @@
     "author": "Theodore Sider",
     "pub_year": 2011,
     "summary": "对世界的描述不仅要为真，还应尽可能使用与实在结构相应的概念。本书据此重新讨论本体论争论究竟在争什么。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/3171",
     "fields": [
       "分析哲学",
@@ -54093,7 +53722,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/idealism-and-the-harmony-of-thought-and-reality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54104,7 +53733,7 @@
     "author": "Carl F. Craver",
     "pub_year": 2007,
     "summary": "在一个神经科学解释中，分子、细胞与系统层面的结果如何配合？本书用多层机制说明不同研究方法为何能共同解释同一现象。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/2016",
     "fields": [
       "科学哲学",
@@ -54117,7 +53746,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/valde-on-ioannidis-and-psillos/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54128,7 +53757,7 @@
     "author": "Stuart Glennan",
     "pub_year": 2017,
     "summary": "把机制理解为相互作用并产生现象的事物与活动，由此分析科学模型、因果说明以及跨学科解释之间的联系。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/9835",
     "fields": [
       "科学哲学",
@@ -54141,7 +53770,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/valde-on-ioannidis-and-psillos/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54199,7 +53828,7 @@
     "author": "Peter Godfrey-Smith",
     "pub_year": 2009,
     "summary": "从哪些种群能发生自然选择入手，考察复制、遗传和差异繁殖的不同组合，并测试选择概念能否延伸到文化变化。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/4808",
     "fields": [
       "科学哲学"
@@ -54211,7 +53840,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/mayoral-on-haufe/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54245,7 +53874,7 @@
     "author": "Thomas S. Kuhn",
     "pub_year": 1962,
     "summary": "库恩区分以范式为依据的常规解题与改写判断标准的科学革命，并用这一差别解释科学史为何并非单纯的知识累积。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。原评引2012周年版；初版1962。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。原评引2012周年版；初版1962。",
     "book_url": "https://press.uchicago.edu/ucp/books/book/chicago/S/bo13179781.html",
     "fields": [
       "科学哲学",
@@ -54286,7 +53915,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54321,7 +53950,7 @@
     "author": "James M. Joyce",
     "pub_year": 1999,
     "summary": "决策者应看哪个选项是好结果的迹象，还是看行动会造成什么结果？本书用表示定理对照因果决策理论与证据主义的回答。",
-    "note": "本书出现在该书评的参考文献中，不是该篇主要被评的书。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://www.cambridge.org/core/books/foundations-of-causal-decision-theory/068BC033D4D8245FCF607904CC4DB730",
     "fields": [
       "逻辑学",
@@ -54335,7 +53964,7 @@
         "source": "BJPS Review of Books",
         "year": 2024,
         "url": "https://www.thebsps.org/reviewofbooks/pettigrew-on-schurz/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54370,7 +53999,7 @@
     "author": "Christopher S. Hill",
     "pub_year": 1991,
     "summary": "同一类感觉能否就是同一类物理过程？本书针对二元论与功能主义的异议为类型同一理论辩护。",
-    "note": "本书出现在该书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://www.cambridge.org/core/books/sensations/D5627A394EE57E99A70C5E67049005C2",
     "fields": [
       "心灵哲学",
@@ -54383,7 +54012,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2024,
         "url": "https://ndpr.nd.edu/reviews/the-metaphysics-of-sensory-experience/",
-        "relation": "mentioned"
+        "relation": "body"
       }
     ]
   },
@@ -54394,7 +54023,7 @@
     "author": "Mohan Matthen",
     "pub_year": 2005,
     "summary": "通过知觉如何区分事物、引导行动和形成知识，阐明感觉系统表示世界的不同方式。",
-    "note": "本书出现在该书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/2973",
     "fields": [
       "心灵哲学",
@@ -54407,7 +54036,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2024,
         "url": "https://ndpr.nd.edu/reviews/the-metaphysics-of-sensory-experience/",
-        "relation": "mentioned"
+        "relation": "body"
       }
     ]
   },
@@ -54449,7 +54078,7 @@
     "author": "Frederick C. Beiser",
     "pub_year": 2016,
     "summary": "贝泽尔重建叔本华之后围绕人生价值的争论，比较悲观主义的不同论证及其批评者的回答。",
-    "note": "本书出现在该书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/9821",
     "fields": [
       "哲学史",
@@ -54469,7 +54098,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/philosophy-of-life-german-lebensphilosophie-18701920/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -54503,7 +54132,7 @@
     "author": "Zena Hitz",
     "pub_year": 2020,
     "summary": "通过不同处境下的阅读和思考，希茨讨论学习何以本身就值得追求，而不只是职业成功的手段。",
-    "note": "本书出现在该书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://press.princeton.edu/books/hardcover/9780691178714/lost-in-thought",
     "fields": [
       "哲学"
@@ -54515,7 +54144,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2024,
         "url": "https://ndpr.nd.edu/reviews/a-philosopher-looks-at-the-religious-life/",
-        "relation": "mentioned"
+        "relation": "body"
       }
     ]
   },
@@ -54799,134 +54428,6 @@
     ]
   },
   {
-    "topic": "哲学 · 批评与文化理论",
-    "zh": "神圣人：主权权力与赤裸生命",
-    "title": "Homo Sacer: Sovereign Power and Bare Life",
-    "author": "Giorgio Agamben",
-    "pub_year": 1998,
-    "summary": "阿甘本从可以被排除在法律保护之外的生命入手，说明法秩序如何通过规定自身的例外来设立主权。",
-    "note": "该书列于原评参考文献，非该篇主评书。英文译本1998；不同于意大利文原著年份。",
-    "book_url": "https://doi.org/10.1515/9780804764025",
-    "fields": [
-      "哲学",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Political Theory",
-        "year": 2024,
-        "url": "https://doi.org/10.1177/00905917241270137",
-        "relation": "bibliography"
-      },
-      {
-        "kind": "书评",
-        "source": "Criminal Justice Ethics",
-        "year": 2025,
-        "url": "https://doi.org/10.1080/0731129x.2025.2478752",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 性别研究",
-    "zh": "自我改造：福柯、伦理与被规范化的身体",
-    "title": "Self-Transformations: Foucault, Ethics, and Normalized Bodies",
-    "author": "Cressida J. Heyes",
-    "pub_year": 2007,
-    "summary": "身体改造如何既被实践为自由选择，又受到社会规范塑形？海耶斯结合福柯的自我技术与具体实践检验两者的张力。",
-    "note": "该书列于原评参考文献，非该篇主评书。本评2024年先行在线，纸本卷期2025。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780195310535.001.0001",
-    "fields": [
-      "哲学",
-      "性别研究"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Political Theory",
-        "year": 2024,
-        "url": "https://doi.org/10.1177/00905917241277994",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "人类学 · 哲学",
-    "zh": "生物文化的生灵：走向一种新的人类理论",
-    "title": "Biocultural Creatures: Toward a New Theory of the Human",
-    "author": "Samantha Frost",
-    "pub_year": 2016,
-    "summary": "弗罗斯特反对把生物和文化看作彼此独立的影响源，以生物体对物质环境的依赖重新说明人的形成。",
-    "note": "该书列于原评参考文献，非该篇主评书。本评2024年先行在线，纸本卷期2025。",
-    "book_url": "https://doi.org/10.1215/9780822374350",
-    "fields": [
-      "人类学",
-      "哲学",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Political Theory",
-        "year": 2024,
-        "url": "https://doi.org/10.1177/00905917241277994",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "残障研究 · 批评与文化理论",
-    "zh": "致残的权力：衰弱、能力与残障",
-    "title": "The Right to Maim: Debility, Capacity, Disability",
-    "author": "Jasbir K. Puar",
-    "pub_year": 2017,
-    "summary": "普阿尔区分残障身份与广泛生产的身体衰弱，分析身体能力如何成为政治统治和人口分配的对象。",
-    "note": "该书列于原评参考文献，非该篇主评书。本评2024年先行在线，纸本卷期2025。",
-    "book_url": "https://doi.org/10.1215/9780822372530",
-    "fields": [
-      "残障研究",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Political Theory",
-        "year": 2024,
-        "url": "https://doi.org/10.1177/00905917241277994",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 批评与文化理论",
-    "zh": "消解人民：新自由主义的隐形革命",
-    "title": "Undoing the Demos: Neoliberalism’s Stealth Revolution",
-    "author": "Wendy Brown",
-    "pub_year": 2015,
-    "summary": "布朗关注市场化理性如何改变公民对自身的理解：当一切活动都以投资衡量，民主所需要的集体政治能力会发生什么变化？",
-    "note": "该书列于原评参考文献，非该篇主评书。本评2024年先行在线，纸本卷期2025。",
-    "book_url": "https://doi.org/10.2307/j.ctt17kk9p8",
-    "fields": [
-      "哲学",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Political Theory",
-        "year": 2024,
-        "url": "https://doi.org/10.1177/00905917241277994",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "科学哲学",
     "zh": "理想化与科学的目的",
     "title": "Idealization and the Aims of Science",
@@ -54953,295 +54454,6 @@
         "year": 2025,
         "url": "https://doi.org/10.1017/psa.2024.35",
         "relation": "mentioned"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 心灵哲学",
-    "zh": "理解德性：理论与测量",
-    "title": "Understanding Virtue: Theory and Measurement",
-    "author": "Jennifer Cole Wright, Michael T. Warren & Nancy E. Snow",
-    "pub_year": 2020,
-    "summary": "怎样判断一个人具有德性，而不只是偶尔行为合宜？作者把德性伦理的概念区分同心理学的测量问题放在一起。",
-    "note": "该书列于原评参考文献，非该篇主评书。牛津纸本2020-12-03；原评参考文献标2021。",
-    "book_url": "https://doi.org/10.1093/oso/9780190655136.001.0001",
-    "fields": [
-      "哲学",
-      "心灵哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Ratio",
-        "year": 2024,
-        "url": "https://doi.org/10.1111/rati.12413",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 科学哲学",
-    "zh": "事实与价值二分法的崩溃及其他论文",
-    "title": "The Collapse of the Fact/Value Dichotomy and Other Essays",
-    "author": "Hilary Putnam",
-    "pub_year": 2002,
-    "summary": "普特南反对把事实当作纯客观、价值当作纯主观的截然划分，借科学判断与伦理概念分析两者如何相互渗透。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.2307/j.ctv1pdrpz4",
-    "fields": [
-      "哲学",
-      "科学哲学",
-      "分析哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Ratio",
-        "year": 2024,
-        "url": "https://doi.org/10.1111/rati.12413",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 性别研究",
-    "zh": "平等公民身份与公共理性：一种女性主义的政治自由主义",
-    "title": "Equal Citizenship and Public Reason: A Feminist Political Liberalism",
-    "author": "Christie Hartley & Lori Watson",
-    "pub_year": 2018,
-    "summary": "考察公共理性对理由的要求能否充分回应性别支配，并从平等公民身份出发重建女性主义的政治自由主义。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1093/oso/9780190683023.001.0001",
-    "fields": [
-      "哲学",
-      "性别研究"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0031819123000414",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学 · 性别研究",
-    "zh": "自由主义、中立性与性别化劳动分工",
-    "title": "Liberalism, Neutrality, and the Gendered Division of Labor",
-    "author": "Gina Schouten",
-    "pub_year": 2019,
-    "summary": "国家能否在不强加一种良善生活的前提下，改变家庭与有偿劳动之间的性别分工？本书从自由主义的中立性约束回答这一问题。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1093/oso/9780198813071.001.0001",
-    "fields": [
-      "哲学",
-      "性别研究"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0031819123000414",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "拉齐的目的论伦理学",
-    "title": "The Teleological Ethics of Fakhr al-Dīn al-Rāzī",
-    "author": "Ayman Shihadeh",
-    "pub_year": 2006,
-    "summary": "依据拉齐的哲学、神学与法律论著重建其多层次的善与行动理论，说明目的论伦理在其思想中的位置。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1163/9789047409007",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0031819123000384",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "安萨里的哲学神学",
-    "title": "Al-Ghazali's Philosophical Theology",
-    "author": "Frank Griffel",
-    "pub_year": 2009,
-    "summary": "格里费尔重构安萨里的哲学论证与神学写作，把因果性、创造和理性证明放回同一思想计划中考察。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780195331622.001.0001",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0031819123000384",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "尼采的大政治",
-    "title": "Nietzsche's Great Politics",
-    "author": "Hugo Drochon",
-    "pub_year": 2016,
-    "summary": "从俾斯麦时代的政治语境理解尼采的“大政治”，辨别他对国家、欧洲和文化的批评究竟指向什么。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.2307/j.ctt1wf4chc",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "与尼采较量",
-    "title": "Contesting Nietzsche",
-    "author": "Christa Davis Acampora",
-    "pub_year": 2013,
-    "summary": "把争胜与竞争作为理解尼采思想的线索，分析价值创造、行动和批判怎样依赖与他人及既有尺度的较量。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.7208/chicago/9780226923918.001.0001",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "尼采的自由精神著作：一种辩证解读",
-    "title": "Nietzsche's Free Spirit Works: A Dialectical Reading",
-    "author": "Matthew Meyer",
-    "pub_year": 2019,
-    "summary": "按作品的前后展开重读尼采的自由精神时期，追踪他在批判道德、认识和形而上学时如何不断调整自己的立场。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1017/9781108564847",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "尼采的人类文化：早期思想如何超越贵族制与民主制",
-    "title": "Nietzsche's Culture of Humanity: Beyond Aristocracy and Democracy in the Early Period",
-    "author": "Jeffrey Church",
-    "pub_year": 2015,
-    "summary": "从早期著作的文化理想重新评估尼采的政治立场，追问个人的卓越怎样与更广泛的人类发展发生联系。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1017/cbo9781316341322",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 哲学",
-    "zh": "尼采的启蒙：中期的自由精神三部曲",
-    "title": "Nietzsche's Enlightenment: The Free-Spirit Trilogy of the Middle Period",
-    "author": "Paul Franco",
-    "pub_year": 2011,
-    "summary": "把《人性的，太人性的》《朝霞》《快乐的科学》连起来读，考察尼采怎样借用又改造启蒙运动的批判方法。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.7208/chicago/9780226259840.001.0001",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "分析哲学 · 哲学史",
-    "zh": "行动与伦理学的基础：尼采式构成主义",
-    "title": "Agency and the Foundations of Ethics: Nietzschean Constitutivism",
-    "author": "Paul Katsafanas",
-    "pub_year": 2013,
-    "summary": "卡察法纳斯从行动本身须满足的条件出发追问规范性何来，并用尼采对驱力与能动性的分析检验这一方案。",
-    "note": "该书列于原评参考文献，非该篇主评书。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199645077.001.0001",
-    "fields": [
-      "分析哲学",
-      "哲学史"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Review of Politics",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s0034670524000111",
-        "relation": "bibliography"
       }
     ]
   },
@@ -55278,85 +54490,6 @@
   },
   {
     "topic": "物理 · 科学哲学",
-    "zh": "物理学中的形而上学",
-    "title": "The Metaphysics Within Physics",
-    "author": "Tim Maudlin",
-    "pub_year": 2007,
-    "summary": "毛德林认为科学理论本身已包含对世界结构的承诺，并以自然定律、因果和时间方向说明物理学为何无法绕过形而上学。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://academic.oup.com/book/6647",
-    "fields": [
-      "物理",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Metascience",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11016-024-00971-z",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "物理 · 科学哲学",
-    "zh": "时间与机遇",
-    "title": "Time and Chance",
-    "author": "David Z. Albert",
-    "pub_year": 2000,
-    "summary": "当微观规律不区分过去与未来时，时间箭头从何而来？艾伯特讨论初始条件和概率假设怎样共同解释热力学的不对称。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://doi.org/10.4159/9780674020139",
-    "fields": [
-      "物理",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Metascience",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11016-024-00971-z",
-        "relation": "bibliography"
-      },
-      {
-        "kind": "书评",
-        "source": "Mind",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/mind/fzae043",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "物理 · 科学哲学",
-    "zh": "量子力学与经验",
-    "title": "Quantum Mechanics and Experience",
-    "author": "David Z. Albert",
-    "pub_year": 1992,
-    "summary": "以测量及其可观测后果为主线，比较不同量子理论如何处理确定的实验结果，并说明每种做法分别需要放弃什么。",
-    "note": "该书为原评所引文献，而非主评书。原评参考文献记1994；哈佛所出初版为1992。",
-    "book_url": "https://doi.org/10.4159/9780674020146",
-    "fields": [
-      "物理",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Mind",
-        "year": 2024,
-        "url": "https://doi.org/10.1093/mind/fzae046",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "物理 · 科学哲学",
     "zh": "涌现的多重宇宙：埃弗雷特诠释下的量子理论",
     "title": "The Emergent Multiverse: Quantum Theory according to the Everett Interpretation",
     "author": "David Wallace",
@@ -55375,129 +54508,6 @@
         "source": "Mind",
         "year": 2024,
         "url": "https://doi.org/10.1093/mind/fzae046",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "分析哲学 · 哲学",
-    "zh": "时间、语言与本体论：从B理论看世界",
-    "title": "Time, Language, and Ontology: The World from the B-Theoretic Perspective",
-    "author": "M. Joshua Mozersky",
-    "pub_year": 2015,
-    "summary": "我们说“现在”并不必然意味着世界本身拥有一个特权的现在。作者用时间语言与存在论的区分为B理论辩护。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://academic.oup.com/book/12752",
-    "fields": [
-      "分析哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Metascience",
-        "year": 2024,
-        "url": "https://doi.org/10.1007/s11016-024-00995-5",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "德语 · 哲学史 · 物理",
-    "zh": "康德《遗著》中的形而上学动力学与先验动力学",
-    "title": "Metaphysische und transzendentale Dynamik in Kants opus postumum",
-    "author": "Burkhard Tuschling",
-    "pub_year": 1971,
-    "summary": "图施林重构康德后期的动力学计划，尤其关注从自然科学的先验条件过渡到具体物理学时遇到的论证困难。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://doi.org/10.1515/9783110818390",
-    "fields": [
-      "哲学史",
-      "物理",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Kantian Review",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s1369415424000281",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 科学哲学",
-    "zh": "康德最后的综合：论《遗著》",
-    "title": "Kant's Final Synthesis: An Essay on the Opus Postumum",
-    "author": "Eckart Förster",
-    "pub_year": 2000,
-    "summary": "福斯特按手稿的发展追踪康德如何设想从自然科学的形而上学基础过渡到物理学，以及这为何牵动整个批判哲学的结构。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://philosophy.jhu.edu/faculty-books/kants-final-synthesis-an-essay-on-the-opus-postumum/",
-    "fields": [
-      "哲学史",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Kantian Review",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s1369415424000281",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "德语 · 哲学史 · 科学哲学",
-    "zh": "康德《遗著》中的过渡构想：为经验物理学奠基",
-    "title": "Kants Übergangskonzeption im Opus postumum: Zur Rolle des Nachlaßwerkes für die Grundlegung der empirischen Physik",
-    "author": "Dina Emundts",
-    "pub_year": 2004,
-    "summary": "以“过渡”为线索解释康德遗稿的任务：何以能从物质的先验规定迈向由实验发现的自然力，而不把两者简单混同？",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://doi.org/10.1515/9783110913279",
-    "fields": [
-      "哲学史",
-      "科学哲学",
-      "物理"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Kantian Review",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s1369415424000281",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 科学哲学",
-    "zh": "实体、力与知识的可能性：论康德的物质自然哲学",
-    "title": "Substance, Force, and the Possibility of Knowledge: On Kant’s Philosophy of Material Nature",
-    "author": "Jeffrey Edwards",
-    "pub_year": 2000,
-    "summary": "本书追问康德为何要借助实体和力来说明感性知识的可能性，把他的物质理论与先验哲学的知识条件联系起来。",
-    "note": "该书为原评所引文献，而非主评书。",
-    "book_url": "https://www.ucpress.edu/books/substance-force-and-the-possibility-of-knowledge",
-    "fields": [
-      "哲学史",
-      "科学哲学",
-      "物理"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Kantian Review",
-        "year": 2024,
-        "url": "https://doi.org/10.1017/s1369415424000281",
         "relation": "bibliography"
       }
     ]
@@ -56153,7 +55163,7 @@
     "author": "Sungmoon Kim",
     "pub_year": 2016,
     "summary": "考察民主完善论、宪政与多元社会之间的张力，并提出以公共理由重释儒学的方案。",
-    "note": "本书出现在所列书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1017/cbo9781316226865",
     "fields": [
       "哲学",
@@ -56173,7 +55183,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/reshaping-confucianism-philosophical-explorations/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -56557,7 +55567,7 @@
     "author": "Jay L. Garfield",
     "pub_year": 2021,
     "summary": "从修习、知觉和人际关系的改变出发，说明佛教伦理何以不只是遵守一套规范。",
-    "note": "本书出现在所列书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://academic.oup.com/book/39001",
     "fields": [
       "哲学",
@@ -56570,7 +55580,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2024,
         "url": "https://ndpr.nd.edu/reviews/buddhist-ethics-and-the-bodhisattva-path-santideva-on-virtue-and-well-being/",
-        "relation": "mentioned"
+        "relation": "body"
       },
       {
         "kind": "研讨会",
@@ -56826,7 +55836,7 @@
     "author": "Hallvard Lillehammer, Gonzalo Rodriguez-Pereyra (eds.)",
     "pub_year": 2003,
     "summary": "围绕梅勒所研究的因果、时间及真理等问题，各篇从不同角度讨论形而上学论证的对象与方法。",
-    "note": "本书出现在所列书评的正文或参考文献中，并非该篇主评对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://www.routledge.com/Real-Metaphysics/Lillehammer-Rodriguez-Pereyra/p/book/9780203164297",
     "fields": [
       "哲学",
@@ -56839,7 +55849,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2024,
         "url": "https://ndpr.nd.edu/reviews/about-haecceity-an-essay-in-ontology/",
-        "relation": "mentioned"
+        "relation": "body"
       }
     ]
   },
@@ -57009,7 +56019,7 @@
     "zh": "斯坦《论共情问题》导读",
     "title": "Edith Stein's On the Problem of Empathy: A Companion",
     "author": "Timothy A. Burns",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "斯坦如何区分对自身经验的感知和对他人经验的把握？本书以她的共情研究为线索展开解读。",
     "book_url": "",
     "fields": [
@@ -57031,7 +56041,7 @@
     "zh": "科学叩响上帝之门",
     "title": "Science at the Doorstep to God: Science and Reason in Support of God, the Soul, and Life After Death",
     "author": "Robert J. Spitzer, SJ",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书从科学与理性的关系出发，为上帝、灵魂和死后生命的可能性辩护。",
     "book_url": "",
     "fields": [
@@ -57052,7 +56062,7 @@
     "zh": "基督，创造的逻各斯：类比形而上学论稿",
     "title": "Christ The Logos Of Creation: An Essay In Analogical Metaphysics",
     "author": "John R. Betz",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书以基督作为创造的逻各斯为中心，阐释类比概念的形而上学意义。",
     "book_url": "",
     "fields": [
@@ -57079,7 +56089,7 @@
     "zh": "理性与品格：亚里士多德政治哲学的道德基础",
     "title": "Reason and Character. The Moral Foundations of Aristotelian Political Philosophy",
     "author": "Lorraine Smith Pangle",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "本书追问亚里士多德如何由个体的理性与品格说明政治生活的道德基础。",
     "book_url": "",
     "fields": [
@@ -57101,7 +56111,7 @@
     "zh": "亚里士多德《自然短论集》：文本、翻译与注释",
     "title": "Aristotle’s Parva Naturalia: Text, Translation, and Commentary",
     "author": "Ronald Polansky",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本书收录亚里士多德关于生命活动的一组短篇，并以翻译和注释阐明其问题。",
     "book_url": "",
     "fields": [
@@ -57123,7 +56133,7 @@
     "zh": "学习顺应自然地生活：斯多亚伦理及其现代意义",
     "title": "Learning to Live Naturally: Stoic Ethics and Its Modern Significance",
     "author": "Christopher Gill",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书解释斯多亚学派的顺应自然命题，并讨论这套伦理学对当代生活的意义。",
     "book_url": "",
     "fields": [
@@ -57791,7 +56801,7 @@
     "zh": "高阶形而上学",
     "title": "Higher-Order Metaphysics",
     "author": "Peter Fritz and Nicholas K. Jones (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本论文集考察高阶量化如何改变形而上学问题的表达方式，以及新的形式语言能说明什么。",
     "book_url": "",
     "fields": [
@@ -57813,7 +56823,7 @@
     "zh": "思想的起源与范围：献给马克·塞恩斯伯里的论文集",
     "title": "Thought: Its Origin and Reach. Essays for Mark Sainsbury",
     "author": "Alex Grzankowski and Anthony Savile (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本论文集围绕塞恩斯伯里的工作，讨论思想能够指向何种对象以及如何理解其范围。",
     "book_url": "",
     "fields": [
@@ -57835,7 +56845,7 @@
     "zh": "东西方哲学论文：以行为者为中心的德性伦理及其他课题",
     "title": "Philosophical Essays East and West: Agent-Based Virtue Ethics and Other Topics at the Intersection of Chinese Thought and Western Analytic Philosophy",
     "author": "Michael Slote",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书在中国思想与西方分析传统之间比较德性伦理的概念和问题。",
     "book_url": "",
     "fields": [
@@ -57956,7 +56966,7 @@
     "zh": "作为图像的引语",
     "title": "Quotation as Pictures",
     "author": "Josef Stern",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书从图像的角度分析引语，研究说话者如何展示、而不只是使用某段语言。",
     "book_url": "",
     "fields": [
@@ -58000,7 +57010,7 @@
     "zh": "正视差距：道德理想与道德改善",
     "title": "Minding the Gap: Moral Ideals and Moral Improvement",
     "author": "Karen Stohr",
-    "pub_year": null,
+    "pub_year": 2019,
     "summary": "本书讨论现实行为与道德理想之间的距离，考察道德改善如何可能。",
     "book_url": "",
     "fields": [
@@ -58021,7 +57031,7 @@
     "zh": "亚里士多德式形而上学：献给戴维·查尔斯的论文集",
     "title": "Aristotelian Metaphysics: Essays in Honour of David Charles",
     "author": "David Bronstein, Thomas Kjeller Johansen and Michail Peramatzis (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本论文集从亚里士多德的著作与哲学问题出发，讨论本质、解释和存在等主题。",
     "book_url": "",
     "fields": [
@@ -58065,7 +57075,7 @@
     "zh": "知觉：心灵的第一种形式",
     "title": "Perception: First Form of Mind",
     "author": "Tyler Burge",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书追问知觉何以是心灵活动，并考察知觉表征与其他形式的认识的关系。",
     "book_url": "",
     "fields": [
@@ -58087,7 +57097,7 @@
     "zh": "想象的面貌",
     "title": "The Profile of Imagining",
     "author": "Robert Hopkins",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本书考察想象的不同表现形式，并讨论想象经验如何区别于知觉和信念。",
     "book_url": "",
     "fields": [
@@ -58724,7 +57734,7 @@
     "zh": "上帝、善与认识论的灵性转向",
     "title": "God, the Good, and the Spiritual Turn in Epistemology",
     "author": "Roberto Di Ceglie",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书讨论关于上帝和善的观念如何影响认识活动，以及灵性实践在认识论中有无地位。",
     "book_url": "",
     "fields": [
@@ -58821,7 +57831,7 @@
     "zh": "深阅读：对抗注意力涣散的阅读实践",
     "title": "Deep Reading: Practices to Subvert the Vices of Our Distracted Age",
     "author": "Rachel B. Griffis, Julie Ooms and Rachel M. De Smith Roberts",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本书把深阅读当作可以训练的实践，追问专注阅读如何改变习惯、判断与品格。",
     "book_url": "",
     "fields": [
@@ -58864,7 +57874,7 @@
     "zh": "负责任地生活：作为德性的可问责性",
     "title": "Living Accountably: Accountability as a Virtue",
     "author": "C. Stephen Evans",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书将愿意接受问责理解为一种品格，分析它在个人生活和道德实践中的意义。",
     "book_url": "",
     "fields": [
@@ -58885,7 +57895,7 @@
     "zh": "知识与上帝",
     "title": "Knowledge and God",
     "author": "Matthew Benton",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "本书考察宗教与知识之间的关系，包括谈论对上帝的认识可以有哪些不同含义。",
     "book_url": "",
     "fields": [
@@ -58907,7 +57917,7 @@
     "zh": "约翰·洛克的神学：合一、和解与论争",
     "title": "John Locke’s Theology: An Ecumenical, Irenic, and Controversial Project",
     "author": "Jonathan S. Marko",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书将洛克的神学作为具有自身目标的论辩工程，考察他如何在寻求和解时回应分歧。",
     "book_url": "",
     "fields": [
@@ -58972,7 +57982,7 @@
     "zh": "关于意识难题的解释乐观主义",
     "title": "Explanatory Optimism about the Hard Problem of Consciousness",
     "author": "Josh Weisberg",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书为以科学方法解释意识的可能性辩护，讨论所谓解释鸿沟是否源于主体理解自身经验的方式。",
     "book_url": "",
     "fields": [
@@ -59038,7 +58048,7 @@
     "zh": "康德的劳动理论",
     "title": "Kant’s Theory of Labour",
     "author": "Jordan Pascoe",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书重构康德关于劳动的论述，讨论劳动在其道德与政治思想中处于什么位置。",
     "book_url": "",
     "fields": [
@@ -59060,7 +58070,7 @@
     "zh": "十九世纪虚无主义史：直面虚无",
     "title": "A History of Nihilism in the Nineteenth Century: Confrontations with Nothingness",
     "author": "Jon Stewart",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书梳理十九世纪虚无主义问题的形成，比较对虚无、价值与意义危机的不同回应。",
     "book_url": "",
     "fields": [
@@ -59082,7 +58092,7 @@
     "zh": "安瑟尔谟的论证：神的必然性",
     "title": "Anselm’s Argument: Divine Necessity",
     "author": "Brian Leftow",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书分析安瑟尔谟论证中的必然性概念，考察它如何支持有关上帝存在的结论。",
     "book_url": "",
     "fields": [
@@ -59104,7 +58114,7 @@
     "zh": "佩德罗·达·丰塞卡：人文主义与形而上学",
     "title": "Pedro da Fonseca: Humanism and Metaphysics",
     "author": "Simone Guidi and Mário de Carvalho (eds.)",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本论文集研究丰塞卡在晚期经院哲学和人文主义之间的思想位置。",
     "book_url": "",
     "fields": [
@@ -59125,7 +58135,7 @@
     "zh": "因果性的意志论：从贝克莱到二十世纪",
     "title": "The Volitional Theory of Causation: Berkeley to the Twentieth Century",
     "author": "William J. Mander",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书追踪一种从意志及其活动理解因果的理论传统，以及它从近代到二十世纪的发展。",
     "book_url": "",
     "fields": [
@@ -59147,7 +58157,7 @@
     "zh": "梅洛-庞蒂《知觉现象学》：被赋形的身体",
     "title": "Merleau-Ponty’s “Phenomenology of Perception”: On the Body Informed",
     "author": "Timothy D. Mooney",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书重读《知觉现象学》，以身体怎样组织经验为线索讨论知觉及意义。",
     "book_url": "",
     "fields": [
@@ -59169,7 +58179,7 @@
     "zh": "笛卡尔：哲学的革新",
     "title": "Descartes: The Renewal of Philosophy",
     "author": "Steven Nadler",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书从笛卡尔革新哲学的尝试入手，解释他如何重新组织方法、知识和自然研究。",
     "book_url": "",
     "fields": [
@@ -59190,7 +58200,7 @@
     "zh": "唯物主义假说与激进思想：帕尔马的布莱斯的自然哲学",
     "title": "Hypothèse matérialiste et pensée radicale: La philosophie de la nature de Blaise de Parma",
     "author": "Joël Biard",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书考察帕尔马的布莱斯如何处理自然哲学问题，并分析其思想与唯物主义假说的关系。",
     "book_url": "",
     "fields": [
@@ -59212,7 +58222,7 @@
     "zh": "拜占庭与文艺复兴哲学",
     "title": "Byzantine and Renaissance Philosophy",
     "author": "Peter Adamson",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书梳理拜占庭和文艺复兴时期的哲学传统，呈现两者之间的问题传承与变形。",
     "book_url": "",
     "fields": [
@@ -59233,7 +58243,7 @@
     "zh": "德国哲学与第一次世界大战",
     "title": "German Philosophy and the First World War",
     "author": "Nicolas de Warren",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书研究第一次世界大战如何改变德国哲学的自我理解与公共角色。",
     "book_url": "",
     "fields": [
@@ -59261,7 +58271,7 @@
     "zh": "费希特《伦理学体系》批判指南",
     "title": "Fichte’s System of Ethics: A Critical Guide",
     "author": "Stefano Bacin and Owen Ware (eds.)",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "本论文集分析费希特的伦理学体系，讨论自我、自由与道德义务如何在其中联结。",
     "book_url": "",
     "fields": [
@@ -59283,7 +58293,7 @@
     "zh": "这就是技术伦理：导论",
     "title": "This Is Technology Ethics: An Introduction",
     "author": "Sven Nyholm",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书介绍评价技术及其社会用途的哲学问题，考察技术设计者与使用者的道德责任。",
     "book_url": "",
     "fields": [
@@ -59326,7 +58336,7 @@
     "zh": "公平的机会与责任",
     "title": "Fair Opportunity & Responsibility",
     "author": "David Brink",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "本书讨论个人何时应对自己的行动与结果负责，并考察公平机会在其中的作用。",
     "book_url": "",
     "fields": [
@@ -59370,7 +58380,7 @@
     "zh": "伦理与慢性疾病",
     "title": "Ethics and Chronic Illness",
     "author": "Tom Walker",
-    "pub_year": null,
+    "pub_year": 2019,
     "summary": "本书考察慢性病持续改变生活时所产生的伦理问题，而非仅把疾病当作单次医疗干预的对象。",
     "book_url": "",
     "fields": [
@@ -59392,7 +58402,7 @@
     "zh": "希望理论：探究人类经验的其他情感维度",
     "title": "Theories of Hope: Exploring Alternative Affective Dimensions of Human Experience",
     "author": "Rochelle M. Green (eds.)",
-    "pub_year": null,
+    "pub_year": 2018,
     "summary": "本论文集考察希望的不同形式，研究它与其他情感和生活实践如何交织。",
     "book_url": "",
     "fields": [
@@ -59414,7 +58424,7 @@
     "zh": "实在与道德",
     "title": "Reality and Morality",
     "author": "Billy Dunaway",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "本书考察道德真理与实在的关系，比较有关道德事实和规范性的说明。",
     "book_url": "",
     "fields": [
@@ -59436,7 +58446,7 @@
     "zh": "科学中的价值",
     "title": "Values in Science",
     "author": "Kevin Elliott",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书研究价值在科学活动的不同环节中如何发挥作用，及其对客观性的意义。",
     "book_url": "",
     "fields": [
@@ -59458,7 +58468,7 @@
     "zh": "道德学与心理道德学：道德直觉的统一认知科学",
     "title": "Moralistics and Psychomoralistics: A Unified Cognitive Science of Moral Intuition",
     "author": "Graham Wood",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书从认知科学角度考察道德直觉的形成，讨论心理解释与道德研究之间的关系。",
     "book_url": "",
     "fields": [
@@ -59480,7 +58490,7 @@
     "zh": "值得信赖的医生：医学伦理与专业精神",
     "title": "The Trusted Doctor: Medical Ethics and Professionalism",
     "author": "Rosamond Rhodes",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "本书考察医生职业所负的特殊义务，以及患者为何能够信赖专业判断。",
     "book_url": "",
     "fields": [
@@ -59501,7 +58511,7 @@
     "zh": "人性的价值",
     "title": "The Value of Humanity",
     "author": "L. Nandi Theunissen",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "本书追问人性在何种意义上有价值，并辨析这种价值如何成为规范判断的依据。",
     "book_url": "",
     "fields": [
@@ -59523,7 +58533,7 @@
     "zh": "共享领土：重叠的自决权与资源权",
     "title": "Sharing Territories: Overlapping Self-Determination and Resource Rights",
     "author": "Cara Nine",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "本书考察不同群体对同一片领土和资源提出正当要求时，自决权怎样共存。",
     "book_url": "",
     "fields": [
@@ -59544,7 +58554,7 @@
     "zh": "为快乐而生活：伊壁鸠鲁式人生指南",
     "title": "Living for Pleasure: An Epicurean Guide to Life",
     "author": "Emily A. Austin",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书从伊壁鸠鲁哲学出发，区分快乐、欲望与长期安宁之间的关系。",
     "book_url": "",
     "fields": [
@@ -59566,7 +58576,7 @@
     "zh": "走出地球：在外太空生活的伦理问题",
     "title": "Off-Earth: Ethical Questions and Quandaries for Living in Outer Space",
     "author": "Erika Nesvold",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书把太空定居视为伦理与政治问题，考察其中的资源使用、共同生活与权力分配。",
     "book_url": "",
     "fields": [
@@ -59588,7 +58598,7 @@
     "zh": "只是负责：基本责备、有限赞扬与最低限度的能动性",
     "title": "Simply Responsible: Basic Blame, Scant Praise, and Minimal Agency",
     "author": "Matt King",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书区分责备与赞扬所要求的条件，提出理解道德责任和能动性的最低框架。",
     "book_url": "",
     "fields": [
@@ -59610,7 +58620,7 @@
     "zh": "康德哲学中的情感、理性与行动",
     "title": "Emotion, Reason, and Action in Kant",
     "author": "M. Borges",
-    "pub_year": null,
+    "pub_year": 2019,
     "summary": "本书研究情感在康德的行动理论和伦理学中起何种作用，以及它与理性的关系。",
     "book_url": "",
     "fields": [
@@ -59654,7 +58664,7 @@
     "zh": "为忙碌者而设的民主",
     "title": "Democracy for Busy People",
     "author": "Kevin J. Elliott",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书讨论公民时间和精力有限这一现实应当如何改变对民主参与的要求。",
     "book_url": "",
     "fields": [
@@ -59719,7 +58729,7 @@
     "zh": "自由而平等：公平社会会是什么样子？",
     "title": "Free and Equal: What Would a Fair Society Look Like?",
     "author": "Daniel Chandler",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "本书将自由与平等的政治理想同制度选择联系起来，追问公平社会应有何种结构。",
     "book_url": "",
     "fields": [
@@ -60918,201 +59928,6 @@
     ]
   },
   {
-    "topic": "数学哲学",
-    "zh": "数学哲学",
-    "title": "Philosophy of Mathematics",
-    "author": "Øystein Linnebo",
-    "pub_year": 2017,
-    "summary": "介绍数学对象、知识、证明与基础等关键争论，比较不同哲学立场。",
-    "book_url": "",
-    "fields": [
-      "数学",
-      "逻辑学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf011",
-        "relation": "bibliography"
-      },
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "集合论哲学",
-    "zh": "集合观念与数学基础",
-    "title": "Conceptions of Set and the Foundations of Mathematics",
-    "author": "Luca Incurvati",
-    "pub_year": 2020,
-    "summary": "比较不同的集合观念，讨论它们如何约束集合论公理与数学基础的选择。",
-    "book_url": "https://doi.org/10.1017/9781108596961",
-    "fields": [
-      "数学",
-      "逻辑学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf011",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "知觉哲学",
-    "zh": "客观性的起源",
-    "title": "Origins of Objectivity",
-    "author": "Tyler Burge",
-    "pub_year": 2010,
-    "summary": "探讨感知何时构成对客观世界的表征，并追问这种能力需要哪些条件。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199581405.001.0001",
-    "fields": [
-      "心灵哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "认知发展",
-    "zh": "概念的起源",
-    "title": "The Origin of Concepts",
-    "author": "Susan Carey",
-    "pub_year": 2009,
-    "summary": "从认知发展的研究说明人如何形成并改变概念，包括数概念。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780195367638.001.0001",
-    "fields": [
-      "心灵哲学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "数学哲学",
-    "zh": "理性的正当研究",
-    "title": "The Reason’s Proper Study: Towards a Neo-Fregean Philosophy of Mathematics",
-    "author": "Bob Hale, Crispin Wright",
-    "pub_year": 2001,
-    "summary": "从新弗雷格式立场解释数与数学对象，并检验抽象原则的基础作用。",
-    "book_url": "https://doi.org/10.1093/0198236395.001.0001",
-    "fields": [
-      "数学",
-      "逻辑学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "语言与数认知",
-    "zh": "语言与数",
-    "title": "Language and Number: The Emergence of a Cognitive System",
-    "author": "James R. Hurford",
-    "pub_year": 1987,
-    "summary": "讨论数词与计数系统怎样由语言和认知活动发生。",
-    "book_url": "",
-    "fields": [
-      "数学",
-      "心灵哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "具身数学",
-    "zh": "数学从何而来",
-    "title": "Where Mathematics Comes From: How the Embodied Mind Brings Mathematics into Being",
-    "author": "George Lakoff, Rafael E. Núñez",
-    "pub_year": 2000,
-    "summary": "分析人如何借具身经验与概念隐喻把握数学对象。",
-    "book_url": "",
-    "fields": [
-      "数学",
-      "心灵哲学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "抽象对象",
-    "zh": "稀薄对象",
-    "title": "Thin Objects: An Abstractionist Account",
-    "author": "Øystein Linnebo",
-    "pub_year": 2018,
-    "summary": "以抽象主义考察数字等对象在什么意义上存在，以及它们的存在要求有多强。",
-    "book_url": "https://doi.org/10.1093/oso/9780199641314.001.0001",
-    "fields": [
-      "数学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkae023",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "数学基础",
     "zh": "数学多元论",
     "title": "Mathematical Pluralism",
@@ -61132,29 +59947,6 @@
         "source": "Philosophia Mathematica",
         "year": 2025,
         "url": "https://doi.org/10.1093/philmat/nkaf008"
-      }
-    ]
-  },
-  {
-    "topic": "数学应用",
-    "zh": "应用数学",
-    "title": "Applying Mathematics: Immersion, Inference, Interpretation",
-    "author": "Otávio Bueno, Steven French",
-    "pub_year": 2018,
-    "summary": "考察数学结构如何被置入科学表述、用于推理，再解释为关于现实的问题。",
-    "book_url": "https://doi.org/10.1093/oso/9780198815044.001.0001",
-    "fields": [
-      "数学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf008",
-        "relation": "bibliography"
       }
     ]
   },
@@ -61201,82 +59993,6 @@
         "source": "Philosophia Mathematica",
         "year": 2025,
         "url": "https://doi.org/10.1093/philmat/nkaf021"
-      }
-    ]
-  },
-  {
-    "topic": "部分与整体",
-    "zh": "类的部分",
-    "title": "Parts of Classes",
-    "author": "David Lewis",
-    "pub_year": 1991,
-    "summary": "以部分与整体理论重新说明类与集合等抽象对象。",
-    "book_url": "",
-    "fields": [
-      "逻辑学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf021",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "科学解释",
-    "zh": "科学解释与世界的因果结构",
-    "title": "Scientific Explanation and the Causal Structure of the World",
-    "author": "Wesley C. Salmon",
-    "pub_year": 1984,
-    "summary": "发展关于科学解释的因果观，讨论解释如何揭示现象所处的因果结构。",
-    "book_url": "",
-    "fields": [
-      "科学哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf024",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "模态形而上学",
-    "zh": "规范与必然性",
-    "title": "Norms and Necessity",
-    "author": "Amie L. Thomasson",
-    "pub_year": 2020,
-    "summary": "从规范的角度重释必然性话语，追问模态断言的功能。",
-    "book_url": "https://doi.org/10.1093/oso/9780190098193.001.0001",
-    "fields": [
-      "哲学",
-      "逻辑学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophia Mathematica",
-        "year": 2025,
-        "url": "https://doi.org/10.1093/philmat/nkaf024",
-        "relation": "bibliography"
-      },
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11592418",
-        "relation": "bibliography"
       }
     ]
   },
@@ -61366,98 +60082,6 @@
         "source": "Philosophical Investigations",
         "year": 2025,
         "url": "https://doi.org/10.1111/phin.70008"
-      }
-    ]
-  },
-  {
-    "topic": "认知架构",
-    "zh": "心灵的模块性",
-    "title": "The Modularity of Mind: An Essay on Faculty Psychology",
-    "author": "Jerry A. Fodor",
-    "pub_year": 1983,
-    "summary": "主张某些知觉和语言处理机制具有模块特征，从而限制心灵的一般结构理论。",
-    "book_url": "https://doi.org/10.7551/mitpress/4737.001.0001",
-    "fields": [
-      "心灵哲学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophical Psychology",
-        "year": 2025,
-        "url": "https://doi.org/10.1080/09515089.2025.2605153",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "模态实在论",
-    "zh": "论世界的多样性",
-    "title": "On the Plurality of Worlds",
-    "author": "David Lewis",
-    "pub_year": 1986,
-    "summary": "为可能世界的实在性辩护，并说明这种本体论如何解释模态判断。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "逻辑学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2025,
-        "url": "https://doi.org/10.1017/s0031819125101125",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "条件句语义学",
-    "zh": "反事实条件句",
-    "title": "Counterfactuals",
-    "author": "David Lewis",
-    "pub_year": 1973,
-    "summary": "发展反事实条件句的可能世界语义，用世界之间的相似性说明判断何时为真。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "逻辑学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2025,
-        "url": "https://doi.org/10.1017/s0031819125101125",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "模态形而上学",
-    "zh": "必然性的本性",
-    "title": "The Nature of Necessity",
-    "author": "Alvin Plantinga",
-    "pub_year": 1974,
-    "summary": "以可能世界工具探讨必然性、本质以及对象在不同可能情形中的属性。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "逻辑学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy",
-        "year": 2025,
-        "url": "https://doi.org/10.1017/s0031819125101125",
-        "relation": "bibliography"
       }
     ]
   },
@@ -61687,7 +60311,7 @@
     "zh": "斯宾诺莎、斯宾诺莎主义与世俗化的基础",
     "title": "Spinoza, le spinozisme et les fondements de la sécularisation",
     "author": "Jacques J. Rozenberg",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从斯宾诺莎及其思想传统考察世俗化的哲学前提，讨论政治秩序与宗教权威。",
     "book_url": "",
     "fields": [
@@ -61998,7 +60622,7 @@
     "zh": "柏拉图的神与巨人之争及其在思辨历史哲学中的持续意义",
     "title": "Plato’s Battle Between the Gods and Giants and its Continuing Relevance in the Speculative Philosophy of History",
     "author": "Ben Lazare Mijuskovic",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从柏拉图的神与巨人之争出发，考察这一古代形而上学争论在思辨历史哲学中的延续。",
     "book_url": "",
     "fields": [
@@ -62206,121 +60830,6 @@
     ]
   },
   {
-    "topic": "社会认识论",
-    "zh": "社会认识论",
-    "title": "Social Epistemology",
-    "author": "Steve Fuller",
-    "pub_year": 1988,
-    "summary": "把知识生产放入制度与实践环境中分析，追问其社会组织应如何评价。",
-    "book_url": "",
-    "fields": [
-      "科学哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of the Social Sciences",
-        "year": 2025,
-        "url": "https://doi.org/10.1177/00483931251317769",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "知识社会学",
-    "zh": "智识生活的社会学",
-    "title": "The Sociology of Intellectual Life: The Career of the Mind in and Around the Academy",
-    "author": "Steve Fuller",
-    "pub_year": 2009,
-    "summary": "考察思想工作者在学院内外的职业与制度处境，讨论智识活动如何形成。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of the Social Sciences",
-        "year": 2025,
-        "url": "https://doi.org/10.1177/00483931251317769",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "科学方法论",
-    "zh": "科学究竟是什么？",
-    "title": "What Is This Thing Called Science?",
-    "author": "Alan F. Chalmers",
-    "pub_year": 1976,
-    "summary": "比较归纳主义、证伪主义等对科学方法的理解，说明它们各自能解释什么。",
-    "book_url": "",
-    "fields": [
-      "科学哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of the Social Sciences",
-        "year": 2025,
-        "url": "https://doi.org/10.1177/00483931251336775",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "社会科学哲学",
-    "zh": "社会理论基础",
-    "title": "Foundations of Social Theory",
-    "author": "James S. Coleman",
-    "pub_year": 1990,
-    "summary": "从行动者与制度之间的联系出发，讨论如何建立解释集体现象的社会理论。",
-    "book_url": "",
-    "fields": [
-      "科学哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of the Social Sciences",
-        "year": 2025,
-        "url": "https://doi.org/10.1177/00483931251336775",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "社会解释与模型",
-    "zh": "微观动机与宏观行为",
-    "title": "Micromotives and Macrobehavior",
-    "author": "Thomas C. Schelling",
-    "pub_year": 1978,
-    "summary": "以模型说明个体看似微小的选择如何在总体上形成出乎意料的社会模式。",
-    "book_url": "",
-    "fields": [
-      "科学哲学",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Philosophy of the Social Sciences",
-        "year": 2025,
-        "url": "https://doi.org/10.1177/00483931251336775",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "民主理论",
     "zh": "公民社会的民主潜力",
     "title": "Civil Society’s Democratic Potential: Organizational Trade-Offs between Participation and Representation",
@@ -62440,185 +60949,6 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-aristotelian-tradition-in-early-modern-protestantism-sixteenth-and-seventeenth-century-commentaries-on-the-ethics-and-the-politics/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "形而上学",
-    "zh": "四范畴本体论",
-    "title": "The Four‐Category Ontology: A Metaphysical Foundation for Natural Science",
-    "author": "E. J. Lowe",
-    "pub_year": 2006,
-    "summary": "以四类基本存在者为框架说明个体、性质与自然科学所预设的结构。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Ratio",
-        "year": 2025,
-        "url": "https://doi.org/10.1111/rati.70004",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "过程哲学",
-    "zh": "上帝概念史",
-    "title": "A History of the Concept of God: A Process Approach",
-    "author": "Daniel A. Dombrowski",
-    "pub_year": 2016,
-    "summary": "从过程哲学立场追踪上帝概念的历史变化与哲学论证。",
-    "book_url": "",
-    "fields": [
-      "哲学",
-      "哲学史"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Religious Studies",
-        "year": 2025,
-        "url": "https://doi.org/10.1017/s0034412525101200",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "刑事司法哲学",
-    "zh": "不止于应得",
-    "title": "Not Just Deserts: A Republican Theory of Criminal Justice",
-    "author": "John Braithwaite, Philip Pettit",
-    "pub_year": 1990,
-    "summary": "运用共和主义政治思想重新说明刑事司法的目的，审视单靠应得观念的局限。",
-    "book_url": "",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09711-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "法哲学",
-    "zh": "行政国家时代的刑法",
-    "title": "Criminal law in the age of the administrative state",
-    "author": "Vincent Chiao",
-    "pub_year": 2018,
-    "summary": "把刑法放进行政国家及公共制度之中，追问刑罚如何获得政治正当性。",
-    "book_url": "https://doi.org/10.1093/oso/9780190273941.001.0001",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09711-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "法哲学",
-    "zh": "刑法的领域",
-    "title": "The realm of criminal law",
-    "author": "R. A. Duff",
-    "pub_year": 2018,
-    "summary": "追问哪些不法行为应由共同体通过刑法处理，说明刑法边界的规范依据。",
-    "book_url": "https://doi.org/10.1093/oso/9780199570195.001.0001",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09711-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "刑事司法思想史",
-    "zh": "现代刑法的形成",
-    "title": "Making the modern criminal law",
-    "author": "Lindsay Farmer",
-    "pub_year": 2016,
-    "summary": "从历史与制度角度说明刑法如何界定公共秩序及其正当目的。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780199568642.001.0001",
-    "fields": [
-      "哲学",
-      "哲学史"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09711-4",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "共和主义",
-    "zh": "秩序良好的共和国",
-    "title": "The well-ordered republic",
-    "author": "Frank Lovett",
-    "pub_year": 2022,
-    "summary": "考察共和政体应如何组织权力与制度，以抑制支配并维护自由。",
-    "book_url": "https://doi.org/10.1093/oso/9780192859556.001.0001",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09743-w",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "民主与共和主义",
-    "zh": "依人民的条件",
-    "title": "On the people’s terms: A republican theory and model of democracy",
-    "author": "Philip Pettit",
-    "pub_year": 2012,
-    "summary": "从不受支配的自由观出发，说明民主制度应如何让公民控制政府。",
-    "book_url": "https://doi.org/10.1017/CBO9781139017428",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Res Publica",
-        "year": 2025,
-        "url": "https://doi.org/10.1007/s11158-025-09743-w",
         "relation": "bibliography"
       }
     ]
@@ -63024,238 +61354,11 @@
     "note": ""
   },
   {
-    "topic": "古代哲学",
-    "zh": "苏格拉底的灵示之术",
-    "title": "Socrates’ Daimonic Art: Love for Wisdom in Four Platonic Dialogues",
-    "author": "Elizabeth S. Belfiore",
-    "pub_year": 2012,
-    "summary": "通过四篇柏拉图对话讨论苏格拉底对智慧的爱及其哲学实践。",
-    "book_url": "https://doi.org/10.1017/CBO9781139051712",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11676141",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "古代认识论",
-    "zh": "苏格拉底与自我认识",
-    "title": "Socrates and Self-Knowledge",
-    "author": "Christopher Moore",
-    "pub_year": 2015,
-    "summary": "以苏格拉底为中心考察「认识你自己」的要求如何转化为问答与生活实践。",
-    "book_url": "https://doi.org/10.1017/CBO9781316401248",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11676141",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "苏格拉底式方法",
-    "zh": "柏拉图《卡尔米德篇》中的积极诘问",
-    "title": "Plato’s “Charmides”: Positive Elenchus in a “Socratic” Dialogue",
-    "author": "Thomas M. Tuozzo",
-    "pub_year": 2011,
-    "summary": "重考诘问是否只有反驳作用，展示对话如何产生正面的哲学结果。",
-    "book_url": "https://doi.org/10.1017/CBO9780511993497",
-    "fields": [
-      "哲学史",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11676141",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "规范伦理学",
-    "zh": "论德性伦理学",
-    "title": "On Virtue Ethics",
-    "author": "Rosalind Hursthouse",
-    "pub_year": 1999,
-    "summary": "系统说明德性伦理学如何处理行动指导、道德理由和人的善。",
-    "book_url": "",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11676205",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "残障哲学",
-    "zh": "少数身体",
-    "title": "The Minority Body: A Theory of Disability",
-    "author": "Elizabeth Barnes",
-    "pub_year": 2016,
-    "summary": "以身体差异而非天然损害为出发点，分析残障的价值与政治意义。",
-    "book_url": "https://doi.org/10.1093/acprof:oso/9780198732587.001.0001",
-    "fields": [
-      "残障研究",
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11592443",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "道德认识论",
-    "zh": "道德知识",
-    "title": "Moral Knowledge",
-    "author": "Sarah McGrath",
-    "pub_year": 2019,
-    "summary": "讨论人怎样获得道德知识，以及争议和分歧对这种知识构成何种挑战。",
-    "book_url": "https://doi.org/10.1093/oso/9780198805410.001.0001",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11676230",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "道德哲学",
-    "zh": "第二人称立场",
-    "title": "The Second-Person Standpoint: Morality, Respect, and Accountability",
-    "author": "Stephen Darwall",
-    "pub_year": 2006,
-    "summary": "从人与人互相提出要求和承担责任的关系，说明道德义务的第二人称结构。",
-    "book_url": "",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11964939",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "实践哲学",
-    "zh": "规范性的来源",
-    "title": "The Sources of Normativity",
-    "author": "Christine M. Korsgaard",
-    "pub_year": 1996,
-    "summary": "追问规范何以能够约束行动者，并通过反思、自我和实践身份论证义务的来源。",
-    "book_url": "https://doi.org/10.1017/CBO9780511554476",
-    "fields": [
-      "哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11964939",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "相对论与几何",
-    "zh": "时空几何",
-    "title": "The Geometry of Spacetime",
-    "author": "James J. Callahan",
-    "pub_year": 1999,
-    "summary": "借助几何结构组织对狭义与广义相对论的理解，说明时空模型如何表述物理事件。",
-    "book_url": "https://doi.org/10.1007/978-1-4757-6736-0",
-    "fields": [
-      "物理",
-      "数学",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11873940",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "相对论的概念基础",
-    "zh": "广义相对论从 A 到 B",
-    "title": "General Relativity from A to B",
-    "author": "Robert Geroch",
-    "pub_year": 1978,
-    "summary": "以直观的时空构造说明广义相对论的思想，着重事件之间可观测的几何关系。",
-    "book_url": "",
-    "fields": [
-      "物理",
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "The Philosophical Review",
-        "year": 2025,
-        "url": "https://doi.org/10.1215/00318108-11873940",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "尼采研究",
     "zh": "尼采《查拉图斯特拉如是说》导读",
     "title": "The Routledge Guidebook to Nietzsche’s Thus Spoke Zarathustra",
     "author": "Matthew Meyer",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从叙述形式和哲学问题两方面引导阅读《查拉图斯特拉如是说》。",
     "book_url": "https://www.routledge.com/link/link/p/book/9780415791076",
     "fields": [
@@ -63651,7 +61754,7 @@
     "zh": "有限与永恒的存在",
     "title": "Finite and Eternal Being: An Attempt to Ascend to the Meaning of Being",
     "author": "Edith Stein",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "施泰因从有限存在出发探问存在的意义，连接现象学分析与形而上学。",
     "book_url": "",
     "fields": [
@@ -63827,7 +61930,7 @@
     "zh": "唯心论与思想和实在的和谐",
     "title": "Idealism and the Harmony of Thought and Reality",
     "author": "Thomas Hofweber",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "思想与现实的结构为何能相合？全书从这一问题重新界定唯心论，而不是简单主张万物不过是心理表象。",
     "book_url": "https://search.worldcat.org/isbn/9780198823636",
     "fields": [
@@ -63893,7 +61996,7 @@
     "zh": "叔本华思想指南",
     "title": "The Schopenhauerian Mind",
     "author": "David Bather Woods and Timothy Stoll (eds.)",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从表象、意志与欲求的关系切入，讨论叔本华的形而上学、伦理学与美学。",
     "book_url": "https://search.worldcat.org/isbn/9780367501570",
     "fields": [
@@ -63915,7 +62018,7 @@
     "zh": "阿多诺的赌注：借力德意志意识形态",
     "title": "Adorno's Gamble: Harnessing German Ideology",
     "author": "Mikko Immanen",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "考察阿多诺为何仍借助德国思想传统的资源来批判塑造现代社会的意识形态。",
     "book_url": "https://search.worldcat.org/isbn/9781501779527",
     "fields": [
@@ -63980,7 +62083,7 @@
     "zh": "论绘画：1981年3月至6月课程",
     "title": "On Painting: Courses, March-June 1981",
     "author": "Gilles Deleuze",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "德勒兹在1981年绘画课程中以图式、色彩和绘画动作追问图像是如何产生的。",
     "book_url": "https://search.worldcat.org/isbn/9781517918408",
     "fields": [
@@ -64024,7 +62127,7 @@
     "zh": "种族、时间与乌托邦：批判理论与解放进程",
     "title": "Race, Time, and Utopia: Critical Theory and the Process of Emancipation",
     "author": "William Paris",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "把种族秩序放进历史时间与未来想象之中，追问批判理论如何理解解放的过程。",
     "book_url": "https://search.worldcat.org/isbn/9780197698877",
     "fields": [
@@ -64067,7 +62170,7 @@
     "zh": "韩国女性哲学家与女圣人的理想：任允摯堂与姜静一堂文选",
     "title": "Korean Women Philosophers and the Ideal of a Female Sage: Essential Writings of Im Yungjidang and Gang Jeongildang",
     "author": "Philip J. Ivanhoe and Hwa Yeong Wang",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "收录任允摯堂与姜静一堂的文字，呈现两位朝鲜儒者如何论证女性成为圣贤的可能。",
     "book_url": "https://search.worldcat.org/isbn/9780197508695",
     "fields": [
@@ -64111,7 +62214,7 @@
     "zh": "当代非实证主义",
     "title": "Contemporary Non-Positivism",
     "author": "Emad H. Atiq",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "在法哲学中比较当代非实证主义立场，考察法律的效力与道德理由究竟有何联系。",
     "book_url": "https://search.worldcat.org/isbn/9781009288309",
     "fields": [
@@ -64132,7 +62235,7 @@
     "zh": "重塑儒学：哲学探索",
     "title": "Reshaping Confucianism: Philosophical Explorations",
     "author": "Chenyang Li",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "探索儒家思想在当代可以怎样被重新解释，而不把传统视为一套固定不变的教义。",
     "book_url": "https://search.worldcat.org/isbn/9780197657638",
     "fields": [
@@ -64176,7 +62279,7 @@
     "zh": "面向21世纪的墨西哥哲学：理解世界的概念框架",
     "title": "Mexican Philosophy for the 21st Century: Relajo, Zozobra, and Other Frameworks for Understanding Our World",
     "author": "Carlos Alberto Sánchez",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "以墨西哥哲学中的 relajo 与 zozobra 等概念，说明它们如何帮助解释当代生活。",
     "book_url": "https://search.worldcat.org/isbn/9781350319141",
     "fields": [
@@ -64241,7 +62344,7 @@
     "zh": "一位哲学家看友谊",
     "title": "A Philosopher Looks at Friendship",
     "author": "Sophie Grace Chappell",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "讨论友谊不同于一般相识或互利关系之处，以及相互关切怎样进入道德生活。",
     "book_url": "https://search.worldcat.org/isbn/9781009255547",
     "fields": [
@@ -64305,7 +62408,7 @@
     "zh": "你该选择永远活下去吗？",
     "title": "Should You Choose to Live Forever?",
     "author": "Stephen Cave and John Martin Fischer",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "不只追问长生是否可能，还考察选择不死是否符合个人的价值、欲望与人生计划。",
     "book_url": "https://search.worldcat.org/isbn/9780367615406",
     "fields": [
@@ -64326,7 +62429,7 @@
     "zh": "心志一致的动物：共享意向性、规范性与话语认知的基础",
     "title": "The Single-Minded Animal: Shared Intentionality, Normativity, and the Foundations of Discursive Cognition",
     "author": "Preston Stovall",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "从共享意向性与规范出发，分析动物如何可能进入能够提出、交换理由的话语性认知。",
     "book_url": "https://search.worldcat.org/isbn/9780367724061",
     "fields": [
@@ -64433,7 +62536,7 @@
     "zh": "叔本华的道德哲学",
     "title": "Schopenhauer’s Moral Philosophy",
     "author": "Patrick Hassan (ed.)",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "重建叔本华的道德哲学，考察其关于行动动机与道德价值的说明。",
     "book_url": "https://search.worldcat.org/isbn/9780367548704",
     "fields": [
@@ -64454,7 +62557,7 @@
     "zh": "数存在吗？关于抽象对象的论辩",
     "title": "Do Numbers Exist? A Debate about Abstract Objects",
     "author": "Peter van Inwagen and William Lane Craig",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以对辩方式比较对数及其他抽象对象的不同本体论承诺。",
     "book_url": "https://search.worldcat.org/isbn/9780367442767",
     "fields": [
@@ -64476,7 +62579,7 @@
     "zh": "公共理性与多样性：重新解释自由主义",
     "title": "Public Reason and Diversity: Reinterpretations of Liberalism",
     "author": "Gerald Gaus",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "当公民所持理由各不相同时，公共理性仍如何为共同政治制度提供辩护？",
     "book_url": "https://search.worldcat.org/isbn/9781316512593",
     "fields": [
@@ -64519,7 +62622,7 @@
     "zh": "伦理学与环境：导论（第二版）",
     "title": "Ethics and the Environment: An Introduction, Second Edition",
     "author": "Dale Jamieson",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从伦理学说明人为什么以及应当怎样对非人生命、自然环境与未来世代负责。",
     "book_url": "https://search.worldcat.org/isbn/9781108994392",
     "fields": [
@@ -64671,7 +62774,7 @@
     "zh": "自由意志的四种观点（第二版）",
     "title": "Four Views on Free Will (2nd edition)",
     "author": "John Martin Fischer, Robert Kane, Derk Pereboom, Manuel Vargas",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "让四种关于自由意志的立场分别陈述和回应彼此，以比较自由、决定与责任的不同组合。",
     "book_url": "https://search.worldcat.org/isbn/9781394161966",
     "fields": [
@@ -64692,7 +62795,7 @@
     "zh": "从性别视角迈向对墨西哥哲学史的伦理批判",
     "title": "Hacia una crítica ética de la historia de la filosofía en México desde la perspectiva de género",
     "author": "Fanny Del Río",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "从性别视角审视墨西哥哲学史的书写方式，追问谁被视为哲学史的主体。",
     "book_url": "https://search.worldcat.org/isbn/9786079960056",
     "fields": [
@@ -64714,7 +62817,7 @@
     "zh": "古典《奥义书》指南",
     "title": "The Classical Upaniṣads: A Guide",
     "author": "Signe Cohen",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "为阅读古典《奥义书》提供文本与概念导引，讨论自我、认识及终极实在。",
     "book_url": "https://search.worldcat.org/isbn/9780197654163",
     "fields": [
@@ -64736,7 +62839,7 @@
     "zh": "《形而上学》评注",
     "title": "Scriptum in Metaphysicam",
     "author": "Richard Rufus of Cornwall",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "理查德·鲁弗斯对亚里士多德《形而上学》的评注，是考察拉丁经院哲学早期接受史的材料。",
     "book_url": "https://search.worldcat.org/isbn/9780197266908",
     "fields": [
@@ -64780,7 +62883,7 @@
     "zh": "目的论",
     "title": "Teleology",
     "author": "Matthew Tugby",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "区分目的性解释的不同形式，考察用功能或目的说明现象究竟意味着什么。",
     "book_url": "https://search.worldcat.org/isbn/9781009257398",
     "fields": [
@@ -64845,7 +62948,7 @@
     "zh": "亚里士多德《论题篇》第六卷：译本、导论与评注",
     "title": "Aristotle: Topics, Book VI, Translated with an Introduction and Commentary",
     "author": "Aristotle",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "为《论题篇》第六卷提供译文与逐段评注，帮助读者理解亚里士多德检验定义的论辩方法。",
     "book_url": "https://search.worldcat.org/isbn/97800199609758",
     "fields": [
@@ -64930,7 +63033,7 @@
     "zh": "采取道德行动",
     "title": "Taking Moral Action",
     "author": "Chuck Huff and Almut Furchert",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "把道德理论转向行动：辨析赞同道德理由与实际上据此采取行动之间的差别。",
     "book_url": "https://search.worldcat.org/isbn/9781444335378",
     "fields": [
@@ -65037,7 +63140,7 @@
     "zh": "模态：一部历史",
     "title": "Modality: A History",
     "author": "Yitzhak Melamed and Samuel Newlands (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过哲学史梳理必然、可能等模态概念的演变，以及不同理论如何划定它们的适用范围。",
     "book_url": "https://search.worldcat.org/isbn/9780190089863",
     "fields": [
@@ -65081,7 +63184,7 @@
     "zh": "与死者共处：论死亡、死者与不朽",
     "title": "Living with the Dead: On Death, the Dead, and Immortality",
     "author": "J. Jeremy Wisnewski",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从生者与死者之间仍然存在的关系，重估死亡、哀悼与不朽的问题。",
     "book_url": "https://search.worldcat.org/isbn/9781032293868",
     "fields": [
@@ -65102,7 +63205,7 @@
     "zh": "玛丽亚·蒙台梭利的道德哲学：能动性与伦理生活",
     "title": "The Moral Philosophy of Maria Montessori: Agency and Ethical Life",
     "author": "Patrick R. Frierson",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "以能动性与伦理生活重新阅读蒙台梭利，揭示她的教育思想所依托的道德哲学。",
     "book_url": "https://search.worldcat.org/isbn/9781350176393",
     "fields": [
@@ -65124,7 +63227,7 @@
     "zh": "布里丹《亚里士多德〈论灵魂〉问题集》",
     "title": "John Buridan’s Questions on Aristotle’s De anima—Iohannis Buridani Quaestiones in Aristotelis De Anima",
     "author": "John Buridan",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "整理布里丹针对亚里士多德《论灵魂》提出的问题，呈现中世纪经院传统如何讨论心灵。",
     "book_url": "https://search.worldcat.org/isbn/9783030944322",
     "fields": [
@@ -65168,7 +63271,7 @@
     "zh": "现象学马克思主义的基础：危机、身体与世界",
     "title": "Groundwork of Phenomenological Marxism: Crisis, Body, World",
     "author": "Ian H. Angus",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "用身体与共同世界的问题连接现象学和马克思主义，考察“危机”为什么既是社会问题也是经验问题。",
     "book_url": "https://search.worldcat.org/isbn/9781793640925",
     "fields": [
@@ -65211,7 +63314,7 @@
     "zh": "城市属于你们：帕特里克·格迪斯的公民教育",
     "title": "La città è vostra. Patrick Geddes: l’educazione alla cittadinanza",
     "author": "Leonardo Ciacci",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "以格迪斯的城市思想考察公民教育：理解并参与城市建设，怎样成为学习公民责任的方式？",
     "book_url": "https://search.worldcat.org/isbn/9788862425490",
     "fields": [
@@ -65255,7 +63358,7 @@
     "zh": "历史认识论的起源与发展：认识论、历史与政治之间",
     "title": "Genesi e sviluppo dell’épistémologie historique. Fra epistemologia, storia e politica",
     "author": "Gerardo Ienna",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "追踪法语历史认识论的发展，考察研究知识的历史如何涉及政治条件与认识规范。",
     "book_url": "https://search.worldcat.org/isbn/9788867609741",
     "fields": [
@@ -65277,7 +63380,7 @@
     "zh": "文德尔班的历史哲学：从新康德主义到新黑格尔主义",
     "title": "Wilhelm Windelband’s Historical Philosophy. The Path from Neo-Kantianism to Neo-Hegelianism",
     "author": "Jacinto Páez Bonifaci",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "考察文德尔班的历史观及其思想转变，并由此重估新康德主义与新黑格尔主义的关系。",
     "book_url": "https://search.worldcat.org/isbn/9783487166544",
     "fields": [
@@ -65299,7 +63402,7 @@
     "zh": "人工意识：机器如何思考并改变人类经验",
     "title": "Coscienza artificiale. Come le macchine pensano e trasformano l’esperienza umana",
     "author": "Lorenzo Perilli",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "探讨机器表现出思维能力是否等于具有意识，以及人工系统如何改变人的经验。",
     "book_url": "https://search.worldcat.org/isbn/9788842833932",
     "fields": [
@@ -65321,7 +63424,7 @@
     "zh": "作为原则的自然：马尔萨斯政治思想中的宪法、社会与政府",
     "title": "La natura in principio. Costituzione, società e governo nel pensiero politico di Thomas Robert Malthus",
     "author": "Jacopo Bonasera",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "从马尔萨斯政治著作中重建自然、制度与治理的联系，不把他简单等同于人口增长公式。",
     "book_url": "https://search.worldcat.org/isbn/9788815391940",
     "fields": [
@@ -65343,7 +63446,7 @@
     "zh": "言语与权力：语言交换的经济学",
     "title": "La parola e il potere. L’economia degli scambi linguistici",
     "author": "Pierre Bourdieu",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "布迪厄分析言说者、听众和制度所处的位置如何决定同一句话在社会中拥有不同分量。",
     "book_url": "https://search.worldcat.org/isbn/9791255340218",
     "fields": [
@@ -65365,7 +63468,7 @@
     "zh": "集合论",
     "title": "Set Theory",
     "author": "John P. Burgess",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "解释集合、无穷及公理化等概念，讨论它们为什么构成现代数学基础的问题。",
     "book_url": "https://search.worldcat.org/isbn/9781108986915",
     "fields": [
@@ -65409,7 +63512,7 @@
     "zh": "重新思考国际研究中的身份本体论",
     "title": "An Ontological Rethinking of Identity in International Studies",
     "author": "Yong-Soo Eun",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "不把国家或群体的身份预设为固定属性，而从本体论层面追问身份如何成立。",
     "book_url": "https://search.worldcat.org/isbn/9783031308826",
     "fields": [
@@ -65431,7 +63534,7 @@
     "zh": "一阶模态逻辑",
     "title": "First-Order Modal Logic, Second Edition",
     "author": "Melvin Fitting and Richard L. Mendelsohn",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "把量词与必然、可能等模态算子置于同一逻辑语言中，讨论其语义与推演方法。",
     "book_url": "https://search.worldcat.org/isbn/9783031407130",
     "fields": [
@@ -65453,7 +63556,7 @@
     "zh": "性别认同：对“成为自己”的权利的批判",
     "title": "Identità di genere. Una critica del diritto a essere sé stessi",
     "author": "Tommaso Gazzolo",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从法哲学质疑“成为自己”作为一项权利的含义，讨论性别认同与主体性之间的张力。",
     "book_url": "https://search.worldcat.org/isbn/9788855198844",
     "fields": [
@@ -65475,7 +63578,7 @@
     "zh": "共情、他者与道德：现象学的视角",
     "title": "Empathy, the Other, and Morality. A Phenomenological Perspective",
     "author": "Haojun Zhang",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过现象学考察人在共情中如何遇见他者，以及这种经验是否构成道德关系的基础。",
     "book_url": "https://search.worldcat.org/isbn/9787108077318",
     "fields": [
@@ -65496,7 +63599,7 @@
     "zh": "作为主权者的劳动者：劳动与民主公民身份",
     "title": "Il lavoratore sovrano. Lavoro e cittadinanza democratica",
     "author": "Axel Honneth",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "追问如果劳动者在工作场所缺少自主，民主公民身份还能在什么意义上得到充分实现。",
     "book_url": "https://search.worldcat.org/isbn/9788815392091",
     "fields": [
@@ -65518,7 +63621,7 @@
     "zh": "叙事本体论",
     "title": "Narrative Ontology",
     "author": "Axel Hutter",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "以叙事的结构讨论生命与存在的可理解性，区分叙述事情和单纯排列事实。",
     "book_url": "https://search.worldcat.org/isbn/9781509543922",
     "fields": [
@@ -65540,7 +63643,7 @@
     "zh": "功能整合：生物个体统一性的理论探究",
     "title": "Functional Integration. A Theoretical Enquiry into the Biological Unit of the Individual",
     "author": "Guglielmo Militello",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "以功能之间的整合为线索，追问在什么条件下多个组成部分可以算作同一个生物个体。",
     "book_url": "https://search.worldcat.org/isbn/9783031947438",
     "fields": [
@@ -65562,7 +63665,7 @@
     "zh": "卢卡奇与批判理论：美学、历史与乌托邦",
     "title": "Georg Lukács and Critical Theory. Aesthetics, History, Utopia",
     "author": "Tyrus Miller",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "将卢卡奇的美学与其历史、乌托邦论述联系起来，重估他在批判理论中的位置。",
     "book_url": "https://search.worldcat.org/isbn/9781399502412",
     "fields": [
@@ -65584,7 +63687,7 @@
     "zh": "论人的逻辑：文德尔班、李凯尔特与拉斯克的哲学人类学与价值学说",
     "title": "Per una logica dell’umano. Antropologia filosofica e Wertlehre in Windelband, Rickert e Lask",
     "author": "Roberto Redaelli",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "比较文德尔班、李凯尔特与拉斯克的价值理论，讨论哲学人类学怎样借助价值解释人的特殊性。",
     "book_url": "https://search.worldcat.org/isbn/9788822905284",
     "fields": [
@@ -65606,7 +63709,7 @@
     "zh": "为过去建模：考古学、历史与动态网络",
     "title": "Modeling the Past: Archaeology, History, and Dynamic Networks",
     "author": "John Terrell, Mark Golitko, Helen Dawson and Marc Kissel",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "讨论如何以动态网络连接考古遗存、历史材料和人类群体的互动，而非把过去视为静止的地图。",
     "book_url": "https://search.worldcat.org/isbn/9781800738690",
     "fields": [
@@ -65758,7 +63861,7 @@
     "zh": "人类的演化转型：从动物智能到文化",
     "title": "Ghirlanda & Lind, The Human Evolutionary Transition",
     "author": "Magnus Enquist, Stefano Ghirlanda & Johan Lind",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "用动物智能与文化积累之间的差别解释人类演化中的关键转型。",
     "book_url": "",
     "fields": [
@@ -65800,7 +63903,7 @@
     "zh": "人工智能之镜",
     "title": "The AI Mirror",
     "author": "Shannon Vallor",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "把人工智能看作映照既有人类实践的镜子，讨论社会为何不能从技术中直接得到道德方向。",
     "book_url": "",
     "fields": [
@@ -65822,7 +63925,7 @@
     "zh": "十字路口的量子理论：重访1927年索尔维会议",
     "title": "Quantum Theory at the Crossroads: Reconsidering the 1927 Solvay Conference",
     "author": "Bacciagaluppi, G. and Valentini, A.",
-    "pub_year": null,
+    "pub_year": 2009,
     "summary": "重访1927年索尔维会议的讨论，重建量子理论不同解释在定型之前的竞争。",
     "book_url": "",
     "fields": [
@@ -65836,7 +63939,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/ryckman-on-bacciagaluppi-and-crull/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -65845,7 +63948,7 @@
     "zh": "量子对话：一场革命的形成",
     "title": "Quantum Dialogue: The Making of a Revolution",
     "author": "Beller, M.",
-    "pub_year": null,
+    "pub_year": 1999,
     "summary": "通过物理学家之间的论辩考察量子理论的形成，把科学革命还原为判断与说服的过程。",
     "book_url": "",
     "fields": [
@@ -65859,7 +63962,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/ryckman-on-bacciagaluppi-and-crull/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -65890,7 +63993,7 @@
     "zh": "量子力学的哲学：量子力学解释的历史考察",
     "title": "The Philosophy of Quantum Mechanics: The Interpretation of Quantum Mechanics in Historical Perspective",
     "author": "Jammer, M.",
-    "pub_year": null,
+    "pub_year": 1974,
     "summary": "以历史线索比较量子力学的解释方案，辨析物理理论与对其含义的哲学理解。",
     "book_url": "",
     "fields": [
@@ -65904,7 +64007,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/ryckman-on-bacciagaluppi-and-crull/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -65913,7 +64016,7 @@
     "zh": "为什么只有我们：语言与演化",
     "title": "Why Only Us: Language and Evolution",
     "author": "Berwick, R. C. and Chomsky, N.",
-    "pub_year": null,
+    "pub_year": 2016,
     "summary": "从人类独有的语言能力出发，研究何种机制及演化过程能解释这种能力。",
     "book_url": "",
     "fields": [
@@ -65926,7 +64029,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/morin-on-schulz/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66255,7 +64358,7 @@
     "zh": "控制论导论",
     "title": "An Introduction to Cybernetics",
     "author": "Ashby, W. R.",
-    "pub_year": null,
+    "pub_year": 1956,
     "summary": "用反馈、控制和变异的基本概念说明调节系统的行为，是控制论的经典入门。",
     "book_url": "",
     "fields": [
@@ -66269,7 +64372,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/colombo-on-nave/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66371,7 +64474,7 @@
     "zh": "逻辑：探究的理论",
     "title": "Logic: The Theory of Inquiry",
     "author": "Dewey, J.",
-    "pub_year": null,
+    "pub_year": 1938,
     "summary": "杜威把逻辑放回解决具体疑难的探究过程，讨论判断与证据怎样形成。",
     "book_url": "",
     "fields": [
@@ -66385,7 +64488,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66394,7 +64497,7 @@
     "zh": "表征与干预：自然科学哲学导论",
     "title": "Representing and Intervening: Introductory Topics in the Philosophy of Natural Science",
     "author": "Hacking, I.",
-    "pub_year": null,
+    "pub_year": 1983,
     "summary": "以科学实验中的干预与操作重新审视实在论，把“关于世界的表征”与“实际操弄世界”区分开来。",
     "book_url": "",
     "fields": [
@@ -66407,7 +64510,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66416,7 +64519,7 @@
     "zh": "彻底经验主义论文集",
     "title": "Essays in Radical Empiricism",
     "author": "James, W.",
-    "pub_year": null,
+    "pub_year": 1912,
     "summary": "詹姆斯以彻底经验主义说明事物之间的关系也能直接进入经验。",
     "book_url": "",
     "fields": [
@@ -66429,7 +64532,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66438,7 +64541,7 @@
     "zh": "科学多元主义",
     "title": "Scientific Pluralism",
     "author": "Kellert, S. H., Longino, H. E. and Waters, C. K.",
-    "pub_year": null,
+    "pub_year": 2006,
     "summary": "比较科学中多种理论、模型和方法共存的理由，追问统一性何时必要、何时有害。",
     "book_url": "",
     "fields": [
@@ -66451,7 +64554,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66460,7 +64563,7 @@
     "zh": "进步及其问题：迈向科学增长理论",
     "title": "Progress and Its Problems: Toward a Theory of Scientific Growth",
     "author": "Laudan, L.",
-    "pub_year": null,
+    "pub_year": 1977,
     "summary": "以解决问题的能力而非仅以逼近真理来评价科学进步。",
     "book_url": "",
     "fields": [
@@ -66473,7 +64576,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66482,7 +64585,7 @@
     "zh": "量子力学的哲学基础",
     "title": "Philosophic Foundations of Quantum Mechanics",
     "author": "Reichenbach, H.",
-    "pub_year": null,
+    "pub_year": 1944,
     "summary": "讨论量子力学的概率、解释与认识论基础，界定物理形式体系的哲学含义。",
     "book_url": "",
     "fields": [
@@ -66496,7 +64599,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66505,7 +64608,7 @@
     "zh": "时间的方向",
     "title": "The Direction of Time",
     "author": "Reichenbach, H.",
-    "pub_year": null,
+    "pub_year": 1956,
     "summary": "从物理过程的非对称性出发，研究过去与未来何以不同。",
     "book_url": "",
     "fields": [
@@ -66518,7 +64621,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66527,7 +64630,7 @@
     "zh": "空间与时间的哲学",
     "title": "The Philosophy of Space and Time",
     "author": "Reichenbach, H.",
-    "pub_year": null,
+    "pub_year": 1957,
     "summary": "考察几何、物理测量与约定如何共同决定时空概念的意义。",
     "book_url": "",
     "fields": [
@@ -66540,7 +64643,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66549,7 +64652,7 @@
     "zh": "实践转向之后的科学：科学哲学、科学史与科学社会研究",
     "title": "Science after the Practice Turn in the Philosophy, History, and Social Studies of Science",
     "author": "Soler, L., Zwart, S., Lynch, M. and Israel-Jost, V.",
-    "pub_year": null,
+    "pub_year": 2014,
     "summary": "研究对象从“科学理论是什么”转向“科学家做什么”之后，科学哲学、历史与社会研究如何改变。",
     "book_url": "",
     "fields": [
@@ -66562,7 +64665,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/odenbaugh-on-bausman/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66616,7 +64719,7 @@
     "zh": "空间、时间与引力",
     "title": "Space, Time, and Gravitation",
     "author": "Eddington, A.",
-    "pub_year": null,
+    "pub_year": 1920,
     "summary": "爱丁顿说明相对论如何重构空间、时间和引力的联系，面向非专门读者阐释其物理图景。",
     "book_url": "",
     "fields": [
@@ -66630,7 +64733,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/suarez-on-kennefick/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66705,7 +64808,7 @@
     "zh": "使之明晰：推理、表征与话语承诺",
     "title": "Making It Explicit: Reasoning, Representing, and Discursive Commitment",
     "author": "Brandom, R. B.",
-    "pub_year": null,
+    "pub_year": 1994,
     "summary": "布兰顿以推理实践、承诺与资格说明概念内容和话语规范如何形成。",
     "book_url": "",
     "fields": [
@@ -66732,7 +64835,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-single-minded-animal-shared-intentionality-normativity-and-the-foundations-of-discursive-cognition/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66822,7 +64925,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/wilson-on-brading-and-stan/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66853,7 +64956,7 @@
     "zh": "自然哲学的数学原理",
     "title": "The Principia",
     "author": "Newton, I.",
-    "pub_year": null,
+    "pub_year": 1999,
     "summary": "牛顿用数学原理把地面运动与天体运动纳入共同的说明框架。",
     "book_url": "",
     "fields": [
@@ -66867,7 +64970,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/wilson-on-brading-and-stan/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -66898,7 +65001,7 @@
     "zh": "分子动力学与光的波动理论讲演",
     "title": "Lectures on Molecular Dynamics and the Wave Theory of Light",
     "author": "William Thomson (Lord Kelvin)",
-    "pub_year": null,
+    "pub_year": 1884,
     "summary": "用分子动力学考察光的波动理论，展示机械模型与物理说明之间的联系。",
     "book_url": "",
     "fields": [
@@ -66912,7 +65015,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/wilson-on-brading-and-stan/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -67077,7 +65180,7 @@
     "zh": "面向现实者的实在论：一种新的实用主义科学哲学",
     "title": "Realism for Realistic People: A New Pragmatist Philosophy of Science",
     "author": "Chang, H.",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "借实用主义重写科学实在论，把真实的知识与能在现实实践中持续发挥作用的探究联系起来。",
     "book_url": "",
     "fields": [
@@ -67090,7 +65193,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/brown-on-andersen-and-mitchel/",
-        "relation": "bibliography"
+        "relation": "body"
       },
       {
         "kind": "书评",
@@ -67202,7 +65305,7 @@
     "zh": "相对论物理学原理",
     "title": "Principles of Relativity Physics",
     "author": "Anderson, J. L.",
-    "pub_year": null,
+    "pub_year": 1967,
     "summary": "从物理原理说明相对论，厘清观测者、可变物理量与不变结构的关系。",
     "book_url": "",
     "fields": [
@@ -67216,7 +65319,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/de-haro-on-read/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -67238,7 +65341,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/de-haro-on-read/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ],
     "classic": false,
@@ -67249,7 +65352,7 @@
     "zh": "自然与人工系统中的适应",
     "title": "Adaptation in Natural and Artificial Systems: An Introductory Analysis with Applications to Biology, Control, and Artificial Intelligence",
     "author": "Holland, J. H.",
-    "pub_year": null,
+    "pub_year": 1975,
     "summary": "以适应性过程连接自然系统与人工系统，研究选择机制怎样产生复杂的组织行为。",
     "book_url": "",
     "fields": [
@@ -67263,7 +65366,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/hudson-on-vallor/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -67272,7 +65375,7 @@
     "zh": "控制论：动物和机器中的控制与通信",
     "title": "Cybernetics or Control and Communication in the Animal and the Machine",
     "author": "Norbert Wiener",
-    "pub_year": null,
+    "pub_year": 1961,
     "summary": "维纳用控制、反馈、通信的共同原理比较生物与机器。",
     "book_url": "",
     "fields": [
@@ -67286,7 +65389,7 @@
         "source": "BJPS Review of Books",
         "year": 2025,
         "url": "https://www.thebsps.org/reviewofbooks/hudson-on-vallor/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -67295,7 +65398,7 @@
     "zh": "晚期古代知识的基督教化：思想与物质的变迁",
     "title": "The Christianization of knowledge in late antiquity: intellectual and material transformations",
     "author": "Mark Letteney",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "研究晚期古代知识的基督教化怎样同时改变知识内容与制作、保存和传递知识的物质条件。",
     "book_url": "",
     "fields": [
@@ -67317,7 +65420,7 @@
     "zh": "理解神话：与吕克·布里松的对话",
     "title": "Making sense of myth: conversations with Luc Brisson",
     "author": "Gerard Naddaf, Louis-André Dorion",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "在与柏拉图研究者布里松的对谈中追问：哲学家为什么解释神话，又如何区别神话与论证。",
     "book_url": "",
     "fields": [
@@ -67338,7 +65441,7 @@
     "zh": "恩培多克勒：在诸神之路上",
     "title": "Empédocle. Sur le chemin des dieux",
     "author": "Jean-Claude Picot",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "通过恩培多克勒诗篇的残篇考察自然论、神祇与人的命运如何彼此关联。",
     "book_url": "https://search.worldcat.org/isbn/9782251452579",
     "fields": [
@@ -67359,7 +65462,7 @@
     "zh": "晚期斯多亚主义：公元前155年至公元200年的文献与导论",
     "title": "Later Stoicism 155 BC to AD 200: an introduction and collection of sources in translation",
     "author": "Brad Inwood",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "译注晚期斯多亚派文献，呈现学派在希腊化晚期到罗马帝国时期的延续和转变。",
     "book_url": "https://search.worldcat.org/isbn/9781107029798",
     "fields": [
@@ -67381,7 +65484,7 @@
     "zh": "前苏格拉底哲学家（第一卷）：从泰勒斯到赫拉克利特",
     "title": "Presocratici. Vol. I: sentieri di sapienza attraverso la Ionia e oltre da Talete e Eraclito",
     "author": "M. Laura Gemelli-Marciano",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "通过文本与说明追溯爱奥尼亚思想，从泰勒斯至赫拉克利特的自然探究及其智慧观。",
     "book_url": "https://search.worldcat.org/isbn/9788804777977",
     "fields": [
@@ -67402,7 +65505,7 @@
     "zh": "花园的后世：帝国早期至晚期古代的伊壁鸠鲁思想接受史",
     "title": "Afterlives of the garden. Receptions of Epicurean thought in the early Empire and late antiquity",
     "author": "Gregson Davis, Sergio Yona",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "研究伊壁鸠鲁的花园学派如何被罗马帝国早期至晚期古代的读者接受和改造。",
     "book_url": "https://search.worldcat.org/isbn/9783111021928",
     "fields": [
@@ -67430,7 +65533,7 @@
     "zh": "身体之图，心灵之图",
     "title": "A map of the body, a map of the mind: visualising geographical knowledge in the Roman world",
     "author": "Iain Ferris",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从地图及其他视觉形式考察罗马世界如何组织和传达地理知识，连接身体经验与空间想象。",
     "book_url": "",
     "fields": [
@@ -67452,7 +65555,7 @@
     "zh": "普罗提诺与奥古斯丁论灵魂的中间地位",
     "title": "Plotinus and Augustine on the mid-rank of soul: navigating two worlds",
     "author": "Joseph Torchia",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "对读普罗提诺与奥古斯丁，考察灵魂位于感性世界与超感官世界之间意味着什么。",
     "book_url": "https://search.worldcat.org/isbn/9781666928341",
     "fields": [
@@ -67473,7 +65576,7 @@
     "zh": "奥维德《变形记》与环境想象",
     "title": "Ovid’s Metamorphoses and the environmental imagination",
     "author": "Francesca Martelli, Giulia Sissa",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从环境想象的角度重读奥维德《变形记》，探讨人与非人生命、自然变化间的关系。",
     "book_url": "",
     "fields": [
@@ -67495,7 +65598,7 @@
     "zh": "亚里士多德的辩证法：《论题篇》《辩谬篇》及相关文本",
     "title": "Aristotle’s dialectic: Topics, Sophistical Refutations, and related texts",
     "author": "C. D. C. Reeve",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "结合《论题篇》《辩谬篇》等文献，考察亚里士多德如何区分有根据的辩论与表面的反驳。",
     "book_url": "https://search.worldcat.org/isbn/9781647921675",
     "fields": [
@@ -67517,7 +65620,7 @@
     "zh": "哲学的大路与小径：从阿那克西曼德到维特根斯坦",
     "title": "Wege und Seitenwege der Philosophie: von Anaximander bis Wittgenstein",
     "author": "Rafael Ferber",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "在古代与现代哲学家之间追踪问题的延续与岔路，以个案呈现哲学史的多条线索。",
     "book_url": "https://search.worldcat.org/isbn/9783110790603",
     "fields": [
@@ -67538,7 +65641,7 @@
     "zh": "品达的诗学与宗教：表演与祭仪",
     "title": "Poetics and religion in Pindar: ambits of performance and cult",
     "author": "Agis Marinis",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "考察品达诗歌在表演与祭仪语境中的作用，连接诗歌形式、宗教经验与公共活动。",
     "book_url": "https://search.worldcat.org/isbn/9781138090170",
     "fields": [
@@ -67560,7 +65663,7 @@
     "zh": "波菲利：《致玛尔凯拉书》",
     "title": "Porphyre. Lettre à Marcella",
     "author": "Jean-François Pradeau",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "波菲利致妻子玛尔凯拉的哲学书信，讨论在现实生活中如何实行哲学、节制与敬神。",
     "book_url": "https://search.worldcat.org/isbn/9789004685345",
     "fields": [
@@ -67581,7 +65684,7 @@
     "zh": "智慧之屋，天国之门：雅典与耶路撒冷",
     "title": "Wisdom’s house, heaven’s gate: Athens and Jerusalem in the Middle Ages",
     "author": "Teresa Shawcross",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以“雅典与耶路撒冷”讨论中世纪哲学与宗教传统的相遇，不把两者简单看作彼此排斥。",
     "book_url": "",
     "fields": [
@@ -67602,7 +65705,7 @@
     "zh": "希腊文与阿拉伯文传统中的托勒密宇宙论",
     "title": "Ptolemy’s cosmology in Greek and Arabic. The background and legacy of the Planetary Hypotheses",
     "author": "Paul Hullmeine",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过希腊文和阿拉伯文传统考察托勒密的宇宙模型如何被传承与理解。",
     "book_url": "",
     "fields": [
@@ -67623,7 +65726,7 @@
     "zh": "辛普利修斯《亚里士多德〈物理学〉注》：论位置与时间的插论",
     "title": "Simplicius de Cilicie. Commentaire à la Physique d’Aristote: digressions sur le lieu et sur le temps",
     "author": "Pantelis Golitsis, Philippe Hoffmann",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过辛普利修斯的《物理学》评注，重构古代晚期关于地点与时间的争论。",
     "book_url": "https://search.worldcat.org/isbn/9783110786002",
     "fields": [
@@ -67645,7 +65748,7 @@
     "zh": "西塞罗：《论共和国》",
     "title": "Cicero: De Re Publica",
     "author": "Gesine Manuwald",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "西塞罗以对话讨论共和国的构成、混合政体及政治共同体所依靠的正义观。",
     "book_url": "",
     "fields": [
@@ -67666,7 +65769,7 @@
     "zh": "盖伦：《论免于悲伤》与《论我自己的见解》",
     "title": "Galen: “On Avoiding Distress” and “On My Own Opinions”",
     "author": "Ioannis Polemis, Sophia Xenophontos",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "收录盖伦两篇关于如何面对损失及其自身哲学立场的作品，呈现医学作者的伦理关切。",
     "book_url": "https://search.worldcat.org/isbn/9783111320410",
     "fields": [
@@ -67687,7 +65790,7 @@
     "zh": "帝国时代的“人文”：从普林尼说起",
     "title": "“Humanitas” in the imperial age: from Pliny the Younger to Symmachus",
     "author": "Simone Mollea",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "考察从小普林尼到叙马库斯的罗马作者如何使用 humanitas 概念来界定人的修养与共同生活。",
     "book_url": "",
     "fields": [
@@ -67708,7 +65811,7 @@
     "zh": "共同生活：亚里士多德伦理学论文集",
     "title": "Living together: essays on Aristotle’s ethics",
     "author": "Jennifer Whiting",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "以共同生活为切入点阅读亚里士多德伦理学，研究德性、友爱与实践的联系。",
     "book_url": "https://search.worldcat.org/isbn/9780199969678",
     "fields": [
@@ -67730,7 +65833,7 @@
     "zh": "希腊罗马世界的环境思想",
     "title": "Environmental thought in the Graeco-Roman world",
     "author": "Orietta Dora Cordovana",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "梳理希腊罗马文本中有关自然环境及人类活动的思考，避免把现代环境观直接投射回古代。",
     "book_url": "",
     "fields": [
@@ -67752,7 +65855,7 @@
     "zh": "历史与宗教研究：古代世界",
     "title": "History and the study of religion: the ancient Mediterranean as a test case",
     "author": "Stanley Stowers",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "把古代地中海作为检验案例，追问历史研究的方法如何影响我们对“宗教”的界定。",
     "book_url": "",
     "fields": [
@@ -67773,7 +65876,7 @@
     "zh": "普罗克洛论整体与部分：重估新柏拉图主义的部分论",
     "title": "Proclus on whole and part: a reappraisal of mereology in Neoplatonic metaphysics",
     "author": "Arthur Oosthout",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "追踪普罗克洛对“整体”与“部分”的不同用法，重估新柏拉图主义的本体论层次。",
     "book_url": "https://search.worldcat.org/isbn/9789004721753",
     "fields": [
@@ -67795,7 +65898,7 @@
     "zh": "赫尔米亚斯：《柏拉图〈斐德若篇〉257C–279C注》",
     "title": "Hermias: On Plato, Phaedrus 257C-279C, with ‘Syrianus’: Introduction to Hermogenes on Styles",
     "author": "Dirk Baltzly, Michael Share",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "提供赫尔米亚斯对《斐德若篇》后半部的注释译文，并收入与修辞教学有关的叙利亚努斯文本。",
     "book_url": "https://search.worldcat.org/isbn/9781350363762",
     "fields": [
@@ -67817,7 +65920,7 @@
     "zh": "奥古斯丁《忏悔录》：拉丁文读本（第一至九卷）",
     "title": "The Confessions of Saint Augustine: a Latin reader’s edition. Books I-IX",
     "author": "K.A. Bergdorf",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "为阅读《忏悔录》前九卷拉丁原文提供导引，呈现奥古斯丁如何叙述记忆、欲望与归信。",
     "book_url": "https://search.worldcat.org/isbn/9781645853886",
     "fields": [
@@ -67838,7 +65941,7 @@
     "zh": "雅典的色诺芬：苏格拉底派看斯巴达",
     "title": "Xenophon of Athens: a Socratic on Sparta",
     "author": "Noreen Humble",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "从色诺芬的苏格拉底背景重读其斯巴达书写，讨论政治制度与道德教育的关系。",
     "book_url": "https://search.worldcat.org/isbn/9781108479974",
     "fields": [
@@ -67859,7 +65962,7 @@
     "zh": "亚里士多德《政治学》指南",
     "title": "Aristotele, La Politica: guida",
     "author": "Mirko Canevaro, Cesare Zizza",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "按文本问题导读《政治学》，说明亚里士多德为何从家庭和公民出发研究政体。",
     "book_url": "https://search.worldcat.org/isbn/9788891335098",
     "fields": [
@@ -67881,7 +65984,7 @@
     "zh": "金色的过度：尼禄时代罗马的艺术与不可思议的美学",
     "title": "Golden excess: art and the aesthetics of the incredible in Neronian Rome",
     "author": "Eric R. Varner",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "研究尼禄时代艺术为何追求奢华和不可思议的效果，以及这种观看体验的价值尺度。",
     "book_url": "https://search.worldcat.org/isbn/9789004702967",
     "fields": [
@@ -67903,7 +66006,7 @@
     "zh": "色诺芬的苏格拉底式修辞：《会饮》中的德性、爱欲与哲学",
     "title": "Xenophon’s Socratic rhetoric: virtue, eros, and philosophy in the Symposium",
     "author": "Dustin A. Gish",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "以色诺芬《会饮》为案例分析苏格拉底式修辞如何把爱欲、德性与哲学生活联系起来。",
     "book_url": "https://search.worldcat.org/isbn/9781666903164",
     "fields": [
@@ -67924,7 +66027,7 @@
     "zh": "罗马帝国中的哲学家、犹太人与基督徒：权威、文本与传统",
     "title": "Philosophers, Jews, and Christians in the Roman empire: authority, text, and tradition",
     "author": "Leslie Kelly",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "比较罗马帝国哲学家与犹太、基督教作者如何借助文本和传统确立知识权威。",
     "book_url": "https://search.worldcat.org/isbn/9781032904214",
     "fields": [
@@ -67945,7 +66048,7 @@
     "zh": "斯多亚派的宇宙：早期斯多亚派论大火、宇宙生成与循环",
     "title": "The Stoic cosmos: conflagration, cosmogony, and recurrence in early Stoicism",
     "author": "Ricardo Salles",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "解释早期斯多亚派关于宇宙大火、再生与循环的论证，以及宇宙秩序能否反复重现。",
     "book_url": "https://search.worldcat.org/isbn/9781009422796",
     "fields": [
@@ -67967,7 +66070,7 @@
     "zh": "色诺芬的《长征记》：一部苏格拉底式的历史",
     "title": "Xenophon’s anabasis: a Socratic history",
     "author": "Shane Brennan",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "把《长征记》作为苏格拉底传统中的历史书写来读，分析叙事怎样检验领导与判断。",
     "book_url": "https://search.worldcat.org/isbn/9781474489881",
     "fields": [
@@ -67988,7 +66091,7 @@
     "zh": "少数人的哲学与基督徒：波菲利哲学著作的文本传承",
     "title": "The Philosophy of the Few against the Christians. An Inquiry into the Textual Transmission of Porphyry's Philosophy according to the Chaldean Oracles",
     "author": "Pier Franco Beatrice",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "追查波菲利相关论著在基督教论争中的文本传承，区分古代引述与后来的重构。",
     "book_url": "https://search.worldcat.org/isbn/9789004680067",
     "fields": [
@@ -68009,7 +66112,7 @@
     "zh": "全球启蒙：西方的进步与中国科学",
     "title": "A Global Enlightenment. Western Progress and Chinese Science",
     "author": "Alexander Statman",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "通过西方进步观与中国科学的相遇，重新理解启蒙为何是跨文化知识交流的产物。",
     "book_url": "https://search.worldcat.org/isbn/9780226825762",
     "fields": [
@@ -68030,7 +66133,7 @@
     "zh": "身体与物：1900年前后艺术和科学中的力量与触觉经验",
     "title": "Körper & Objekte. Kraft- und Berührungserfahrungen in Kunst und Wissenschaft um 1900",
     "author": "Thomas Moser",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "以1900年前后的作品、物件和科学实践考察力与触觉怎样参与感知和知识生产。",
     "book_url": "",
     "fields": [
@@ -68052,7 +66155,7 @@
     "zh": "使批判理论重获当代性：阿多诺与福柯论主体、权力与意识形态",
     "title": "Kritische Theorie aktualisieren. Adorno und Foucault in den Kraftfeldern von Subjekt, Macht und Ideologie",
     "author": "Paul Erxleben",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "将阿多诺与福柯并读，考察两人关于主体、权力、意识形态的分析对当代批判理论有何用处。",
     "book_url": "https://search.worldcat.org/isbn/9783837672480",
     "fields": [
@@ -68074,7 +66177,7 @@
     "zh": "历史思维：一门学科方法的基本原理",
     "title": "Geschichtsdenken. Grundzüge einer fachspezifischen Methodik",
     "author": "Hans-Jürgen Pandel",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "研究历史解释区别于一般叙事的推理与方法，说明学习历史需要怎样的判断。",
     "book_url": "",
     "fields": [
@@ -68095,7 +66198,7 @@
     "zh": "演说家也是哲学家：泰米斯提乌斯与帝国权威的伦理基础",
     "title": "Ganz Rhetor, ganz Philosoph - Themistios als Lobredner auf Valens. Ethik als göttliche Herrschaftslegitimation",
     "author": "Simone Mehr",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "考察泰米斯提乌斯向瓦伦斯皇帝所作的颂辞，分析伦理论证如何为帝国权威提供正当性。",
     "book_url": "https://search.worldcat.org/isbn/9783111012957",
     "fields": [
@@ -68117,7 +66220,7 @@
     "zh": "古代哲学家研究：学园、藏书与论争",
     "title": "Études sur les philosophes antiques leurs écoles, leurs bibliothèques, leurs combats",
     "author": "Richard Goulet",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过古代哲学家的学园组织、图书收藏和论战，重建哲学活动的物质及社会条件。",
     "book_url": "https://search.worldcat.org/isbn/9782711631605",
     "fields": [
@@ -68138,7 +66241,7 @@
     "zh": "马克思咖啡馆：从社会研究所的起源到法兰克福学派",
     "title": "Café Marx. Das Institut für Sozialforschung von den Anfängen bis zur Frankfurter Schule",
     "author": "Philipp Lenhard",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "重建法兰克福社会研究所的创立与演变，追问所谓“法兰克福学派”如何成为共同的思想计划。",
     "book_url": "",
     "fields": [
@@ -68160,7 +66263,7 @@
     "zh": "罗杰·培根：《道德哲学》",
     "title": "Ruggero Bacone: Moralis philosophia",
     "author": "Paola Bernardini、Carla Casagrande、Chiara Crisciani 等 (a cura di)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以罗杰·培根的道德哲学著作为中心，呈现中世纪知识体系中伦理学的位置及其论证。",
     "book_url": "https://search.worldcat.org/isbn/9788892903029",
     "fields": [
@@ -68181,7 +66284,7 @@
     "zh": "神秘主义与寓意解经：波菲利论神像",
     "title": "Mystik und Allegorese. Der Platoniker Porphyrios über Götterstatuen (Περὶ ἀγαλμάτων). Eine Studie zur spätantiken Religionsphilosophie",
     "author": "Irmgard Männlein",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "讨论波菲利如何以寓意解释神像，并由此探究哲学家理解传统崇拜的方式。",
     "book_url": "https://search.worldcat.org/isbn/9783515135177",
     "fields": [
@@ -68202,7 +66305,7 @@
     "zh": "艺术与迁徙的交织历史：理论、场所与研究方法",
     "title": "Entangled Histories of Art and Migration. Theories, Sites and Research Methods",
     "author": "Cathrine Bublatzky、Burcu Dogramaci、Kerstin Pinther 等 (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "将迁徙视为艺术史的构成因素，比较研究作品、艺术家与观念跨越边界的方法。",
     "book_url": "https://search.worldcat.org/isbn/9781835950470",
     "fields": [
@@ -68224,7 +66327,7 @@
     "zh": "亚里士多德注释及其传承：从古代到近代早期",
     "title": "Aristoteles-Kommentare und ihre Überlieferung. Wichtige Etappen von der Antike bis in die frühe Neuzeit. Akten der 20. Tagung der Karl und Gertrud Abel-Stiftung vom 26. bis 28. Oktober 2017 in Hamburg",
     "author": "Christian Brockmann、Daniel Deckers、Stefano Valente (Hgg.)",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "考察从古代至近代早期亚里士多德注释本的形成、抄传与阅读方式。",
     "book_url": "https://search.worldcat.org/isbn/9783111244372",
     "fields": [
@@ -68246,7 +66349,7 @@
     "zh": "内心之家，或良知之书",
     "title": "De interiori domo sive Liber de conscientia. Der Traktat Vom inneren Haus oder Das Buch vom Gewissen",
     "author": "Mirko Breitenstein / Susanne Linscheid-Burdich (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "编辑被称作《内心之家》或《良知之书》的文本，以中世纪修道传统的心灵省察为核心。",
     "book_url": "",
     "fields": [
@@ -68267,7 +66370,7 @@
     "zh": "彼得·伦巴德《箴言集》的开篇讲演：欧洲经院哲学文类研究",
     "title": "Principia on the Sentences of Peter Lombard. Exploring an Uncharted Scholastic Philosophical Genre Across Europe. Part I and II",
     "author": "Monica Brînzei、William O. Duba (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "研究围绕《箴言集》展开的学年开讲文本，使一种常被忽略的经院哲学文类得到辨析。",
     "book_url": "https://search.worldcat.org/isbn/9782503612089",
     "fields": [
@@ -68289,7 +66392,7 @@
     "zh": "斯彪西波：柏拉图主义被遗忘的声音",
     "title": "Speusippus. A forgotten Voice of Platonism",
     "author": "Giulia De Cesaris",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "重建柏拉图继任者斯彪西波的思想，考察他在早期学园中不同于柏拉图的位置。",
     "book_url": "https://search.worldcat.org/isbn/9781032874180",
     "fields": [
@@ -68311,7 +66414,7 @@
     "zh": "中世纪英格兰的柏拉图：异教徒、科学家、炼金术士与神学家",
     "title": "Plato in Medieval England. Pagan, Scientist, Alchemist, Theologian",
     "author": "Sears Jayne、Christopher Moore (eds.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "追踪中世纪英格兰赋予柏拉图的不同形象，比较哲学、科学、炼金术和神学的阅读。",
     "book_url": "https://search.worldcat.org/isbn/9782503601083",
     "fields": [
@@ -68332,7 +66435,7 @@
     "zh": "从月球到大地：中世纪拉丁世界围绕亚里士多德《气象学》卷一的争论",
     "title": "De la Lune à la Terre. Les débats sur le premier livre des Météorologiques d'Aristote au Moyen Âge latin (la tradition parisienne, XIIIe -XVe siècles)",
     "author": "Aurora Panzica",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "借巴黎传统的评注文本重建对《气象学》第一卷的争论，考察中世纪自然哲学的论证方法。",
     "book_url": "https://search.worldcat.org/isbn/9782503606279",
     "fields": [
@@ -68354,7 +66457,7 @@
     "zh": "早期基督教对斯多亚哲学的接受",
     "title": "Frühchristliche Stoarezeption. Zur Rezeption einer philosophischen Schule in den apologetischen und antihäretischen Schriften des 2. und frühen 3. Jahrhunderts",
     "author": "Charlotte Kirsch-Klingelhöffer",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "研究早期基督教护教与反异端作品如何取用或批评斯多亚学派的教义。",
     "book_url": "https://search.worldcat.org/isbn/9783161633171",
     "fields": [
@@ -68376,7 +66479,7 @@
     "zh": "牛津希腊化哲学手册",
     "title": "The Oxford Handbook of Hellenistic Philosophy",
     "author": "Jacob Klein、Nathan Powers",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "从主要学派、代表人物及共同的问题出发，呈现希腊化时期哲学相互竞争的理论图景。",
     "book_url": "https://search.worldcat.org/isbn/9780190695170",
     "fields": [
@@ -68397,7 +66500,7 @@
     "zh": "排序、比较、叙事：17至18世纪剪贴册的知识组织",
     "title": "Ordnen - Vergleichen - Erzählen. Materialität, kennerschaftliche Praxis und Wissensorganisation in Klebebänden des 17. und 18. Jahrhunderts",
     "author": "Elisabeth Oy-Marra / Annkatrin Kaul-Trivolis (Hgg.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从剪贴册中排列、比较和叙事的实践考察早期近代图像知识的生产。",
     "book_url": "",
     "fields": [
@@ -68419,7 +66522,7 @@
     "zh": "边境之地：新梅斯蒂萨",
     "title": "Terres frontalières. LA FRONTERA. La nouvelle mestiza",
     "author": "Gloria Anzaldúa",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "将语言、种族、性别与国境交织起来，借新梅斯蒂萨意识讨论跨越身份边界的经验。",
     "book_url": "",
     "fields": [
@@ -68440,7 +66543,7 @@
     "zh": "酷儿现象学：定向、对象与他者",
     "title": "Queer Phenomenology. Orientations, objets et autres",
     "author": "Sara Ahmed",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "艾哈迈德从身体的方向感重新思考性取向：哪些空间、物件与生活道路显得触手可及？",
     "book_url": "",
     "fields": [
@@ -68462,7 +66565,7 @@
     "zh": "与麻烦共处",
     "title": "Vivre avec le trouble",
     "author": "Donna J. Haraway",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "哈拉维不把生态危机处理成等待技术拯救的问题，而讨论不同物种如何在受损世界共同生活。",
     "book_url": "",
     "fields": [
@@ -68483,7 +66586,7 @@
     "zh": "世界烦躁：世界崩塌的声音",
     "title": "Dysphoria Mundi. Le son du monde qui s’écroule",
     "author": "Paul B. Preciado",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "从情感、身体、性别及生态危机诊断当代生活，并思考旧有分类瓦解后主体如何改变。",
     "book_url": "",
     "fields": [
@@ -68504,7 +66607,7 @@
     "zh": "无序的美学：迈向另一种乌托邦观",
     "title": "Esthétiques du désordre. Vers une autre pensée de l’utopie",
     "author": "Judith Cohen, Samy Lagrange et Aurore Turbiau (dir.)",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "汇集关于艺术、无序与乌托邦的讨论，追问形式上的扰动如何打开新的政治想象。",
     "book_url": "",
     "fields": [
@@ -68526,7 +66629,7 @@
     "zh": "巡游乌托邦：酷儿未来的彼时与彼地",
     "title": "Cruiser l’utopie. L’après et ailleurs de l’advenir queer",
     "author": "José Esteban Muñoz",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "穆尼奥斯把酷儿性理解为尚未实现的未来，从表演与艺术中寻找超越当下的可能。",
     "book_url": "",
     "fields": [
@@ -68548,7 +66651,7 @@
     "zh": "身份之后：跨性别经验与女性主义",
     "title": "Après l’identité. Transitude & féminisme",
     "author": "Pauline Clochec",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "将跨性别经验与女性主义放在共同的政治和概念问题下，考察身份概念能说明什么、又遮蔽什么。",
     "book_url": "",
     "fields": [
@@ -68570,7 +66673,7 @@
     "zh": "走向酷儿规范性",
     "title": "Vers la normativité queer",
     "author": "Pierre Niedergang",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "追问酷儿思想在批判正常化的同时，能否及如何提出自身的规范判断。",
     "book_url": "",
     "fields": [
@@ -68592,7 +66695,7 @@
     "zh": "倾听的文学：从佩雷克到罗森塔尔的声音采集",
     "title": "Une littérature de l’écoute. Collectes de voix de Georges Perec à Olivia Rosenthal",
     "author": "Maud Lecacheur",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从佩雷克到罗森塔尔的声音采集写作，考察文学如何把重心从替他人说话移向倾听。",
     "book_url": "",
     "fields": [
@@ -68614,7 +66717,7 @@
     "zh": "诸艺术之间的马拉美",
     "title": "Mallarmé entre les arts",
     "author": "Jean-Nicolas Illouz",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从诗与图像、声音、沉默的关系阅读马拉美，强调艺术之间的断裂和转换而非简单综合。",
     "book_url": "",
     "fields": [
@@ -68636,7 +66739,7 @@
     "zh": "重新发现加缪",
     "title": "Retrouver Camus",
     "author": "Faris Lounis et Christian Phéline",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "回到作品及其接受语境，重新考量加缪思想与写作的关系。",
     "book_url": "",
     "fields": [
@@ -68657,7 +66760,7 @@
     "zh": "走出艺术：安德烈·迪布歇",
     "title": "Sortir de l’art. André du Bouchet",
     "author": "Martine Créac’h",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过迪布歇的写作追问诗、视觉艺术以及离开既定艺术范畴之间的联系。",
     "book_url": "",
     "fields": [
@@ -68679,7 +66782,7 @@
     "zh": "生态诗学",
     "title": "L’Écopoétique",
     "author": "Christine Marcandier",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "综述生态诗学的方法，研究生态危机如何改变叙述、阅读及写作实践。",
     "book_url": "",
     "fields": [
@@ -68701,7 +66804,7 @@
     "zh": "书籍终结的想象：文学与屏幕",
     "title": "Un imaginaire de la fin du livre. Littérature et écrans",
     "author": "Bertrand Gervais",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "比较文学与屏幕媒介如何塑造“书即将终结”的想象，以及这一想象对阅读观的影响。",
     "book_url": "",
     "fields": [
@@ -68723,7 +66826,7 @@
     "zh": "言说与诗：十项研究",
     "title": "Parole et poésie. Dix études (1980-2019)",
     "author": "Jean-Louis Chrétien",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从词语、声音与接受他人言说的维度，将诗的经验与现象学问题联系起来。",
     "book_url": "",
     "fields": [
@@ -68745,7 +66848,7 @@
     "zh": "贱民的伦理学与美学：从词源到浪漫主义的显现",
     "title": "Éthique et esthétique du paria, de l'origine du mot à son épiphanie romantique (1673-1873)",
     "author": "Philippe Delorme",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "追踪“贱民”一词如何从社会分类发展为文学和美学形象，考察排斥经验的伦理后果。",
     "book_url": "",
     "fields": [
@@ -68767,7 +66870,7 @@
     "zh": "纪德与弗洛伊德：法国文坛对精神分析的接受",
     "title": "Gide et Freud. La réception de la psychanalyse dans les lettres françaises (1900–1930)",
     "author": "David Steel",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以纪德及其时代的文学讨论追踪法国文坛对弗洛伊德与精神分析的接受和争论。",
     "book_url": "",
     "fields": [
@@ -68788,7 +66891,7 @@
     "zh": "黑格尔的面具",
     "title": "Le Masque de Hegel",
     "author": "Thomas Hunkeler",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "追问黑格尔的形象如何进入艺术与文学记忆，考察哲学家的面容作为文化表征的历史。",
     "book_url": "",
     "fields": [
@@ -68832,7 +66935,7 @@
     "zh": "杀死女人的悲剧方式",
     "title": "Façons tragiques de tuer une femme",
     "author": "Nicole Loraux",
-    "pub_year": null,
+    "pub_year": 1985,
     "summary": "洛罗分析希腊悲剧为女性角色安排的不同死亡方式，揭示其性别秩序与舞台表现。",
     "book_url": "https://search.worldcat.org/isbn/9782010112546",
     "fields": [
@@ -68875,7 +66978,7 @@
     "zh": "另一本书：小说的迷惑",
     "title": "The Other Book. Bewilderments of Fiction",
     "author": "Jordan Stump",
-    "pub_year": null,
+    "pub_year": 2011,
     "summary": "从小说的虚构机制追问，一本可见的书怎样唤起读者对另一本可能之书的想象。",
     "book_url": "",
     "fields": [
@@ -68896,7 +66999,7 @@
     "zh": "K如殖民：卡夫卡与想象的去殖民化",
     "title": "K comme Kolonie. Kafka et la décolonisation de l'imaginaire",
     "author": "Marie-José Mondzain",
-    "pub_year": null,
+    "pub_year": 2020,
     "summary": "借卡夫卡讨论殖民权力与想象力的联系，并追问形象是否能够参与去殖民化。",
     "book_url": "",
     "fields": [
@@ -68917,7 +67020,7 @@
     "zh": "文学、性别与诗学：以维奥莱特·勒迪克为例",
     "title": "Littérature, genre, poétique. L’exemple de Violette Leduc",
     "author": "Alison Péron",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以勒迪克为个案研究性别经验如何进入文学形式，而不仅是作品所陈述的题材。",
     "book_url": "",
     "fields": [
@@ -68939,7 +67042,7 @@
     "zh": "肉豆蔻的诅咒：现代性的一部反史",
     "title": "La Malédiction de la muscade. Une contre-histoire de la modernité",
     "author": "Amitav Ghosh",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从肉豆蔻的贸易与争夺追踪殖民扩张、资源开采和生态破坏如何共同构成现代史。",
     "book_url": "",
     "fields": [
@@ -68960,7 +67063,7 @@
     "zh": "表现性的概念",
     "title": "La notion d’expressivité",
     "author": "Éric Bordas (dir.)",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "辨析文学与语言研究中经常被使用却难以界定的“表现性”，讨论表达与形式的关系。",
     "book_url": "",
     "fields": [
@@ -68981,7 +67084,7 @@
     "zh": "爱德华·格里桑",
     "title": "Édouard Glissant",
     "author": "Aliocha Wald Lasowski",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "梳理格里桑的文学与思想，理解关系、群岛与克里奥尔化等概念之间的联系。",
     "book_url": "",
     "fields": [
@@ -69002,7 +67105,7 @@
     "zh": "博尔赫斯与电影",
     "title": "Borges et le cinéma",
     "author": "Vincent Jacques",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "考察电影如何进入博尔赫斯的写作，以及影像与文学叙事之间的相互作用。",
     "book_url": "",
     "fields": [
@@ -69024,7 +67127,7 @@
     "zh": "剩余之物的形式",
     "title": "La Forme du reste",
     "author": "Pierre Vinclair",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以“剩余”与形式的关系为切口，探究诗的写作和阅读可以如何展开。",
     "book_url": "",
     "fields": [
@@ -69045,7 +67148,7 @@
     "zh": "波伏瓦与萨特：并肩写作",
     "title": "Beauvoir et Sartre. Écrire côte à côte",
     "author": "Esther Demoulin",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "从波伏瓦与萨特并行而不等同的写作实践出发，考察两位作者的关系与各自的创作。",
     "book_url": "",
     "fields": [
@@ -69066,7 +67169,7 @@
     "zh": "萨特与苏联：赌徒与幸存者",
     "title": "Sartre et l’URSS. Le Joueur et les survivants",
     "author": "Cécile Vaissié",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "根据萨特与苏联的交往考察知识分子在政治承诺、见证和自我修正间的张力。",
     "book_url": "",
     "fields": [
@@ -69087,7 +67190,7 @@
     "zh": "凡人之笑：笑学论",
     "title": "Le Rire des mortels. Traité d’hilaristique",
     "author": "Jean-Marc Lanteri",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "将笑当作独立对象，考察喜剧形式、接受经验及其对人类处境的揭示。",
     "book_url": "",
     "fields": [
@@ -69108,7 +67211,7 @@
     "zh": "反对诗的诗：现代与当代诗中的异议",
     "title": "Contre la poésie, la poésie. Du dissensus en poésie moderne et contemporaine",
     "author": "Lénaïg Cariou, Stéphane Cunescu (dir.)",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "通过现代和当代诗人对诗的反对与质疑，讨论诗歌怎样从内部的冲突中获得新形式。",
     "book_url": "",
     "fields": [
@@ -69130,7 +67233,7 @@
     "zh": "叶丛之间：探索当代植物想象",
     "title": "Entre les feuilles. Exploration de l’imaginaire botanique contemporain",
     "author": "Rachel Bouvet, Stéphanie Posthumus, Jean-Pascal Bilodeau, Noémie Dubé",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "比较当代文化中的植物意象，追问植物如何改变文学对生命、环境和非人经验的叙述。",
     "book_url": "",
     "fields": [
@@ -69151,7 +67254,7 @@
     "zh": "大阴谋的虚构",
     "title": "Fictions du grand complot",
     "author": "Chloé Chaudet",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "比较跨语言的阴谋叙事，考察虚构如何影响公共判断，并把文学形式与伦理和民主联系起来。",
     "book_url": "",
     "fields": [
@@ -69172,7 +67275,7 @@
     "zh": "哲学与诗",
     "title": "Philosophie et poésie",
     "author": "María Zambrano",
-    "pub_year": null,
+    "pub_year": 2004,
     "summary": "桑布拉诺讨论诗的认识方式与哲学推理的分裂和联系，追问两者能否共同把握现实。",
     "book_url": "",
     "fields": [
@@ -69194,7 +67297,7 @@
     "zh": "海德格尔的《黑皮笔记》：《思考》阅读指南",
     "title": "Les Cahiers Noirs de Heidegger. Un guide de lecture des Réflexions",
     "author": "Étienne Pinat",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "按海德格尔早期《黑皮笔记》的文本顺序梳理其概念，为阅读《思考》系列提供历史与哲学定位。",
     "book_url": "",
     "fields": [
@@ -69216,7 +67319,7 @@
     "zh": "《约翰福音》注释",
     "title": "Commentaire de l’Évangile de Jean",
     "author": "Maître Eckhart",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "埃克哈特借《约翰福音》展开对圣言、神与人的关系的神学和哲学诠释。",
     "book_url": "",
     "fields": [
@@ -69237,7 +67340,7 @@
     "zh": "关于护教学的新信",
     "title": "Nouvelle lettre sur l’apologétique",
     "author": "Emmanuel Falque",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "重新思考基督宗教的护教学在何种意义上能向当代哲学与经验提出论证。",
     "book_url": "",
     "fields": [
@@ -69258,7 +67361,7 @@
     "zh": "语言的时间：论弗朗茨·罗森茨维格",
     "title": "Le temps de la langue – Sur l’oeuvre de Franz Rosenzweig",
     "author": "Emeline Durand",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从语言、时间和对话的关系重读罗森茨维格，考察其思想如何区别于抽象体系。",
     "book_url": "",
     "fields": [
@@ -69279,7 +67382,7 @@
     "zh": "托马斯·阿奎那论动物",
     "title": "Les animaux selon saint Thomas d’Aquin",
     "author": "David Perrin (op)",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "研究阿奎那如何说明动物的感知、活动及其与人的关系，借此考察中世纪的生命观。",
     "book_url": "",
     "fields": [
@@ -69301,7 +67404,7 @@
     "zh": "斯宾诺莎：实体与思想",
     "title": "Spinoza, Substance et pensée",
     "author": "Yitzhak Y. Melamed",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "研究斯宾诺莎关于实体与思想的论证，厘清思想属性和存在整体之间的关系。",
     "book_url": "",
     "fields": [
@@ -69322,7 +67425,7 @@
     "zh": "与柏格森一起、也反对柏格森地写作",
     "title": "Écrire avec et contre Bergson. La littérature, les lieux communs, les images",
     "author": "Clément Girardi",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "考察哲学概念、图像与文学写作怎样在接受和反对柏格森的过程中彼此塑造。",
     "book_url": "https://cellf.cnrs.fr/ouvrage/ecrire-avec-et-contre-bergson/",
     "fields": [
@@ -69343,7 +67446,7 @@
     "zh": "文学与哲学：《全集》第三卷",
     "title": "Littérature et philosophie, Œuvres complètes, t.3",
     "author": "Étienne Gilson",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "汇集吉尔松关于文学与哲学关系的作品，探究文学形式何以并非思想的装饰。",
     "book_url": "",
     "fields": [
@@ -69365,7 +67468,7 @@
     "zh": "克尔凯郭尔：审美之建构",
     "title": "Kierkegaard, construction de l’esthétique",
     "author": "Theodor W. Adorno",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "阿多诺把克尔凯郭尔的内在性、审美范畴与社会条件联系起来，揭示纯粹主体性观念的困难。",
     "book_url": "",
     "fields": [
@@ -69387,7 +67490,7 @@
     "zh": "伊斯兰哲学双语文选",
     "title": "Anthologie bilingue de la philosophie en Islam",
     "author": "Mathieu Terrier & Fârès Gillon",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "以原文与译文对照呈现伊斯兰世界不同思想家的哲学文本，便于比较概念与论证。",
     "book_url": "",
     "fields": [
@@ -69408,7 +67511,7 @@
     "zh": "东方的文艺复兴",
     "title": "La Renaissance orientale",
     "author": "Raymond Schwab",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "施瓦布追踪欧洲对东方文献与思想的认识如何改变近代文学和学术。",
     "book_url": "",
     "fields": [
@@ -69450,7 +67553,7 @@
     "zh": "作为生活方式的现象学",
     "title": "La Phénoménologie comme manière de vivre",
     "author": "Philippe Setlakwe Blouin",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "把现象学还原与描述理解为能够改变生活经验的实践，而非只有理论意义的操作。",
     "book_url": "",
     "fields": [
@@ -69471,7 +67574,7 @@
     "zh": "电影会让我们更好吗？",
     "title": "Le cinéma nous rend-il meilleurs ?",
     "author": "Stanley Cavell",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "卡维尔从看电影的具体经验讨论电影与道德教育，追问影像怎样使我们重新判断自己的生活。",
     "book_url": "",
     "fields": [
@@ -69493,7 +67596,7 @@
     "zh": "在生态面前经受检验的宗教",
     "title": "La religion à l’épreuve de l’écologie",
     "author": "Bruno Latour",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "拉图尔把宗教话语放回生态危机的处境，思考地球条件的改变怎样要求重新理解宗教。",
     "book_url": "",
     "fields": [
@@ -69515,7 +67618,7 @@
     "zh": "感性世界图绘",
     "title": "Orbis Sensualium Pictus / Image du monde sensible",
     "author": "Iohannes Amos Comenius",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "夸美纽斯以图像、词语与事物并置的方式组织教学，展示感性经验与知识分类的联系。",
     "book_url": "",
     "fields": [
@@ -69536,7 +67639,7 @@
     "zh": "政治的斯宾诺莎：跨个体性",
     "title": "Spinoza Politique, le transindividuel",
     "author": "Étienne Balibar",
-    "pub_year": null,
+    "pub_year": 2018,
     "summary": "巴利巴尔从跨个体性出发重读斯宾诺莎，论证政治关系不能还原为孤立个体之间的契约。",
     "book_url": "",
     "fields": [
@@ -69558,7 +67661,7 @@
     "zh": "笛卡尔著作集",
     "title": "Œuvres",
     "author": "René Descartes",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "收编笛卡尔著作，以近代哲学原始文本为理解其知识论、形而上学与自然哲学的基础。",
     "book_url": "",
     "fields": [
@@ -69601,7 +67704,7 @@
     "zh": "莉莉丝、性别与近代早期欧洲的恶魔学",
     "title": "Lilith, Gender & Demonology in Early Modern Europe",
     "author": "Stephanie Spoto",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "追踪莉莉丝形象在早期近代欧洲恶魔学中的流传，分析宗教解释与性别观念的相互塑造。",
     "book_url": "",
     "fields": [
@@ -69623,7 +67726,7 @@
     "zh": "卡巴拉与性魔法：一种神话与仪式的谱系",
     "title": "Kabbalah and Sex Magic: A Mythical-Ritual Genealogy",
     "author": "Marla Segol",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "通过卡巴拉文本与实践重构性、神话与仪式之间的谱系关系。",
     "book_url": "",
     "fields": [
@@ -69644,7 +67747,7 @@
     "zh": "宗教与阴谋论导论",
     "title": "Religion and Conspiracy Theories: An Introduction",
     "author": "David G. Robertson",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "将阴谋论与宗教研究相联系，考察什么样的叙事和知识权威使它们取得可信性。",
     "book_url": "",
     "fields": [
@@ -69665,7 +67768,7 @@
     "zh": "殖民奴隶制的覆灭",
     "title": "The Overthrow of Colonial Slavery",
     "author": "Robin Blackburn",
-    "pub_year": null,
+    "pub_year": 1988,
     "summary": "研究殖民奴隶制如何在政治冲突、革命与反奴隶制运动的相互作用中受到挑战。",
     "book_url": "",
     "fields": [
@@ -69687,7 +67790,7 @@
     "zh": "新世界奴隶制的形成",
     "title": "The Making of New World Slavery",
     "author": "Robin Blackburn",
-    "pub_year": null,
+    "pub_year": 1997,
     "summary": "追踪大西洋奴隶制形成的过程，说明资本积累与强迫劳动体系的关系。",
     "book_url": "",
     "fields": [
@@ -69709,7 +67812,7 @@
     "zh": "事件与世界",
     "title": "L’Événement et le monde",
     "author": "Claude Romano",
-    "pub_year": null,
+    "pub_year": 1998,
     "summary": "罗马诺从事件重思现象学中的世界：事件不仅发生在既定世界里，也可能改变经验的可能性。",
     "book_url": "",
     "fields": [
@@ -69731,7 +67834,7 @@
     "zh": "事件与时间",
     "title": "L’Événement et le temps",
     "author": "Claude Romano",
-    "pub_year": null,
+    "pub_year": 1999,
     "summary": "研究事件与人的时间性，追问一次打断原有生活的发生如何赋予过去与未来以新意义。",
     "book_url": "",
     "fields": [
@@ -69753,7 +67856,7 @@
     "zh": "《存在与时间》的未完成性",
     "title": "L’Inachèvement d’Être et temps",
     "author": "Claude Romano",
-    "pub_year": null,
+    "pub_year": 2013,
     "summary": "从《存在与时间》的未完成状态切入，研究文本结构及其留给现象学的问题。",
     "book_url": "",
     "fields": [
@@ -69775,7 +67878,7 @@
     "zh": "海德格尔与克尔凯郭尔：决断与伦理",
     "title": "Heidegger et Kierkegaard. La résolution et l’éthique",
     "author": "Étienne Pinat",
-    "pub_year": null,
+    "pub_year": 2018,
     "summary": "比较海德格尔与克尔凯郭尔对决断及伦理的理解，考察二者在存在问题上的分歧。",
     "book_url": "",
     "fields": [
@@ -69934,7 +68037,7 @@
     "zh": "电影、文化与苏格兰",
     "title": "Cinema, Culture, Scotland",
     "author": "Colin McArthur",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "汇编关于苏格兰电影、文化与民族表征的论述，分析银幕形象的生产与接受。",
     "book_url": "https://edinburghuniversitypress.com/book-cinema-culture-scotland.html",
     "fields": [
@@ -69978,7 +68081,7 @@
     "zh": "启蒙辩证法",
     "title": "Dialectic of Enlightenment",
     "author": "Max Horkheimer and Theodor W. Adorno",
-    "pub_year": null,
+    "pub_year": 2002,
     "summary": "霍克海默与阿多诺追问启蒙理性何以可能转化为支配，连接神话、知识与文化工业批判。",
     "book_url": "",
     "fields": [
@@ -70008,7 +68111,7 @@
     "zh": "日记：1934–1955",
     "title": "Journals, 1934–1955",
     "author": "Bertolt Brecht",
-    "pub_year": null,
+    "pub_year": 1993,
     "summary": "布莱希特的工作日记记录其戏剧、文学与政治实践；该影评把它作为理解法罗基方法的线索。",
     "book_url": "",
     "fields": [
@@ -70031,7 +68134,7 @@
     "zh": "异域电影：当代跨国电影中的文化差异遭遇",
     "title": "Exotic Cinema: Encounters with Cultural Difference in Contemporary Transnational Film",
     "author": "Daniela Berghahn",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "从当代跨国电影分析“异域”观看如何编码文化差异，并考察殖民视觉惯例的延续。",
     "book_url": "",
     "fields": [
@@ -70053,7 +68156,7 @@
     "zh": "好莱坞神经喜剧：性、爱与民主理想（1934–1945）",
     "title": "Hollywood Screwball Comedy 1934–1945: Sex, Love, and Democratic Ideals",
     "author": "Grégoire Halbout",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "将好莱坞神经喜剧的语言、情感冲突与性别政治联系起来，考察其民主想象。",
     "book_url": "https://www.bloomsbury.com/ca/hollywood-screwball-comedy-19341945-9781501347610/",
     "fields": [
@@ -70075,7 +68178,7 @@
     "zh": "我与艺术电影：随笔与影评",
     "title": "My Affair with Art House Cinema: Essays and Reviews",
     "author": "Phillip Lopate",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "汇集洛帕特对艺术电影的评论与随笔，展示个人观影、导演作品序列与社会背景如何进入影评。",
     "book_url": "https://doi.org/10.7312/lopa21640",
     "fields": [
@@ -70097,7 +68200,7 @@
     "zh": "女性电影创作中的挑衅：作者身份与艺术电影",
     "title": "Provocation in Women’s Filmmaking: Authorship and Art Cinema",
     "author": "Janice Loreck",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "考察女性导演使用挑衅形式时面临的作者身份与接受问题，比较性别如何改变挑衅的效果。",
     "book_url": "https://edinburghuniversitypress.com/book-provocation-in-women-s-filmmaking.html",
     "fields": [
@@ -70119,7 +68222,7 @@
     "zh": "复杂的激情：阿涅斯·瓦尔达的生平与作品",
     "title": "A Complicated Passion: The Life and Work of Agnès Varda",
     "author": "Carrie Rickey",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "以瓦尔达的生涯与具体作品重建一位导演的实践，考察影像形式、艺术实验与女性创作的联系。",
     "book_url": "",
     "fields": [
@@ -70141,7 +68244,7 @@
     "zh": "世界与神圣：古代与近代哲学研究",
     "title": "Le monde et le divin. Études de philosophie antique et moderne",
     "author": "Alain Petit",
-    "pub_year": null,
+    "pub_year": 2024,
     "summary": "比较古代与近代哲学中神圣内在于世界或超越世界的不同模型。",
     "book_url": "",
     "fields": [
@@ -70162,7 +68265,7 @@
     "zh": "为荒诞赋予意义",
     "title": "Donner un sens à l’absurde",
     "author": "Bernardo Kastrup",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "借荣格等思想资源讨论看似荒诞的经验如何得到不同于物质主义的解释。",
     "book_url": "",
     "fields": [
@@ -70183,7 +68286,7 @@
     "zh": "为什么唯物主义是荒谬的",
     "title": "Pourquoi le matérialisme est absurde",
     "author": "Bernardo Kastrup",
-    "pub_year": null,
+    "pub_year": 2023,
     "summary": "批评将意识解释为物质副产物的框架，并与怀疑论的认识要求对话。",
     "book_url": "",
     "fields": [
@@ -70204,7 +68307,7 @@
     "zh": "简明分析唯心论",
     "title": "L’idéalisme analytique en quelques mots",
     "author": "Bernardo Kastrup",
-    "pub_year": null,
+    "pub_year": 2025,
     "summary": "以简明形式陈述分析唯心论如何解释心灵、物质与经验之间的关系。",
     "book_url": "",
     "fields": [
@@ -70225,7 +68328,7 @@
     "zh": "欧洲科学的危机与超越论现象学",
     "title": "La crisi delle scienze europee e la fenomenologia trascendentale",
     "author": "Edmund Husserl",
-    "pub_year": null,
+    "pub_year": 1961,
     "summary": "胡塞尔从生活世界出发追问，科学的成功为何可以与意义的危机并存。",
     "book_url": "",
     "fields": [
@@ -70238,7 +68341,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/2",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70260,7 +68363,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/2",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70282,7 +68385,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/2",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70291,7 +68394,7 @@
     "zh": "自动化社会（第一卷）：劳动的未来",
     "title": "La società automatica. 1. L’avvenire del lavoro",
     "author": "Bernard Stiegler",
-    "pub_year": null,
+    "pub_year": 2019,
     "summary": "研究自动化怎样改变劳动、技术知识与社会组织之间的联系。",
     "book_url": "",
     "fields": [
@@ -70305,7 +68408,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/2",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70314,7 +68417,7 @@
     "zh": "处于之间：拉丁裔女性主义现象学、多重性与自我",
     "title": "In-Between: Latina Feminist Phenomenology, Multiplicity, and the Self",
     "author": "Mariana Ortega",
-    "pub_year": null,
+    "pub_year": 2016,
     "summary": "用拉丁裔女性主义现象学探讨在不同社会世界之间生活的人如何经验自我。",
     "book_url": "",
     "fields": [
@@ -70328,7 +68431,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/2",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70350,7 +68453,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/3",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70359,7 +68462,7 @@
     "zh": "论技术物的存在方式",
     "title": "On the Mode of Existence of Technical Objects",
     "author": "Gilbert Simondon",
-    "pub_year": null,
+    "pub_year": 2017,
     "summary": "跟踪技术物如何在演进中整合功能，提出不同于把技术视为外在工具的分析。",
     "book_url": "",
     "fields": [
@@ -70372,7 +68475,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/4",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70381,7 +68484,7 @@
     "zh": "疯狂、语言、文学",
     "title": "Folie, langage, littérature",
     "author": "Michel Foucault",
-    "pub_year": null,
+    "pub_year": 2019,
     "summary": "围绕疯狂与文学的论述揭示，语言经验如何挑战关于正常与异常的分类。",
     "book_url": "",
     "fields": [
@@ -70395,7 +68498,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/6",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70404,7 +68507,7 @@
     "zh": "模态：形而上学、逻辑与认识论",
     "title": "Modality: Metaphysics, Logic, and Epistemology",
     "author": "Bob Hale and Aviv Hoffmann (eds.)",
-    "pub_year": null,
+    "pub_year": 2010,
     "summary": "比较关于必然性、可能性及其认识途径的研究；原评引列了该书所收的罗森论文。",
     "book_url": "",
     "fields": [
@@ -70418,14 +68521,14 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/7",
-        "relation": "bibliography"
+        "relation": "body"
       },
       {
         "kind": "书评",
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70434,7 +68537,7 @@
     "zh": "神秘主义的繁荣",
     "title": "The Flowering of Mysticism",
     "author": "Bernard McGinn",
-    "pub_year": null,
+    "pub_year": 1998,
     "summary": "从西方基督教思想史追踪神秘经验的表达与传承。",
     "book_url": "",
     "fields": [
@@ -70447,7 +68550,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/1/17",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70456,7 +68559,7 @@
     "zh": "说话意味着什么：语言交换的经济学",
     "title": "Ce que parler veut dire : l’économie des échanges linguistiques",
     "author": "Pierre Bourdieu",
-    "pub_year": null,
+    "pub_year": 1982,
     "summary": "把言说的效力与发言者的社会位置、话语场合以及听众的承认联系起来。",
     "book_url": "",
     "fields": [
@@ -70469,7 +68572,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/2/4",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70491,7 +68594,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/2/4",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70523,7 +68626,7 @@
     "zh": "叙事本体论（德文版）",
     "title": "Narrative Ontologie",
     "author": "Axel Hutter",
-    "pub_year": null,
+    "pub_year": 2017,
     "summary": "胡特的德文原著讨论叙事与存在的可理解性；此处区分德文原著与书评主评的英译本。",
     "book_url": "",
     "fields": [
@@ -70537,7 +68640,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/2/13",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70559,29 +68662,7 @@
         "source": "Universa",
         "year": 2025,
         "url": "https://universa.padovauniversitypress.it/2025/2/13",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "科学的方法与解释",
-    "zh": "考古学中的网络科学",
-    "title": "Network Science in Archaeology",
-    "author": "Tom Brughmans and Matthew A. Peeples",
-    "pub_year": null,
-    "summary": "说明考古研究如何根据关系性材料建立网络模型，同时处理不完整证据的局限。",
-    "book_url": "",
-    "fields": [
-      "科学哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Universa",
-        "year": 2025,
-        "url": "https://universa.padovauniversitypress.it/2025/2/17",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70632,7 +68713,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/hume-and-contemporary-epistemology/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ],
     "classic": false,
@@ -70645,7 +68726,7 @@
     "author": "A. A. Long; D. N. Sedley",
     "pub_year": 1987,
     "summary": "以原典选译和解说对照伊壁鸠鲁派、斯多亚派及怀疑派如何理解世界、知识与生活。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史"
@@ -70657,7 +68738,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-unity-of-stoic-metaphysics-everything-is-something/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70668,7 +68749,7 @@
     "author": "David Charles (ed.)",
     "pub_year": 2010,
     "summary": "论文集追踪古希腊哲学家用什么标准回答“它是什么”，以及定义与知识的关系。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1093/acprof:oso/9780199564453.001.0001",
     "fields": [
       "哲学史",
@@ -70681,7 +68762,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/conceptualising-concepts-in-greek-philosophy/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70692,7 +68773,7 @@
     "author": "James Mark Baldwin (ed.)",
     "pub_year": 1901,
     "summary": "这部世纪之交的工具书记录了哲学和心理学共享概念尚未完全分家的时期。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史",
@@ -70705,31 +68786,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/early-german-positivism/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "科学哲学 · 物理",
-    "zh": "解读马赫：批判性论文集",
-    "title": "Interpreting Mach: Critical Essays",
-    "author": "John Preston (ed.)",
-    "pub_year": 2021,
-    "summary": "从物理学、心理学及认识论等角度考察马赫怎样理解观察、经验与科学理论。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
-    "book_url": "https://www.cambridge.org/core/books/interpreting-mach/65A08E93B7FC9599B32D2D409E7F0788",
-    "fields": [
-      "科学哲学",
-      "物理"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/early-german-positivism/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70758,85 +68815,13 @@
     ]
   },
   {
-    "topic": "哲学 · 心灵哲学",
-    "zh": "如何用情绪做事：跨文化的愤怒与羞耻伦理",
-    "title": "How to Do Things with Emotions: The Morality of Anger and Shame across Cultures",
-    "author": "Owen Flanagan",
-    "pub_year": 2021,
-    "summary": "比较不同文化如何塑造愤怒和羞耻，说明道德评价并不只针对行为，也针对情感习惯。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
-    "book_url": "https://doi.org/10.1515/9780691220987",
-    "fields": [
-      "哲学",
-      "心灵哲学"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/what-is-it-like-to-be-an-addict/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "分析哲学 · 哲学史",
-    "zh": "哲学中的分析传统（一）：奠基者",
-    "title": "The Analytic Tradition in Philosophy, Volume 1: The Founding Giants",
-    "author": "Scott Soames",
-    "pub_year": 2014,
-    "summary": "以弗雷格、摩尔、罗素和维特根斯坦等人为线索，重构分析哲学的早期问题。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
-    "book_url": "https://doi.org/10.2307/j.ctt5vjv99",
-    "fields": [
-      "分析哲学",
-      "哲学史"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "分析哲学 · 哲学史",
-    "zh": "哲学中的分析传统（二）：一种新图景",
-    "title": "The Analytic Tradition in Philosophy, Volume 2: A New Vision",
-    "author": "Scott Soames",
-    "pub_year": 2018,
-    "summary": "从逻辑原子主义的遗产出发，讨论两次世界大战之间语言、逻辑与哲学方法的重组。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
-    "book_url": "https://doi.org/10.1515/9781400887927",
-    "fields": [
-      "分析哲学",
-      "哲学史"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "分析哲学 · 逻辑学",
     "zh": "语词与对象",
     "title": "Word and Object",
     "author": "W. V. Quine",
     "pub_year": 1960,
     "summary": "奎因用彻底翻译的思想实验检验意义、指称与本体论承诺能否由行为证据唯一决定。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "分析哲学",
@@ -70849,7 +68834,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70860,7 +68845,7 @@
     "author": "Rudolf Carnap",
     "pub_year": 1947,
     "summary": "卡尔纳普区分内涵与外延，用形式语义分析必然性和不同表达式的同义条件。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "逻辑学",
@@ -70873,7 +68858,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70884,7 +68869,7 @@
     "author": "Barry Loewer; Jonathan Schaffer (eds.)",
     "pub_year": 2015,
     "summary": "围绕刘易斯关于可能世界、性质、心灵及语言的工作，分别梳理论证及其影响。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1002/9781118398593",
     "fields": [
       "分析哲学",
@@ -70897,7 +68882,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-analytic-tradition-in-philosophy-volume-3-the-struggle-for-modality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70906,9 +68891,9 @@
     "zh": "否定辩证法",
     "title": "Negative Dialectics",
     "author": "Theodor W. Adorno",
-    "pub_year": null,
+    "pub_year": 1973,
     "summary": "阿多诺批评把概念和对象等同起来的思维，追问辩证法怎样坚持对非同一性的认识。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.4324/9780203479605",
     "fields": [
       "哲学",
@@ -70921,7 +68906,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/adornos-gamble/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70930,9 +68915,9 @@
     "zh": "阿多诺传",
     "title": "Adorno: A Biography",
     "author": "Stefan Müller-Doohm",
-    "pub_year": null,
+    "pub_year": 2005,
     "summary": "把阿多诺的音乐活动、流亡经历和学术工作联系起来，呈现其批判理论形成的环境。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史",
@@ -70945,7 +68930,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/adornos-gamble/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -70956,7 +68941,7 @@
     "author": "Charles R. Pigden (ed.)",
     "pub_year": 2010,
     "summary": "围绕休谟的著名段落，辨析从事实判断到规范判断的推理究竟需要什么。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史",
@@ -70969,7 +68954,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/barriers-to-entailment-humes-law-and-other-limits-to-logical-consequence/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71027,7 +69012,7 @@
     "author": "Gilbert Ryle",
     "pub_year": 1966,
     "summary": "赖尔从作品的写作与演出背景重构柏拉图思想的发展，质疑常见的生平叙事。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史"
@@ -71039,7 +69024,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/how-plato-writes-perspectives-and-problems/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71050,7 +69035,7 @@
     "author": "Paul Shorey",
     "pub_year": 1933,
     "summary": "通过逐篇解读对话，说明在不同戏剧场景中如何辨认柏拉图的哲学主张。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史"
@@ -71062,7 +69047,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/how-plato-writes-perspectives-and-problems/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71097,7 +69082,7 @@
     "author": "Peter van Inwagen",
     "pub_year": 1990,
     "summary": "以组合问题为中心，追问一些物质部分在什么条件下构成一个新的对象。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "分析哲学"
@@ -71109,7 +69094,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/personal-ontology-mystery-and-its-consequences/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71167,7 +69152,7 @@
     "author": "Timothy Williamson",
     "pub_year": 2000,
     "summary": "以知识而非信念作为认识论的起点，重新考察证据、断言与可知性的界限。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "分析哲学"
@@ -71186,7 +69171,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/awareness-and-the-substructure-of-knowledge/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71197,7 +69182,7 @@
     "author": "Timothy Williamson",
     "pub_year": 2013,
     "summary": "把量化模态逻辑视为可评价世界结构的理论，而不只是一套记号或推理规则。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1093/acprof:oso/9780199552078.001.0001",
     "fields": [
       "分析哲学",
@@ -71210,7 +69195,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/overfitting-and-heuristics-in-philosophy/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71290,9 +69275,9 @@
     "zh": "休谟的习惯与理性",
     "title": "Custom and Reason in Hume: A Kantian Reading of the First Book of the Treatise",
     "author": "Henry E. Allison",
-    "pub_year": null,
+    "pub_year": 2008,
     "summary": "从康德问题意识重读《人性论》第一卷，分析习惯、信念和理性在认识中的分工。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史"
@@ -71304,7 +69289,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/humes-imagination/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71411,7 +69396,7 @@
     "author": "H. L. A. Hart",
     "pub_year": 1961,
     "summary": "用初级规则、次级规则和内部观点说明法律制度为何不同于单纯以威胁维系的命令。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学",
@@ -71424,7 +69409,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/contemporary-non-positivism/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71435,7 +69420,7 @@
     "author": "Stephen C. Angle",
     "pub_year": 2012,
     "summary": "探讨儒家传统内部有哪些资源可用于理解平等、权利和当代政治制度。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史",
@@ -71448,7 +69433,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/reshaping-confucianism-philosophical-explorations/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71459,7 +69444,7 @@
     "author": "Stephen C. Angle",
     "pub_year": 2022,
     "summary": "借日常关系与实践说明儒家怎样理解品格养成，而不只是列举抽象戒律。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学",
@@ -71472,7 +69457,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/reshaping-confucianism-philosophical-explorations/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71505,7 +69490,7 @@
     "zh": "命名与必然性",
     "title": "Naming and Necessity",
     "author": "Saul A. Kripke",
-    "pub_year": null,
+    "pub_year": 1980,
     "summary": "借名称、可能世界和先验知识的区分，重新解释指称与必然真理。",
     "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
     "book_url": "",
@@ -71599,7 +69584,7 @@
     "author": "Michael P. Lynch",
     "pub_year": 2009,
     "summary": "考察真理能否在不同论域中以不同方式实现，同时保有同一种规范作用。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "分析哲学"
@@ -71611,7 +69596,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/on-truth-in-politics-why-democracy-demands-it/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71646,7 +69631,7 @@
     "author": "Walter Glannon",
     "pub_year": 2019,
     "summary": "把改善、压抑或改变记忆的可能性联系到个人身份、责任与生活福祉。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1017/9781316443712",
     "fields": [
       "心灵哲学",
@@ -71659,7 +69644,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/neuroethics-agency-in-the-age-of-brain-science/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71670,7 +69655,7 @@
     "author": "Hartmut Rosa",
     "pub_year": 2016,
     "summary": "以“共鸣”区分人与世界发生回应的关系和仅靠占有或控制维系的关系。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "批评与文化理论",
@@ -71683,7 +69668,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/cosmic-connections-poetry-in-the-age-of-disenchantment/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71694,7 +69679,7 @@
     "author": "Charles Taylor",
     "pub_year": 2016,
     "summary": "论证语言不仅标记已有事物，还改变人能够经验、表达和共同创造的意义。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学",
@@ -71707,7 +69692,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/cosmic-connections-poetry-in-the-age-of-disenchantment/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71718,7 +69703,7 @@
     "author": "David Boonin",
     "pub_year": 2014,
     "summary": "考察当某项决策也决定了谁会存在时，仍能否说该决策伤害了未来的人。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "https://doi.org/10.1093/acprof:oso/9780199682935.001.0001",
     "fields": [
       "哲学",
@@ -71731,31 +69716,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/should-you-choose-to-live-forever/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
-    "topic": "哲学史 · 性别研究",
-    "zh": "玛丽·阿斯特尔的哲学",
-    "title": "The Philosophy of Mary Astell: An Early Modern Theory of Virtue",
-    "author": "Jacqueline Broad",
-    "pub_year": 2015,
-    "summary": "围绕德性、自由和教育，重构阿斯特尔关于女性生活与道德修养的论证。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
-    "book_url": "",
-    "fields": [
-      "哲学史",
-      "性别研究"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/modern-moral-philosophy-from-grotius-to-kant/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71790,7 +69751,7 @@
     "author": "G. A. Cohen",
     "pub_year": 1978,
     "summary": "用分析哲学方法重构历史唯物主义，尤其考察生产力与生产关系之间的解释关系。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学史",
@@ -71803,7 +69764,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/exploitation-as-domination-what-makes-capitalism-unjust/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71838,7 +69799,7 @@
     "author": "R. Jay Wallace",
     "pub_year": 1994,
     "summary": "从怨恨、内疚等反应性情感出发，分析追究一个人责任须满足的公平条件。",
-    "note": "本书列在该篇书评的参考文献中，不是该评的主要对象。",
+    "note": "经复核，至少一条来源在正文中提及本书或卷中章节；各篇关系以来源标签为准。",
     "book_url": "",
     "fields": [
       "哲学",
@@ -71851,7 +69812,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-heart-its-attitudes/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -71976,7 +69937,7 @@
     "zh": "具身的笛卡尔",
     "title": "Descartes Embodied: Reading Cartesian Philosophy through Cartesian Science",
     "author": "Daniel Garber",
-    "pub_year": null,
+    "pub_year": 2001,
     "summary": "加伯借笛卡尔的物理学和生理学重新考察其形而上学，连接物质、运动与身心问题。",
     "book_url": "https://doi.org/10.1017/cbo9780511605994",
     "fields": [
@@ -71991,7 +69952,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-cartesian-brain-philosophical-and-scientific-perspectives/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72014,7 +69975,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/contemporary-non-positivism/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72037,7 +69998,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/reshaping-confucianism-philosophical-explorations/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72046,7 +70007,7 @@
     "zh": "乌兰加的《墨西哥存在分析》：英译与评注",
     "title": "Emilio Uranga’s Analysis of Mexican Being: A Translation and Critical Introduction",
     "author": "Emilio Uranga; Carlos Alberto Sánchez (trans.)",
-    "pub_year": null,
+    "pub_year": 2021,
     "summary": "通过译文与导论考察乌兰加如何把存在哲学引入对墨西哥历史处境的反思。",
     "book_url": "https://doi.org/10.5040/9781350145306",
     "fields": [
@@ -72060,7 +70021,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/mexican-philosophy-for-the-21st-century-relajo-zozobra-and-other-frameworks-for-understanding-our-world/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72159,7 +70120,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/do-numbers-exist-a-debate-about-abstract-objects/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72187,29 +70148,6 @@
     ]
   },
   {
-    "topic": "哲学史 · 批评与文化理论",
-    "zh": "质询现代性：与布鲁门贝格论辩",
-    "title": "Interrogating Modernity: Debates with Hans Blumenberg",
-    "author": "Agata Bielik-Robson; Daniel Whistler (eds.)",
-    "pub_year": 2020,
-    "summary": "以布鲁门贝格对现代性合法性、世俗化与历史连续性的分析为中心展开论争。",
-    "book_url": "https://doi.org/10.1007/978-3-030-43016-0",
-    "fields": [
-      "哲学史",
-      "批评与文化理论"
-    ],
-    "classic": false,
-    "sources": [
-      {
-        "kind": "书评",
-        "source": "Notre Dame Philosophical Reviews",
-        "year": 2025,
-        "url": "https://ndpr.nd.edu/reviews/also-a-history-of-philosophy-vol-ii-the-occidental-constellation-of-faith-and-knowledge/",
-        "relation": "bibliography"
-      }
-    ]
-  },
-  {
     "topic": "分析哲学 · 哲学",
     "zh": "元形而上学：本体论基础新论",
     "title": "Metametaphysics: New Essays on the Foundations of Ontology",
@@ -72228,7 +70166,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/grounding-in-medieval-philosophy/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72274,7 +70212,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/resistance-to-evidence/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72283,7 +70221,7 @@
     "zh": "显著性：一项哲学研究",
     "title": "Salience: A Philosophical Inquiry",
     "author": "Sophie Archer (ed.)",
-    "pub_year": null,
+    "pub_year": 2022,
     "summary": "论文集探讨某些事物何以比其他事物更抢眼，以及这种差异怎样影响经验和判断。",
     "book_url": "https://doi.org/10.4324/9781351202114",
     "fields": [
@@ -72297,7 +70235,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/resistance-to-evidence/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72343,7 +70281,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-cognitive-life-of-maps/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72352,7 +70290,7 @@
     "zh": "当代认识论论争",
     "title": "Contemporary Debates in Epistemology",
     "author": "Matthias Steup; John Turri; Ernest Sosa (eds.)",
-    "pub_year": null,
+    "pub_year": 2013,
     "summary": "论文集让相反立场围绕证据、证成和知识条件等问题直接交锋。",
     "book_url": "https://doi.org/10.1002/9781394260744",
     "fields": [
@@ -72366,7 +70304,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/epistemic-risk-and-the-demands-of-rationality/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
@@ -72421,7 +70359,7 @@
     "zh": "卡文迪什",
     "title": "Cavendish",
     "author": "David Cunning",
-    "pub_year": null,
+    "pub_year": 2016,
     "summary": "围绕物质、心智与自然解释重构玛格丽特·卡文迪什的哲学。",
     "book_url": "https://doi.org/10.4324/9781315657929",
     "fields": [
@@ -72435,7 +70373,7 @@
         "source": "Notre Dame Philosophical Reviews",
         "year": 2025,
         "url": "https://ndpr.nd.edu/reviews/the-metaphysics-of-margaret-cavendish-and-anne-conway-monism-vitalism-and-self-motion/",
-        "relation": "bibliography"
+        "relation": "body"
       }
     ]
   },
