@@ -18,7 +18,7 @@ awards.push(['牛津年评',"The Year’s Work in Critical and Cultural Theory",
  ['其他书评与综述','Book Reviews','按书评或综述的发表年份编排，出处见书卡左上角。',''],['研讨会','Symposia','按研讨会举办年份编排，出处见书卡左上角。','']);
 data.push(...__PUSHED_DATA__);
 const kinds=['奖项','书评与综述','研讨会'],hasKind=(x,k)=>x[14]?x[14].some(s=>s[0]===k):k===(x[1]<OX_IDX?0:1);
-const awardYears=x=>x[16]?[...new Set(x[16].awards.map(a=>a[0]))]:[x[0]],underYear=(x,y)=>awardYears(x).includes(y);
+const awardYears=x=>x[16]?[...new Set(x[16].awards.map(a=>a[0]))]:x[1]<OX_IDX?[x[0]]:[...new Set([x[0],...(x[14]||[]).map(s=>s[2])])],underYear=(x,y)=>awardYears(x).includes(y);
 const pubYears=__PUB_YEARS__,pubLine=t=>'<small class="pub">'+(pubYears[t]?(typeof pubYears[t]==='number'?'出版于 '+pubYears[t]+' 年':pubYears[t]):'出版年待查')+'</small>';
 const id=s=>document.getElementById(s), year=id('year'), search=id('search'), tabs=[...document.querySelectorAll('nav button')],unique=a=>[...new Set(a)], years=unique(data.flatMap(awardYears)).sort().reverse();
 let mode=0;

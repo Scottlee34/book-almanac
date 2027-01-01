@@ -269,6 +269,8 @@ def format_source_label(kind: str, source: str, relation: str = "") -> str:
     label = {"body": "正文提及", "bibliography": "参考文献提及", "mentioned": "提及（非主评）"}.get(relation)
     if label:
         return f"{kind}{label} · {source}"
+    if relation == "primary":
+        return SPECIAL_SOURCE_LABELS.get((source, kind), f"{kind} · {source}")
     if (source, kind) in SPECIAL_SOURCE_LABELS:
         return SPECIAL_SOURCE_LABELS[(source, kind)]
     return f"{kind}提及 · {source}"
@@ -498,6 +500,28 @@ def main() -> None:
         r_copy = list(r)
         r_copy[1] = ox_idx
         ox_rows.append(r_copy)
+
+    # Attach new review sources to existing Oxford cards without duplicating books.
+    attachment_path = ROOT / "review-attachments.json"
+    if attachment_path.exists():
+        from award_identity import key
+        attachments = json.loads(attachment_path.read_text(encoding="utf-8"))
+        pending = {key(a["title"], a["author"]): a["sources"] for a in attachments}
+        for row in ox_rows:
+            k = key(row[5], row[6])
+            if k not in pending:
+                continue
+            links = []
+            # Original Oxford references (including their role notes) remain in
+            # row[12]/row[15] and are rendered by oxLinks. Do not duplicate them.
+            for src in pending.pop(k):
+                kind = 2 if src["kind"] == "研讨会" else 1
+                links.append([kind, format_source_label(src["kind"], src["source"], "primary"),
+                              str(src["year"]), src["url"], get_source_tier(src["source"], set())])
+            row.extend([None] * max(0, 15 - len(row)))
+            row[14] = links
+        if pending:
+            raise ValueError("Unmatched Oxford review attachments: " + str(list(pending)))
 
     extra_rows, merged_pub_years = build_extra_rows(
         extra, pub_years_after_awards, domains, rev_idx=rev_idx, sym_idx=sym_idx
