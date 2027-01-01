@@ -476,6 +476,80 @@ def build_extra_rows(
     return rows, merged_pub_years
 
 
+
+def assign_review_years(rows, extra, attachments, reviews, ox_idx, ox_tier="T1"):
+    """Use best eligible source tier, then newest year at that tier.
+
+    Explicit collateral references cannot decide the browse year. Historic
+    journal entries lacking a relationship flag remain eligible (the legacy
+    schema did not distinguish dedicated reviews). If no eligible review
+    survives, classify explicit collateral-only evidence under 年份待核;
+    the original collateral evidence is not relabelled or deleted.
+    """
+    from collections import defaultdict
+    from award_identity import key
+
+    ranks = {"T1": 1, "T2": 2, "T3": 3, "T4": 4}
+    groups = defaultdict(list)
+    eligible = defaultdict(list)
+    structured = set()
+    for row in rows:
+        groups[key(row[5], row[6])].append(row)
+
+    def add(k, tier, year):
+        # Review publication years are actual integer years, not award ranges.
+        try:
+            y = int(year)
+        except (TypeError, ValueError):
+            return
+        eligible[k].append((ranks.get(tier, 4), -y))
+
+    # Keep the original relation values, rather than guessing from label text.
+    for book in [*extra, *attachments]:
+        k = key(book["title"], book["author"])
+        for src in book.get("sources", ()):
+            structured.add(k)
+            if src.get("relation", "") not in ("", "primary"):
+                continue
+            add(k, get_source_tier(src["source"], set()), src["year"])
+
+    # Oxford has separate reference IDs and per-reference role notes.
+    exclusions = ("参考书目", "参考文献", "正文提及", "点名", "列名", "未证实",
+                  "未作展开", "未展开", "仅评书中单章", "单章", "摘要提及")
+    for row in rows:
+        if row[1] != ox_idx:
+            continue
+        k = key(row[5], row[6])
+        note_by_ref = (row[15] if len(row) > 15 else None) or {}
+        for ref in row[12]:
+            structured.add(k)
+            rid = str(ref)
+            role = note_by_ref.get(rid, "")
+            # Per-reference evidence outranks the generic card-level note.
+            if role:
+                if role != "明确评述":
+                    continue
+            elif any(word in str(row[8] or "") for word in exclusions):
+                continue
+            add(k, ox_tier, reviews[rid][0])
+
+    changed = fallback = 0
+    for k, cards in groups.items():
+        if eligible[k]:
+            year = str(-min(eligible[k])[1])
+        elif k in structured:
+            year = "年份待核"
+            fallback += 1
+        else:
+            # Legacy records with no structured source information.
+            continue
+        for row in cards:
+            if row[0] != year:
+                changed += 1
+                row[0] = year
+    print(f"Review-year priority: {changed} card years changed; {fallback} identities without eligible primary evidence (年份待核)")
+
+
 def main() -> None:
     base_data, awards, quotes = parse_awards_base(ROOT / "awards-base.txt")
     oxford = json.loads((ROOT / "oxford-compiled.json").read_text(encoding="utf-8"))
@@ -503,6 +577,7 @@ def main() -> None:
 
     # Attach new review sources to existing Oxford cards without duplicating books.
     attachment_path = ROOT / "review-attachments.json"
+    attachments = []
     if attachment_path.exists():
         from award_identity import key
         attachments = json.loads(attachment_path.read_text(encoding="utf-8"))
@@ -516,7 +591,7 @@ def main() -> None:
             # row[12]/row[15] and are rendered by oxLinks. Do not duplicate them.
             for src in pending.pop(k):
                 kind = 2 if src["kind"] == "研讨会" else 1
-                links.append([kind, format_source_label(src["kind"], src["source"], "primary"),
+                links.append([kind, format_source_label(src["kind"], src["source"], src.get("relation", "")),
                               str(src["year"]), src["url"], get_source_tier(src["source"], set())])
             row.extend([None] * max(0, 15 - len(row)))
             row[14] = links
@@ -527,6 +602,7 @@ def main() -> None:
         extra, pub_years_after_awards, domains, rev_idx=rev_idx, sym_idx=sym_idx
     )
     pushed_data = ox_rows + extra_rows
+    assign_review_years(pushed_data, extra, attachments, oxford["reviews"], ox_idx, award_tiers_map.get(ox_idx, "T1"))
     from award_identity import compact
     base_data, pushed_data, _identity_audit = compact(base_data, pushed_data, awards, award_tiers_map, oxford["reviews"])
     print(f"Award-priority: {len(_identity_audit)} works with attached review evidence")
