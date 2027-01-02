@@ -11,5 +11,70 @@
         "relation": "primary"
       }
     ]
+  },
+  {
+    "title": "Dear Science and Other Stories",
+    "author": "Katherine McKittrick",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Isis",
+        "year": 2022,
+        "url": "https://doi.org/10.1086/719481",
+        "relation": "primary"
+      }
+    ]
+  },
+  {
+    "title": "Mise en Scène and Film Style: From Classical Hollywood to New Media Art",
+    "author": "Adrian Martin",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Screen",
+        "year": 2022,
+        "url": "https://doi.org/10.1093/screen/hjac013",
+        "relation": "primary"
+      }
+    ]
+  },
+  {
+    "title": "The Shape of Motion: Cinema and the Aesthetics of Movement",
+    "author": "Jordan Schonig",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "JCMS",
+        "year": 2022,
+        "url": "https://doi.org/10.1353/cj.2022.0075",
+        "relation": "primary"
+      }
+    ]
+  },
+  {
+    "title": "The Lure of the Image: Epistemic Fantasies of the Moving Camera",
+    "author": "Daniel Morgan",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "Senses of Cinema",
+        "year": 2022,
+        "url": "https://www.sensesofcinema.com/2022/book-reviews/how-to-do-things-with-camera-movement-the-lure-of-the-image-epistemic-fantasies-of-the-moving-camera-by-daniel-morgan/",
+        "relation": "primary"
+      }
+    ]
+  },
+  {
+    "title": "Data Feminism",
+    "author": "Catherine D’Ignazio、Lauren F. Klein",
+    "sources": [
+      {
+        "kind": "书评",
+        "source": "The American Mathematical Monthly",
+        "year": 2022,
+        "url": "https://doi.org/10.1080/00029890.2022.2044214",
+        "relation": "primary"
+      }
+    ]
   }
 ]

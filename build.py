@@ -81,6 +81,17 @@ AWARD_TIERS: dict[int, str] = {
 
 # Explicit authority tier assignment for every journal / review venue in extra-books.json
 SOURCE_TIERS: dict[str, str] = {
+    # Proposed ratings for newly encountered venues; confirm before publishing.
+    "Annals of Science": "T2",
+    "Historia Mathematica": "T2",
+    "Studies in History and Philosophy of Science": "T2",
+    "The Mathematical Intelligencer": "T3",
+    # 2022 research draft: academic journals, provisional T2.
+    'Deutsche Zeitschrift für Philosophie': 'T2',
+    'Historical Studies in the Natural Sciences': 'T2',
+    'Revue philosophique de la France et de l’étranger': 'T2',
+    'The American Mathematical Monthly': 'T2',
+
     # --- T1: 学科顶级旗舰期刊 ---
     "The Philosophical Review": "T1",
     "The Journal of Philosophy": "T1",
