@@ -614,9 +614,15 @@ def main() -> None:
     )
     pushed_data = ox_rows + extra_rows
     assign_review_years(pushed_data, extra, attachments, oxford["reviews"], ox_idx, award_tiers_map.get(ox_idx, "T1"))
-    from award_identity import compact
-    base_data, pushed_data, _identity_audit = compact(base_data, pushed_data, awards, award_tiers_map, oxford["reviews"])
-    print(f"Award-priority: {len(_identity_audit)} works with attached review evidence")
+    from award_identity import compact_latest
+    base_data, pushed_data, _identity_audit = compact_latest(base_data, pushed_data, awards, award_tiers_map, oxford["reviews"], ox_idx, extra, attachments)
+    print(f"Deduplicated: {len(_identity_audit)} identities; {sum(x['rows']-1 for x in _identity_audit)} redundant display rows")
+    for row in base_data + pushed_data:
+        if len(row) > 16 and row[16] and row[5] not in merged_pub_years:
+            for alias in row[16].get("aliases", []):
+                if alias in merged_pub_years:
+                    merged_pub_years[row[5]] = merged_pub_years[alias]
+                    break
     rating_guide_html = build_rating_guide_html(awards, award_tiers_map, extra)
     award_tiers_list = [award_tiers_map.get(i, "T2") for i in range(ox_idx + 1)]
 

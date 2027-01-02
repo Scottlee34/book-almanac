@@ -17,8 +17,8 @@ const OX_IDX=awards.length,REV_IDX=OX_IDX+1;
 awards.push(['牛津年评',"The Year’s Work in Critical and Cultural Theory","按最高等级有效评述的来源年份归类，同级取最晚。书目来自公开摘要、可见片段及配套书目核对，不代表评奖或排名。","https://academic.oup.com/ywcct/about"],
  ['其他书评与综述','Book Reviews','以最高等级主评来源的发表年份归类，同级取最晚；保留其他来源及年份。',''],['研讨会','Symposia','研讨会与其他主评来源共同参与年份归类，最高等级优先，同级取最晚。','']);
 data.push(...__PUSHED_DATA__);
-const kinds=['奖项','书评与综述','研讨会'],hasKind=(x,k)=>x[14]?x[14].some(s=>s[0]===k):k===(x[1]<OX_IDX?0:1);
-const awardYears=x=>x[16]?[...new Set(x[16].awards.map(a=>a[0]))]:[x[0]],underYear=(x,y)=>awardYears(x).includes(y);
+const kinds=['奖项','书评与综述','研讨会'],hasKind=(x,k)=>x[16]?.kinds?x[16].kinds.includes(k):x[14]?x[14].some(s=>s[0]===k):k===(x[1]<OX_IDX?0:1);
+const awardYears=x=>x[16]?[...new Set([x[0],...x[16].awards.map(a=>a[0])])]:[x[0]],underYear=(x,y)=>awardYears(x).includes(y);
 const pubYears=__PUB_YEARS__,pubLine=t=>'<small class="pub">'+(pubYears[t]?(typeof pubYears[t]==='number'?'出版于 '+pubYears[t]+' 年':pubYears[t]):'出版年待查')+'</small>';
 const id=s=>document.getElementById(s), year=id('year'), search=id('search'), tabs=[...document.querySelectorAll('nav button')],unique=a=>[...new Set(a)], years=unique(data.flatMap(awardYears)).sort((a,b)=>a==="年份待核"?1:b==="年份待核"?-1:b.localeCompare(a));
 let mode=0;
@@ -33,8 +33,8 @@ const tierRank={T1:1,T2:2,T3:3,T4:4};
 const byTitle=new Map();
 for(const d of data){const arr=byTitle.get(d[5]);if(arr)arr.push(d);else byTitle.set(d[5],[d])}
 function rowItems(row){
- if(row[16])return row[16].links.filter(s=>s[4]!=='book').map(s=>({t:s[3],y:s[0],l:s[1]}));
- const list=byTitle.get(row[5])||[row];
+ if(row[16])return row[16].links.filter(s=>s[4]!=='book').map(s=>({t:s[3],y:s[0],l:s[1]})).sort((a,b)=>(tierRank[a.t]||9)-(tierRank[b.t]||9)||String(b.y).localeCompare(String(a.y)));
+ const list=[row];
  const seen=new Set(),items=[];
  for(const d of list){
   const entries=d[1]===OX_IDX?[
@@ -60,11 +60,12 @@ function badges(row){
  return '<div class="award">'+pill(items[0])+'<details class="award-more"><summary>另有 '+(items.length-1)+' 条来源</summary><div class="award-rest">'+items.slice(1).map(pill).join('')+'</div></details></div>'
 }
 function attachedLinks(row){
- const a=row[16].links,first=a.find(e=>e[4]==='award'),seen=new Set();
+ const a=row[16].links,first=a.find(e=>e[4]!=='book'&&e[4]!=='reference')||a[0],seen=new Set();
  const credited=new Set(a.filter(e=>e[4]!=='book').map(e=>e[2]));
  const items=a.filter(e=>{const k=e[4]==='book'?'book|'+e[2]:e[0]+'|'+e[1]+'|'+e[2];if(e===first||e[4]==='book'&&credited.has(e[2])||seen.has(k))return false;seen.add(k);return true});
  const fmt=e=>link(esc(e[2]),esc([e[0],e[1]].filter(Boolean).join(' · ')));
- return '<div class="links">'+fmt(first)+(items.length?'<details><summary>另有 '+items.length+' 条相关链接</summary>'+items.map(e=>'<div>'+fmt(e)+'</div>').join('')+'</details>':'')+'</div>'
+ const alt=(row[16].alternates||[]).map((u,i)=>'<div>'+link(esc(u),'同源备用链接 '+(i+1))+'</div>').join('');
+ return '<div class="links">'+(first?fmt(first):'')+(items.length||alt?'<details><summary>其他来源与备用链接</summary>'+items.map(e=>'<div>'+fmt(e)+'</div>').join('')+alt+'</details>':'')+'</div>'
 }
 function card(row){if(row[1]>=OX_IDX)return oxCard(row);const [y,i,r,t,c,b,a,s,p,u,v,z]=row; const idx=data.indexOf(row); const matches=subTags[idx].filter(k=>selectedSubs.has(k)||(selectedCats.has(subToCat[k])));
  let q=quotes[c];
@@ -190,7 +191,7 @@ function oxLinks(x){
 }
 function oxCard(x){
  const [y,i,r,t,c,b,a,s,p,u,v,z,refs]=x;
- return '<article class="oxcard '+(z?'gold':'')+'">'+badges(x)+'<div class="tag">'+(z?'<strong>经典</strong>　':'')+esc(t)+'</div><h3>'+esc(c)+'</h3><i>'+esc(b)+'</i><small>'+esc(a)+'</small>'+pubLine(b)+'<p>'+esc(s)+'</p>'+oxLinks(x)+'</article>'
+ return '<article class="oxcard '+(z?'gold':'')+'">'+badges(x)+'<div class="tag">'+(z?'<strong>经典</strong>　':'')+esc(t)+'</div><h3>'+esc(c)+'</h3><i>'+esc(b)+'</i><small>'+esc(a)+'</small>'+pubLine(b)+'<p>'+esc(s)+'</p>'+(x[16]?attachedLinks(x):oxLinks(x))+'</article>'
 }
 let explicitYear=false,kind=-1;
 const kindBar=id('kinds'),kindList=[-1,...kinds.keys()].map(k=>[k,unique(data.filter(x=>k<0||hasKind(x,k)).map(x=>x[5])).length]).filter(([k,n])=>n);
@@ -314,7 +315,7 @@ function render(){
   const idx=data.indexOf(x);
   return [...x.slice(3,8),...(x[16]?.aliases||[]),...(x[16]?.links||[]).map(s=>s[1]),...(x[14]||[]).flatMap(s=>[s[1],s[4]||'']),awardTiers[x[1]]||'',...(x[12]||[]).flatMap(j=>reviews[j]),...tags[idx],...subTags[idx],langs[idx],...awards[x[1]].slice(0,2)].join(' ').toLowerCase().includes(q);
  });
- id('hint').textContent=[year.value==='年份待核'?'此处仅保留缺少有效主评年份依据的书目，不计入任何具体年份。':year.value==='2014'?'PROSE 更改年份命名，2014 年出版的获奖作品见 2015 届。':year.value<'1991'?'早年 PROSE 记录不全。跨年届次按主办方标注。':'按获奖届次或最高等级主评来源年份浏览，同级取最晚；其他来源年份仍保留在书卡内。','按归类年份从近到远、同年度按 T1–T4 权威度排列。可切换到“按年浏览”限定年份。'][mode]+'　当前 '+unique(rows.map(x=>x[5])).length+' 本，'+rows.length+' 条记录。';
+ id('hint').textContent=[year.value==='年份待核'?'此处仅保留缺少有效主评年份依据的书目，不计入任何具体年份。':year.value==='2014'?'PROSE 更改年份命名，2014 年出版的获奖作品见 2015 届。':year.value<'1991'?'早年 PROSE 记录不全。跨年届次按主办方标注。':'按获奖届次或最高等级主评来源年份浏览，同级取最晚；已核实的重复书卡只展示最新有效年份，其他来源年份仍保留在书卡内。','按归类年份从近到远、同年度按 T1–T4 权威度排列。可切换到“按年浏览”限定年份。'][mode]+'　当前 '+unique(rows.map(x=>x[5])).length+' 本，'+rows.length+' 条记录。';
  id('results').innerHTML=years.map(k=>{let list=rows.filter(x=>mode===1?x[0]===k:k===year.value&&underYear(x,k));if(!list.length)return '';list.sort((a,b)=>{const ma=rowMeta.get(a),mb=rowMeta.get(b);return ma.best-mb.best||mb.bestCount-ma.bestCount||mb.total-ma.total||Math.min(a[1],REV_IDX)-Math.min(b[1],REV_IDX)});return '<section><div class="heading"><h2>'+k+(k==='年份待核'?'':k.includes('–')?' 届':' 年')+'</h2><small>'+list.length+' 条</small></div><div class="grid">'+list.map(card).join('')+'</div></section>'}).join('')||'<p>当前条件下没有书目。可切换到“全部书目”跨年查找，或点“重置”清除筛选。</p>';
 }
 function change(i){mode=i;if(i===0){explicitYear=true;if(!year.value)year.value='2026'}else explicitYear=false;render()}
